@@ -31,6 +31,8 @@ test('chaque champion est complet', () => {
       parmi(m.couleur, ['rouge', 'rose', 'orange', 'jaune', 'vert', 'bleu', 'violet', 'gris', 'blanc'], c.id);
       assert.ok(m.libelle && Array.isArray(m.effets), c.id);
       for (const l of ['en', 'fr']) assert.ok(m.visuel[l] && m.conseil[l], `${c.id} : texte ${l}`);
+      assert.ok(m.raison.en && m.raison.fr && m.raison.en !== m.raison.fr, `${c.id} : raison`);
+      if (m.recharge) assert.ok(m.recharge.every((s) => s > 0) && m.recharge.length <= 2, c.id);
       if (m.format) parmi(m.format, ['webm', 'mp4'], c.id);
     }
     const p = c.profil;
@@ -83,9 +85,12 @@ test('chaque duel a une raison courte dans les deux langues', () => {
     const { pourquoi } = traducteur(langue);
     for (const moi of [undefined, ...champions]) {
       for (const ennemi of champions) {
-        const phrase = pourquoi(menacePour(ennemi, moi), motifPour(ennemi, moi));
-        assert.ok(!/undefined|null/.test(phrase) && phrase.length > 8 && phrase.length <= 105,
-          `${langue}, ${moi?.id} contre ${ennemi.id} : ${phrase}`);
+        for (const rang of [0, 1, 2]) {
+          const motif = motifPour(ennemi, moi);
+          const phrase = pourquoi(menacePour(ennemi, moi), motif && { ...motif, rang }, moi);
+          assert.ok(!/undefined|null/.test(phrase) && phrase.length > 8 && phrase.length <= 112,
+            `${langue}, ${moi?.id} contre ${ennemi.id} : ${phrase}`);
+        }
       }
     }
   }

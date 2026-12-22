@@ -29,7 +29,17 @@
         "en": "Drags you back to the centre: leave the area fast.",
         "fr": "Te ramène au centre : sors vite de la zone."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "The chain drags you back if you stay in the circle.",
+        "fr": "La chaîne te ramène si tu restes dans le cercle."
+      },
+      "action": {
+        "defaut": "Leave the circle"
+      },
+      "recharge": [
+        18,
+        12
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -78,7 +88,16 @@
         "en": "Charm: sidestep it or wait until it's gone.",
         "fr": "Charme : esquive-le ou attends qu'il parte."
       },
-      "effet": "charme"
+      "raison": {
+        "en": "You walk to her while she lands her whole combo.",
+        "fr": "Tu marches vers elle pendant qu'elle place tout son combo."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        12
+      ]
     },
     "profil": {
       "role": "mage",
@@ -128,7 +147,14 @@
       "raison": {
         "en": "You can't target her while she sets up her next combo.",
         "fr": "Impossible à cibler pendant qu'elle prépare son combo."
-      }
+      },
+      "action": {
+        "defaut": "Wait it out"
+      },
+      "recharge": [
+        20,
+        16
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -180,7 +206,11 @@
       "raison": {
         "en": "He escapes if you go in too early.",
         "fr": "Il s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        18,
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -236,7 +266,17 @@
         "fr": "Te projette puis te repousse."
       },
       "format": "mp4",
-      "effet": "projection"
+      "raison": {
+        "en": "He knocks you up, then headbutts you into his team.",
+        "fr": "Il te soulève, puis te pousse vers son équipe."
+      },
+      "action": {
+        "sinon": "Stay away"
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -285,7 +325,14 @@
         "en": "Grabs you and stuns you.",
         "fr": "T'attrape et te stun."
       },
-      "effet": "suppression"
+      "raison": {
+        "en": "She appears behind you and pins you to the ground.",
+        "fr": "Elle apparaît derrière toi et te cloue au sol."
+      },
+      "recharge": [
+        130,
+        100
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -340,7 +387,13 @@
         "en": "Two stunning Qs, then an area R.",
         "fr": "Deux Q qui stun, puis R de zone."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He flies to you, then stuns everyone with his R.",
+        "fr": "Il vole jusqu'à toi, puis bloque tout le monde avec son R."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      }
     },
     "profil": {
       "role": "tank",
@@ -385,7 +438,14 @@
         "en": "Stun. She revives as an egg: finish the egg.",
         "fr": "Stun. Elle renaît en œuf : finis l'œuf."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "A stun, then her next spell hits twice as hard.",
+        "fr": "Un stun, puis son sort suivant fait deux fois plus mal."
+      },
+      "recharge": [
+        11,
+        7
+      ]
     },
     "profil": {
       "role": "mage",
@@ -432,7 +492,13 @@
         "en": "After 4 spells the next one stuns: often her R.",
         "fr": "Après 4 sorts, le suivant stun : souvent son R."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Her next spell stuns, often her bear on your whole team.",
+        "fr": "Son prochain sort stun, souvent l'ours sur toute l'équipe."
+      },
+      "action": {
+        "defaut": "Back off if charged"
+      }
     },
     "profil": {
       "role": "mage",
@@ -479,7 +545,14 @@
       "raison": {
         "en": "One hit deals heavy damage to your whole team.",
         "fr": "Un seul tir fait très mal à toute ton équipe."
-      }
+      },
+      "action": {
+        "defaut": "Spread out"
+      },
+      "recharge": [
+        120,
+        100
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -524,7 +597,14 @@
         "en": "A stunning arrow from very far away.",
         "fr": "Flèche qui stun de loin."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "The farther the arrow flies, the longer the stun.",
+        "fr": "Plus la flèche vient de loin, plus le stun est long."
+      },
+      "recharge": [
+        100,
+        60
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -570,7 +650,14 @@
         "en": "Area stun or knock-up.",
         "fr": "Stun ou projection de zone."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "A star falls after a second and stuns the area.",
+        "fr": "Une étoile tombe après une seconde et stun la zone."
+      },
+      "recharge": [
+        120,
+        100
+      ]
     },
     "profil": {
       "role": "mage",
@@ -619,7 +706,14 @@
         "en": "The area slows you while she jumps from edge to edge.",
         "fr": "Zone qui te ralentit : elle se téléporte d'un bord à l'autre."
       },
-      "effet": "ralentissement"
+      "raison": {
+        "en": "You are slowed inside while she jumps across.",
+        "fr": "Tu es ralenti dedans pendant qu'elle saute partout."
+      },
+      "recharge": [
+        140,
+        100
+      ]
     },
     "profil": {
       "role": "mage",
@@ -668,7 +762,14 @@
         "en": "The wall pushes you back.",
         "fr": "Mur qui te repousse."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "His soldiers push you straight into his team.",
+        "fr": "Ses soldats te poussent droit dans son équipe."
+      },
+      "recharge": [
+        120,
+        90
+      ]
     },
     "profil": {
       "role": "mage",
@@ -723,7 +824,17 @@
         "en": "Stuns you against a wall, and freezes a whole area.",
         "fr": "Stun contre un mur, stase de zone."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "It stuns only with a wall or a second target behind you.",
+        "fr": "Il stun seulement avec un mur ou une cible derrière toi."
+      },
+      "action": {
+        "sinon": "Stay in the open"
+      },
+      "recharge": [
+        11,
+        7
+      ]
     },
     "profil": {
       "role": "support",
@@ -766,7 +877,14 @@
         "en": "Knocks you up.",
         "fr": "Te projette."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "It knocks you up and gives her dash back.",
+        "fr": "Ça te soulève et lui rend son dash."
+      },
+      "recharge": [
+        12,
+        8
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -818,7 +936,17 @@
         "en": "Hook: stay behind minions.",
         "fr": "Grappin : reste derrière les sbires."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "One hook and you are alone among five enemies.",
+        "fr": "Un grab et tu te retrouves seul contre cinq."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        20,
+        16
+      ]
     },
     "profil": {
       "role": "tank",
@@ -862,7 +990,17 @@
         "en": "Stuns if you are already on fire.",
         "fr": "Stun si tu brûles déjà."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "If you are burning, the fireball stuns you.",
+        "fr": "Si tu brûles déjà, la boule de feu te stun."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        8,
+        6
+      ]
     },
     "profil": {
       "role": "mage",
@@ -915,7 +1053,10 @@
         "en": "Stun on the 4th hit, then an area R.",
         "fr": "Stun au 4e coup, R de zone."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "After 4 hits from his team, you are stunned.",
+        "fr": "Au 4e coup de son équipe, tu es stun."
+      }
     },
     "profil": {
       "role": "tank",
@@ -964,7 +1105,14 @@
         "en": "Targeted stun. Once she charges, she can't stop.",
         "fr": "Stun ciblé. Fonce sans pouvoir s'arrêter."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "She leaps on you, stuns you and cuts your armor.",
+        "fr": "Elle saute sur toi, te stun et baisse ton armure."
+      },
+      "recharge": [
+        13,
+        9
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1009,7 +1157,13 @@
         "en": "Her traps root you.",
         "fr": "Pièges qui root."
       },
-      "effet": "root"
+      "raison": {
+        "en": "Stepping on a trap roots you and gives her a free headshot.",
+        "fr": "Un piège t'immobilise et lui offre un tir à la tête."
+      },
+      "action": {
+        "defaut": "Avoid the traps"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -1060,7 +1214,17 @@
         "fr": "Te projette et te stun en sortant du mur. Son R t'enferme."
       },
       "format": "mp4",
-      "effet": "stun"
+      "raison": {
+        "en": "She dives from a wall and stuns you on landing.",
+        "fr": "Elle plonge depuis un mur et te stun à l'arrivée."
+      },
+      "action": {
+        "sinon": "Avoid walls"
+      },
+      "recharge": [
+        16,
+        12
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1113,7 +1277,14 @@
         "en": "Stuns you if you face her: turn around.",
         "fr": "Stun si tu la regardes : tourne-toi."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Facing her, you are stunned. Turned away, only slowed.",
+        "fr": "De face, tu es stun. De dos, tu es juste ralenti."
+      },
+      "recharge": [
+        120,
+        80
+      ]
     },
     "profil": {
       "role": "mage",
@@ -1164,7 +1335,16 @@
         "en": "Knocks you up, then silences you.",
         "fr": "Te projette, puis silence."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "Spikes knock you up, then his silence stops your spells.",
+        "fr": "Les pics te soulèvent, puis son silence coupe tes sorts."
+      },
+      "action": {
+        "sinon": "Keep moving"
+      },
+      "recharge": [
+        6
+      ]
     },
     "profil": {
       "role": "tank",
@@ -1211,7 +1391,11 @@
       "raison": {
         "en": "He escapes if you go in too early.",
         "fr": "Il s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        20,
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -1259,7 +1443,17 @@
         "en": "Pulls you in. Avoid long fights.",
         "fr": "T'attire. Fuis les longs combats."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "He pulls you into axe range, where you bleed out.",
+        "fr": "Il te ramène à portée de hache, où tu saignes à mort."
+      },
+      "action": {
+        "sinon": "Stay out of reach"
+      },
+      "recharge": [
+        26,
+        16
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1303,7 +1497,17 @@
         "en": "Pulls everyone onto her.",
         "fr": "Attire tout le monde sur elle."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "She pulls everyone in: the more of you, the more it hurts.",
+        "fr": "Elle attire tout le monde : plus vous êtes, plus ça fait mal."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        100,
+        80
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1404,7 +1608,14 @@
         "en": "Pushes you aside and interrupts you.",
         "fr": "Te pousse et interrompt."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "It cuts your dash and slows you under his axes.",
+        "fr": "Ça coupe ton dash et te ralentit sous ses haches."
+      },
+      "recharge": [
+        16,
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -1448,7 +1659,14 @@
         "en": "The area stuns: get out. His R heals him.",
         "fr": "Zone qui stun : sors-en. Son R le soigne."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "His sphere arrives late, then stuns whoever is inside.",
+        "fr": "Sa sphère arrive en retard, puis stun ceux qui sont dedans."
+      },
+      "recharge": [
+        22,
+        14
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -1499,7 +1717,17 @@
         "fr": "Cocon qui stun."
       },
       "format": "mp4",
-      "effet": "stun"
+      "raison": {
+        "en": "Cocooned, you take her full combo without moving.",
+        "fr": "Dans le cocon, tu prends tout son combo sans bouger."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -1552,7 +1780,14 @@
         "en": "Charms you after the mark: move away.",
         "fr": "Charme après la marque : éloigne-toi."
       },
-      "effet": "charme"
+      "raison": {
+        "en": "Once the heart is full, her hit charms you.",
+        "fr": "Une fois le cœur plein, son coup te charme."
+      },
+      "recharge": [
+        15,
+        11
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -1608,7 +1843,11 @@
       "raison": {
         "en": "He escapes if you go in too early.",
         "fr": "Il s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        26,
+        14
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -1664,7 +1903,14 @@
         "en": "Targeted fear, and an R out of the shadows.",
         "fr": "Peur ciblée, R en sortant de l'ombre."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "You run away while he drains your health.",
+        "fr": "Tu fuis sans contrôle pendant qu'il aspire ta vie."
+      },
+      "recharge": [
+        15,
+        13
+      ]
     },
     "profil": {
       "role": "mage",
@@ -1713,7 +1959,11 @@
       "raison": {
         "en": "Blocks everything, and stuns you if she parries a CC.",
         "fr": "Bloque tout, et te stun si elle pare un CC."
-      }
+      },
+      "recharge": [
+        24,
+        16
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1765,7 +2015,14 @@
       "raison": {
         "en": "He avoids your key spells, then jumps back on you.",
         "fr": "Il évite tes gros sorts, puis te retombe dessus."
-      }
+      },
+      "action": {
+        "defaut": "Wait for his E"
+      },
+      "recharge": [
+        16,
+        8
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -1820,7 +2077,17 @@
         "en": "Taunt, then knock-up.",
         "fr": "Provocation, puis projection."
       },
-      "effet": "provocation"
+      "raison": {
+        "en": "You walk into him, and his team lands on you.",
+        "fr": "Tu marches vers lui et son équipe te tombe dessus."
+      },
+      "action": {
+        "defaut": "Back off"
+      },
+      "recharge": [
+        18,
+        14
+      ]
     },
     "profil": {
       "role": "tank",
@@ -1873,6 +2140,9 @@
       "raison": {
         "en": "His chained kegs take a huge part of your health.",
         "fr": "Ses barils en chaîne t'enlèvent énormément de vie."
+      },
+      "action": {
+        "defaut": "Avoid the kegs"
       }
     },
     "profil": {
@@ -1922,7 +2192,16 @@
         "en": "Silence: you can't cast. His R executes.",
         "fr": "Silence : tu ne peux plus lancer de sorts. Son R exécute."
       },
-      "effet": "silence"
+      "raison": {
+        "en": "He runs at you and you can't cast to answer.",
+        "fr": "Il court sur toi et tu ne peux plus lancer de sort."
+      },
+      "action": {
+        "defaut": "Back off"
+      },
+      "recharge": [
+        8
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -1969,7 +2248,14 @@
         "en": "In Mega form, he stuns you against a wall.",
         "fr": "En Mega, stun contre un mur."
       },
-      "effet": "mur"
+      "raison": {
+        "en": "Thrown into a wall, you are stunned for his team.",
+        "fr": "Jeté contre un mur, tu es stun devant son équipe."
+      },
+      "recharge": [
+        90,
+        30
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2024,7 +2310,14 @@
         "en": "Stuns you, then blasts you away.",
         "fr": "Stun, puis te repousse."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He crashes into you, stuns you, then his barrel throws you.",
+        "fr": "Il te rentre dedans, te stun, puis son tonneau t'éjecte."
+      },
+      "recharge": [
+        14,
+        12
+      ]
     },
     "profil": {
       "role": "tank",
@@ -2076,7 +2369,14 @@
       "raison": {
         "en": "You lose your vision while he keeps shooting.",
         "fr": "Tu ne vois plus rien pendant qu'il tire."
-      }
+      },
+      "action": {
+        "defaut": "Leave the smoke"
+      },
+      "recharge": [
+        26,
+        18
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -2130,7 +2430,11 @@
       "raison": {
         "en": "Nothing hits her from outside the mist.",
         "fr": "Rien ne la touche depuis l'extérieur de la brume."
-      }
+      },
+      "recharge": [
+        22,
+        18
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2181,7 +2485,14 @@
         "en": "A charge that fears you.",
         "fr": "Charge avec peur."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "His riders cross your team and send it running.",
+        "fr": "Ses cavaliers traversent ton équipe et la font fuir."
+      },
+      "recharge": [
+        140,
+        100
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2228,7 +2539,16 @@
         "fr": "Grenade qui stun."
       },
       "format": "mp4",
-      "effet": "stun"
+      "raison": {
+        "en": "Stunned at the centre, you stand under all his turrets.",
+        "fr": "Stun au centre, tu restes sous toutes ses tourelles."
+      },
+      "action": {
+        "sinon": "Sidestep it"
+      },
+      "recharge": [
+        11
+      ]
     },
     "profil": {
       "role": "mage",
@@ -2274,7 +2594,14 @@
         "en": "Fear, root or pull.",
         "fr": "Peur, root ou attraction."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "Feared or rooted, you take his biggest spells.",
+        "fr": "Effrayé ou bloqué, tu prends ses plus gros sorts."
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -2318,7 +2645,11 @@
       "raison": {
         "en": "The more champions she hits, the more tentacles strike you.",
         "fr": "Plus elle touche de champions, plus les tentacules te frappent."
-      }
+      },
+      "recharge": [
+        120,
+        70
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2363,7 +2694,17 @@
         "en": "Stuns between the two blades.",
         "fr": "Stun entre les deux lames."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Caught between the blades, she dashes on you for free.",
+        "fr": "Pris entre les lames, elle te saute dessus gratuitement."
+      },
+      "action": {
+        "sinon": "Avoid the middle"
+      },
+      "recharge": [
+        16,
+        10
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2414,7 +2755,17 @@
         "fr": "Root."
       },
       "format": "mp4",
-      "effet": "root"
+      "raison": {
+        "en": "Rooted, his allies can dash straight to you.",
+        "fr": "Tu es bloqué et ses alliés peuvent foncer sur toi."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "support",
@@ -2463,7 +2814,13 @@
         "en": "Knocks you up, then pushes you away.",
         "fr": "Te projette, te repousse."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "The longer she charges it, the farther you fly.",
+        "fr": "Plus elle la charge, plus la tornade te soulève."
+      },
+      "recharge": [
+        14
+      ]
     },
     "profil": {
       "role": "support",
@@ -2511,7 +2868,17 @@
         "en": "Knocks you up. His R locks you in.",
         "fr": "Te projette. Son R t'enferme."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He dashes to his flag and lifts everyone on the way.",
+        "fr": "Il fonce sur son drapeau et soulève tout sur son passage."
+      },
+      "action": {
+        "sinon": "Avoid his flag"
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2567,7 +2934,11 @@
       "raison": {
         "en": "Dodges every auto attack, then stuns you.",
         "fr": "Esquive toutes les autos, puis te stun."
-      }
+      },
+      "recharge": [
+        17,
+        9
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2621,7 +2992,17 @@
         "en": "The hammer blow knocks you back.",
         "fr": "Coup de marteau qui te repousse."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "One swing sends you flying, away from your target.",
+        "fr": "Un coup de marteau t'envoie valser loin de ta cible."
+      },
+      "action": {
+        "sinon": "Avoid hammer form"
+      },
+      "recharge": [
+        20,
+        10
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -2665,7 +3046,13 @@
         "en": "Roots you if you are already marked.",
         "fr": "Root si tu es déjà marqué."
       },
-      "effet": "root"
+      "raison": {
+        "en": "Already hit by his team? The beam roots you from afar.",
+        "fr": "Déjà touché par son équipe ? Son tir te bloque de loin."
+      },
+      "recharge": [
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -2709,7 +3096,17 @@
         "en": "Her traps root you.",
         "fr": "Pièges qui root."
       },
-      "effet": "root"
+      "raison": {
+        "en": "Step on one and you stand still under her rockets.",
+        "fr": "Tu marches dessus, tu restes figé sous ses roquettes."
+      },
+      "action": {
+        "defaut": "Avoid the traps"
+      },
+      "recharge": [
+        24,
+        10
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -2754,7 +3151,17 @@
         "en": "Carries you out of the fight.",
         "fr": "T'emporte hors du fight."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "He drags you through a wall, away from your team.",
+        "fr": "Il t'emporte à travers un mur, loin de ton équipe."
+      },
+      "action": {
+        "sinon": "Avoid walls"
+      },
+      "recharge": [
+        120,
+        80
+      ]
     },
     "profil": {
       "role": "tank",
@@ -2804,7 +3211,14 @@
       "raison": {
         "en": "She lands next to you as soon as you are marked.",
         "fr": "Elle arrive près de toi dès que tu es marqué."
-      }
+      },
+      "action": {
+        "sinon": "Stay near allies"
+      },
+      "recharge": [
+        130,
+        70
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -2847,7 +3261,17 @@
         "en": "Throws her support, who knocks you back.",
         "fr": "Lance son support, qui te projette."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "Her support flies at you and knocks you up.",
+        "fr": "Son support te fonce dessus et te soulève."
+      },
+      "action": {
+        "sinon": "Watch her support"
+      },
+      "recharge": [
+        160,
+        120
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -2899,7 +3323,13 @@
         "en": "Roots you if you stay close to her.",
         "fr": "Root si tu restes près d'elle."
       },
-      "effet": "root"
+      "raison": {
+        "en": "Stay tethered for 2 seconds and you are rooted.",
+        "fr": "Si le lien tient 2 secondes, tu es immobilisé."
+      },
+      "recharge": [
+        12
+      ]
     },
     "profil": {
       "role": "support",
@@ -2996,7 +3426,11 @@
       "raison": {
         "en": "He sticks to you with one blink after another.",
         "fr": "Il te colle en se téléportant sans arrêt."
-      }
+      },
+      "recharge": [
+        5,
+        2
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -3052,7 +3486,11 @@
       "raison": {
         "en": "Huge damage if nobody interrupts her.",
         "fr": "Dégâts énormes si personne ne l'interrompt."
-      }
+      },
+      "recharge": [
+        75,
+        45
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -3104,7 +3542,11 @@
       "raison": {
         "en": "Your burst is wasted on an invulnerable target.",
         "fr": "Tes gros dégâts sont perdus sur une cible invulnérable."
-      }
+      },
+      "recharge": [
+        140,
+        80
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -3154,7 +3596,14 @@
       "raison": {
         "en": "You can't hit him, and he heals inside you.",
         "fr": "Tu ne peux pas le toucher, et il se soigne en toi."
-      }
+      },
+      "action": {
+        "sinon": "Stay near allies"
+      },
+      "recharge": [
+        120,
+        80
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -3203,7 +3652,16 @@
         "en": "Area stun: don't stay inside.",
         "fr": "Stun de zone : ne reste pas dedans."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "A few seconds in his storm and your team is stunned.",
+        "fr": "Quelques secondes dans l'orage et ton équipe est stun."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        120
+      ]
     },
     "profil": {
       "role": "mage",
@@ -3251,7 +3709,14 @@
       "raison": {
         "en": "He disappears, then hits much harder if you are alone.",
         "fr": "Il disparaît, puis frappe bien plus fort si tu es seul."
-      }
+      },
+      "action": {
+        "defaut": "Stay near allies"
+      },
+      "recharge": [
+        100,
+        70
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -3303,7 +3768,11 @@
       "raison": {
         "en": "Your kill is wasted: nobody can die inside.",
         "fr": "Ton kill est perdu : personne ne meurt dedans."
-      }
+      },
+      "recharge": [
+        160,
+        120
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -3354,7 +3823,14 @@
         "fr": "T'attire. Charge en R."
       },
       "format": "mp4",
-      "effet": "attraction"
+      "raison": {
+        "en": "If the rope holds, he yanks you back to him.",
+        "fr": "Si la corde tient, il te ramène d'un coup sec."
+      },
+      "recharge": [
+        11,
+        7
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -3409,7 +3885,13 @@
         "en": "Slows. He has no escape: go in if you can reach him.",
         "fr": "Ralentit. Aucune fuite : vas-y si tu peux le rejoindre."
       },
-      "effet": "ralentissement"
+      "raison": {
+        "en": "You walk in slime while he shoots you from afar.",
+        "fr": "Tu marches dans la bave pendant qu'il te tire de loin."
+      },
+      "recharge": [
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -3458,7 +3940,14 @@
         "en": "The chain roots you: get out of range.",
         "fr": "Chaîne qui root : casse la distance."
       },
-      "effet": "root"
+      "raison": {
+        "en": "If the chain holds, you are rooted and she bursts you.",
+        "fr": "Si la chaîne tient, tu es bloqué et elle t'explose."
+      },
+      "recharge": [
+        14,
+        11
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -3508,7 +3997,17 @@
         "en": "His kick throws you out of the fight.",
         "fr": "Coup de pied qui te sort du fight."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "He gets behind you and kicks you into his team.",
+        "fr": "Il passe derrière toi et te kick dans son équipe."
+      },
+      "action": {
+        "sinon": "Keep him in front"
+      },
+      "recharge": [
+        110,
+        60
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -3564,7 +4063,14 @@
         "en": "Root, stun, then an area stun.",
         "fr": "Root, stun, puis stun de zone."
       },
-      "effet": "root"
+      "raison": {
+        "en": "It goes through minions, then she chains her stuns.",
+        "fr": "Ça traverse les sbires, puis elle enchaîne ses stuns."
+      },
+      "recharge": [
+        12,
+        6
+      ]
     },
     "profil": {
       "role": "tank",
@@ -3608,7 +4114,17 @@
         "en": "Puts you to sleep if she hit you before.",
         "fr": "T'endort si elle t'a touché avant."
       },
-      "effet": "sommeil"
+      "raison": {
+        "en": "If her spells touched you, you fall asleep.",
+        "fr": "Si ses sorts t'ont touché avant, tu t'endors."
+      },
+      "action": {
+        "defaut": "Dodge her spells first"
+      },
+      "recharge": [
+        150,
+        110
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -3659,7 +4175,17 @@
         "en": "Root, then a targeted stun.",
         "fr": "Root, puis stun ciblé."
       },
-      "effet": "root"
+      "raison": {
+        "en": "She freezes you on the spot, then locks you with R.",
+        "fr": "Elle te gèle sur place, puis te bloque avec son R."
+      },
+      "action": {
+        "sinon": "Back off"
+      },
+      "recharge": [
+        10,
+        8
+      ]
     },
     "profil": {
       "role": "mage",
@@ -3708,7 +4234,10 @@
       "raison": {
         "en": "He is on you at once, and his R finishes low targets.",
         "fr": "Il est sur toi d'un coup, et son R achève les blessés."
-      }
+      },
+      "recharge": [
+        10
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -3760,7 +4289,11 @@
       "raison": {
         "en": "He escapes if you go in too early.",
         "fr": "Il s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        16,
+        14
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -3810,7 +4343,16 @@
         "en": "Targeted polymorph: wait for it before you go in.",
         "fr": "Polymorph ciblé : attends-le absolument."
       },
-      "effet": "polymorphe"
+      "raison": {
+        "en": "You become a critter: no attacks, no spells.",
+        "fr": "Tu deviens une bestiole : plus d'autos, plus de sorts."
+      },
+      "action": {
+        "sinon": "Bait the polymorph"
+      },
+      "recharge": [
+        18
+      ]
     },
     "profil": {
       "role": "support",
@@ -3855,7 +4397,13 @@
         "en": "Root.",
         "fr": "Root."
       },
-      "effet": "root"
+      "raison": {
+        "en": "It goes through one minion, then her laser hits you.",
+        "fr": "Ça passe à travers un sbire, puis son laser te touche."
+      },
+      "recharge": [
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -3901,7 +4449,17 @@
         "en": "Knocks you up. His E slows attack speed.",
         "fr": "Te projette. Son E ralentit la vitesse des autos."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He crosses the screen and lifts your whole team.",
+        "fr": "Il traverse l'écran et soulève toute ton équipe."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        130,
+        100
+      ]
     },
     "profil": {
       "role": "tank",
@@ -3946,7 +4504,17 @@
         "en": "Suppression: wait until he uses it on someone else.",
         "fr": "Suppression : attends qu'il le mette sur un autre."
       },
-      "effet": "suppression"
+      "raison": {
+        "en": "2.5 seconds locked down, unless an ally stuns him.",
+        "fr": "Bloqué 2,5 secondes, sauf si un allié le stun."
+      },
+      "action": {
+        "sinon": "Stay near allies"
+      },
+      "recharge": [
+        140,
+        80
+      ]
     },
     "profil": {
       "role": "mage",
@@ -4001,7 +4569,14 @@
         "en": "Targeted root, then a wave of roots.",
         "fr": "Root ciblé, vague de root."
       },
-      "effet": "root"
+      "raison": {
+        "en": "He rushes you, and nothing can hit him on the way.",
+        "fr": "Il fonce sur toi et rien ne le touche en chemin."
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -4054,7 +4629,14 @@
       "raison": {
         "en": "He avoids your key spell and hits you at the same time.",
         "fr": "Il évite ton sort important tout en te frappant."
-      }
+      },
+      "action": {
+        "defaut": "Wait for his Q"
+      },
+      "recharge": [
+        20,
+        18
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -4104,7 +4686,17 @@
         "en": "Root. Her W reflects projectiles.",
         "fr": "Root. Son W renvoie les projectiles."
       },
-      "effet": "root"
+      "raison": {
+        "en": "The farther the orb travels, the longer the root.",
+        "fr": "Plus l'orbe vient de loin, plus tu restes bloqué."
+      },
+      "action": {
+        "sinon": "Sidestep it"
+      },
+      "recharge": [
+        11,
+        9
+      ]
     },
     "profil": {
       "role": "mage",
@@ -4155,7 +4747,16 @@
         "en": "Pushes you back. His R removes CC.",
         "fr": "Te repousse. Son R retire les CC."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "It pushes you off his carry just when you go in.",
+        "fr": "Ça te repousse de son carry juste quand tu engages."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        10
+      ]
     },
     "profil": {
       "role": "support",
@@ -4211,7 +4812,11 @@
       "raison": {
         "en": "Standing in the cone melts your whole team.",
         "fr": "Rester dans le cône fait fondre toute ton équipe."
-      }
+      },
+      "recharge": [
+        120,
+        100
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -4260,7 +4865,11 @@
       "raison": {
         "en": "Your team can't help you for several seconds.",
         "fr": "Ton équipe ne peut plus t'aider pendant plusieurs secondes."
-      }
+      },
+      "recharge": [
+        120,
+        100
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -4311,7 +4920,16 @@
         "en": "Long root, then a stun if you stay close.",
         "fr": "Long root, puis stun si tu restes près."
       },
-      "effet": "root"
+      "raison": {
+        "en": "One of the longest roots: time for her whole team.",
+        "fr": "Un des plus longs roots : toute son équipe a le temps."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -4360,7 +4978,11 @@
       "raison": {
         "en": "She runs you down with her whole pack.",
         "fr": "Elle te rattrape avec toute sa meute."
-      }
+      },
+      "recharge": [
+        110,
+        80
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -4415,7 +5037,17 @@
         "en": "A stunning bubble, then a wave.",
         "fr": "Bulle qui stun, vague."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Stuck in the bubble, you take everything for 1.5 seconds.",
+        "fr": "Coincé dans la bulle, tu prends tout pendant 1,5 seconde."
+      },
+      "action": {
+        "sinon": "Keep moving"
+      },
+      "recharge": [
+        12,
+        8
+      ]
     },
     "profil": {
       "role": "support",
@@ -4462,7 +5094,11 @@
       "raison": {
         "en": "A huge slow: you can't run, and your autos crawl.",
         "fr": "Te ralentit énormément, tes autos aussi."
-      }
+      },
+      "recharge": [
+        15,
+        11
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -4515,7 +5151,17 @@
         "en": "Hook, targeted R, and his first auto roots.",
         "fr": "Grappin, R ciblé, root sur auto."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "He pulls himself to you, then roots you with an auto.",
+        "fr": "Il se tire jusqu'à toi, puis te bloque avec une auto."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -4566,7 +5212,17 @@
         "en": "Root, then an area stun.",
         "fr": "Root, puis stun de zone."
       },
-      "effet": "root"
+      "raison": {
+        "en": "It grows when it goes through minions, and roots longer.",
+        "fr": "Elle grossit en traversant les sbires et bloque plus longtemps."
+      },
+      "action": {
+        "sinon": "Away from minions"
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -4611,7 +5267,13 @@
       "raison": {
         "en": "One spear from afar can take half your health.",
         "fr": "Une lance de loin peut t'enlever la moitié de ta vie."
-      }
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        6
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -4665,7 +5327,11 @@
       "raison": {
         "en": "Dodges every auto attack for a moment.",
         "fr": "Esquive toutes les autos un court instant."
-      }
+      },
+      "recharge": [
+        26,
+        22
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -4720,7 +5386,14 @@
         "fr": "Peur si tu restes attaché."
       },
       "format": "mp4",
-      "effet": "peur"
+      "raison": {
+        "en": "Stay tethered for 2 seconds and you run in fear.",
+        "fr": "Si le lien tient 2 secondes, tu fuis sans contrôle."
+      },
+      "recharge": [
+        15,
+        11
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -4773,7 +5446,16 @@
         "en": "His snowball knocks you up.",
         "fr": "Boule de neige qui te projette."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "The longer it rolls, the harder it lifts you.",
+        "fr": "Plus la boule roule, plus elle te soulève longtemps."
+      },
+      "action": {
+        "sinon": "Sidestep it"
+      },
+      "recharge": [
+        14
+      ]
     },
     "profil": {
       "role": "tank",
@@ -4820,7 +5502,11 @@
       "raison": {
         "en": "Your CC does nothing to him.",
         "fr": "Tes CC ne lui font rien."
-      }
+      },
+      "recharge": [
+        100,
+        80
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -4873,7 +5559,14 @@
         "en": "Pulls you onto the ball.",
         "fr": "T'attire sur la boule."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "Her ball pulls your whole team into one spot.",
+        "fr": "Sa boule attire toute ton équipe au même endroit."
+      },
+      "recharge": [
+        110,
+        80
+      ]
     },
     "profil": {
       "role": "mage",
@@ -4922,7 +5615,14 @@
         "en": "Knocks you up twice.",
         "fr": "Te projette deux fois."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "The ram comes back at you and knocks you up.",
+        "fr": "Le bélier revient sur toi et te soulève."
+      },
+      "recharge": [
+        140,
+        100
+      ]
     },
     "profil": {
       "role": "tank",
@@ -4973,7 +5673,14 @@
         "en": "Targeted stun. His E blocks everything from the front.",
         "fr": "Stun ciblé. Son E bloque de face."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He leaps on you, stuns you, and his combo follows.",
+        "fr": "Il saute sur toi, te stun, et son combo suit."
+      },
+      "recharge": [
+        13,
+        9
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -5027,7 +5734,14 @@
         "en": "Stuns you against a wall: stay away from walls.",
         "fr": "Stun contre un mur : reste loin des murs."
       },
-      "effet": "mur"
+      "raison": {
+        "en": "Pushed into a wall, you are stunned.",
+        "fr": "Poussé contre un mur, tu es stun."
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -5071,7 +5785,17 @@
         "en": "Stuns when the ghost returns.",
         "fr": "Stun au retour du fantôme."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "His ghost comes back through you and stuns you.",
+        "fr": "Son fantôme revient à travers toi et te stun."
+      },
+      "action": {
+        "sinon": "Avoid the ghost"
+      },
+      "recharge": [
+        15,
+        11
+      ]
     },
     "profil": {
       "role": "support",
@@ -5121,7 +5845,16 @@
         "en": "Stuns near walls and the river.",
         "fr": "Stun près des murs et de la rivière."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "It explodes along walls, the river and brushes.",
+        "fr": "Ça explose le long des murs, de la rivière et des buissons."
+      },
+      "action": {
+        "sinon": "Avoid walls"
+      },
+      "recharge": [
+        120
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -5173,7 +5906,11 @@
       "raison": {
         "en": "Interrupts and slows you, then she is out of reach.",
         "fr": "T'interrompt, te ralentit, puis elle est hors de portée."
-      }
+      },
+      "recharge": [
+        12,
+        8
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -5222,7 +5959,17 @@
         "en": "Knocks you up, then charms you.",
         "fr": "Te projette, puis charme."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He lands in your team and lifts everyone in an instant.",
+        "fr": "Il atterrit dans ton équipe et soulève tout le monde."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        14,
+        10
+      ]
     },
     "profil": {
       "role": "support",
@@ -5271,7 +6018,13 @@
         "en": "Targeted taunt, and his W returns damage to attackers.",
         "fr": "Provocation ciblée, et son W renvoie les coups."
       },
-      "effet": "provocation"
+      "raison": {
+        "en": "Forced to hit him, you hurt yourself on his armor.",
+        "fr": "Forcé de le taper, tu te blesses sur son armure."
+      },
+      "recharge": [
+        12
+      ]
     },
     "profil": {
       "role": "tank",
@@ -5316,7 +6069,10 @@
         "en": "Knocks you up when she surfaces.",
         "fr": "Te projette en sortant de terre."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "She bursts out from under you and lifts you.",
+        "fr": "Elle sort de terre sous tes pieds et te soulève."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5369,7 +6125,16 @@
         "en": "Knocks you up, then pulls you in.",
         "fr": "Te projette, puis attire."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "She crashes down on your team and stuns it.",
+        "fr": "Elle s'écrase sur ton équipe et la stun."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -5419,7 +6184,14 @@
         "en": "Makes you attack your allies.",
         "fr": "Te fait taper tes alliés."
       },
-      "effet": "folie"
+      "raison": {
+        "en": "Caught in the cloud, your carry shoots your own team.",
+        "fr": "Dans le nuage, ton carry tire sur sa propre équipe."
+      },
+      "recharge": [
+        150,
+        110
+      ]
     },
     "profil": {
       "role": "support",
@@ -5463,7 +6235,14 @@
         "en": "Targeted stun.",
         "fr": "Stun ciblé."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Stunned at once, and he heals off your health.",
+        "fr": "Stun d'un coup, et il se soigne sur toi."
+      },
+      "recharge": [
+        16,
+        8
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -5513,7 +6292,13 @@
         "fr": "Root en version renforcée."
       },
       "format": "mp4",
-      "effet": "root"
+      "raison": {
+        "en": "Empowered, it roots you and he leaps on you.",
+        "fr": "Version renforcée : tu es bloqué et il te saute dessus."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      }
     },
     "profil": {
       "role": "assassin",
@@ -5561,7 +6346,14 @@
         "en": "Short stun around her.",
         "fr": "Stun court autour d'elle."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "A quick stun around her, in the middle of her combo.",
+        "fr": "Un stun rapide autour d'elle, en plein combo."
+      },
+      "recharge": [
+        11,
+        7
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -5609,7 +6401,17 @@
         "en": "Fire trail on the ground: get out of it.",
         "fr": "Traînée au sol : sors-en."
       },
-      "effet": "ralentissement"
+      "raison": {
+        "en": "The fire line cuts the fight and burns whoever stays.",
+        "fr": "La ligne de feu coupe le combat et brûle ceux qui restent."
+      },
+      "action": {
+        "sinon": "Leave the fire"
+      },
+      "recharge": [
+        130,
+        80
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -5654,7 +6456,14 @@
         "fr": "Root si E avant."
       },
       "format": "mp4",
-      "effet": "root"
+      "raison": {
+        "en": "If his E hit you first, you are rooted on the spot.",
+        "fr": "Si son E t'a touché avant, tu es bloqué sur place."
+      },
+      "recharge": [
+        11,
+        9
+      ]
     },
     "profil": {
       "role": "mage",
@@ -5755,7 +6564,14 @@
         "en": "Long-range stun. Her E stuns up close.",
         "fr": "Stun de loin. E stun au contact."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "From far away it stuns longer and freezes the area.",
+        "fr": "De loin, il stun plus longtemps et gèle la zone."
+      },
+      "recharge": [
+        120,
+        90
+      ]
     },
     "profil": {
       "role": "tank",
@@ -5804,7 +6620,16 @@
         "en": "Delayed root.",
         "fr": "Root à retardement."
       },
-      "effet": "root"
+      "raison": {
+        "en": "It sticks to one target, then roots everyone around.",
+        "fr": "Ça colle à une cible, puis bloque tout autour."
+      },
+      "action": {
+        "sinon": "Away from minions"
+      },
+      "recharge": [
+        11
+      ]
     },
     "profil": {
       "role": "support",
@@ -5852,7 +6677,17 @@
         "en": "Charms everyone in a line.",
         "fr": "Charme en ligne."
       },
-      "effet": "charme"
+      "raison": {
+        "en": "The wave gets longer with each champion it hits.",
+        "fr": "L'onde va plus loin à chaque champion touché."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        160,
+        120
+      ]
     },
     "profil": {
       "role": "support",
@@ -5895,7 +6730,17 @@
         "en": "Stun. Avoid the centre of his W.",
         "fr": "Stun. Évite le centre de son W."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He slams both sides together and stuns everyone.",
+        "fr": "Il cogne les deux côtés ensemble et stun tout le monde."
+      },
+      "action": {
+        "sinon": "Stay away"
+      },
+      "recharge": [
+        16,
+        10
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -5939,7 +6784,16 @@
         "en": "Boxes that fear you. His R makes a clone.",
         "fr": "Boîtes qui font peur. R crée un clone."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "The box fears you and shoots you while you run.",
+        "fr": "La boîte te fait fuir et te tire dessus."
+      },
+      "action": {
+        "defaut": "Avoid the box"
+      },
+      "recharge": [
+        15
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -6009,12 +6863,23 @@
           "en": "Taunt: he forces you to attack him.",
           "fr": "Provocation : il te force à le taper."
         },
-        "effet": "provocation"
+        "raison": {
+          "en": "His slide taunts you and his team follows.",
+          "fr": "Sa glissade te provoque et son équipe suit."
+        },
+        "recharge": [
+          18,
+          10
+        ]
       },
       "raison": {
         "en": "Blocks every auto attack inside the dome.",
         "fr": "Bloque toutes les autos dans le dôme."
-      }
+      },
+      "recharge": [
+        16,
+        10
+      ]
     },
     "profil": {
       "role": "tank",
@@ -6069,7 +6934,10 @@
         "en": "Transforms and fears everyone in her path.",
         "fr": "Se transforme et fait peur sur son passage."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "She lands on your team as a dragon and sends it running.",
+        "fr": "Elle tombe en dragon sur ton équipe et la fait fuir."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -6117,7 +6985,17 @@
         "en": "Throws you behind him: don't chase him.",
         "fr": "Te jette derrière lui : ne le poursuis pas."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "He throws you behind him, into his poison.",
+        "fr": "Il te jette derrière lui, dans son poison."
+      },
+      "action": {
+        "sinon": "Don't chase him"
+      },
+      "recharge": [
+        10,
+        8
+      ]
     },
     "profil": {
       "role": "tank",
@@ -6167,7 +7045,14 @@
         "en": "A charged stun, and a long-range charge.",
         "fr": "Stun chargé, charge de loin."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "The longer he charges, the longer you fly.",
+        "fr": "Plus il charge, plus tu restes en l'air."
+      },
+      "recharge": [
+        10,
+        6
+      ]
     },
     "profil": {
       "role": "tank",
@@ -6211,7 +7096,14 @@
       "raison": {
         "en": "Your key spell is wasted on her shield.",
         "fr": "Ton sort important est perdu dans son bouclier."
-      }
+      },
+      "action": {
+        "defaut": "Pop her shield"
+      },
+      "recharge": [
+        24,
+        18
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -6260,7 +7152,17 @@
         "en": "Grabs you and carries you away.",
         "fr": "T'attrape et t'emporte."
       },
-      "effet": "suppression"
+      "raison": {
+        "en": "He grabs you and carries you to his team.",
+        "fr": "Il t'attrape et te transporte jusqu'à son équipe."
+      },
+      "action": {
+        "sinon": "Stay out of reach"
+      },
+      "recharge": [
+        120,
+        90
+      ]
     },
     "profil": {
       "role": "tank",
@@ -6307,7 +7209,11 @@
       "raison": {
         "en": "He escapes if you go in too early.",
         "fr": "Il s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        24,
+        16
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -6357,7 +7263,17 @@
         "en": "Area stun.",
         "fr": "Stun de zone."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Your whole team dances for 1.5 seconds.",
+        "fr": "Toute ton équipe danse pendant 1,5 seconde."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        140,
+        100
+      ]
     },
     "profil": {
       "role": "support",
@@ -6402,7 +7318,14 @@
         "en": "Silence area, and a root if you stay.",
         "fr": "Zone de silence, root si tu restes."
       },
-      "effet": "silence"
+      "raison": {
+        "en": "No spells inside, and a root if you stay.",
+        "fr": "Aucun sort dedans, et tu es bloqué si tu restes."
+      },
+      "recharge": [
+        20,
+        16
+      ]
     },
     "profil": {
       "role": "support",
@@ -6447,7 +7370,17 @@
         "en": "Roots you on the way back.",
         "fr": "Root au retour."
       },
-      "effet": "root"
+      "raison": {
+        "en": "The hand grabs you on its way back, not going out.",
+        "fr": "La main t'attrape au retour, pas à l'aller."
+      },
+      "action": {
+        "sinon": "Watch it return"
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -6494,7 +7427,17 @@
         "fr": "Chaîne puis projection. Vole un ult."
       },
       "format": "mp4",
-      "effet": "stun"
+      "raison": {
+        "en": "His chain hits, he flies to you and lifts you.",
+        "fr": "Sa chaîne touche, il vole sur toi et te soulève."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        13,
+        9
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -6544,7 +7487,14 @@
         "en": "Pushes you back, and her spheres stun.",
         "fr": "Te repousse et stun avec ses boules."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Every sphere she pushes into you stuns you.",
+        "fr": "Chaque sphère qu'elle pousse sur toi te stun."
+      },
+      "recharge": [
+        17,
+        15
+      ]
     },
     "profil": {
       "role": "mage",
@@ -6592,7 +7542,17 @@
         "en": "Stuns at 3 stacks. Can swallow you.",
         "fr": "Stun à 3 marques. Peut t'avaler."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "At 3 stacks his tongue stuns, then he swallows you.",
+        "fr": "À 3 marques, sa langue te stun, puis il t'avale."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        7,
+        5
+      ]
     },
     "profil": {
       "role": "tank",
@@ -6641,7 +7601,14 @@
         "en": "Throws you. Don't dash through her E.",
         "fr": "Te projette. Évite de dash dans son E."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "She throws you onto her field of rocks.",
+        "fr": "Elle te jette sur son champ de pierres."
+      },
+      "recharge": [
+        14,
+        8
+      ]
     },
     "profil": {
       "role": "mage",
@@ -6687,7 +7654,11 @@
       "raison": {
         "en": "You lose sight of him just before the blades return.",
         "fr": "Tu le perds de vue juste avant le retour des lames."
-      }
+      },
+      "recharge": [
+        100,
+        60
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -6735,7 +7706,17 @@
         "en": "Stun, then his team becomes invulnerable.",
         "fr": "Stun, puis équipe invincible."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "The beam takes a second to fire, then stuns the line.",
+        "fr": "Le rayon part après une seconde, puis stun la ligne."
+      },
+      "action": {
+        "sinon": "Leave the beam"
+      },
+      "recharge": [
+        16,
+        12
+      ]
     },
     "profil": {
       "role": "support",
@@ -6790,7 +7771,13 @@
         "en": "Blind: your auto attacks miss, so wait it out. Spells still land.",
         "fr": "Aveuglé : tes autos ratent, attends la fin. Les sorts passent."
       },
-      "effet": "aveuglement"
+      "raison": {
+        "en": "Your autos all miss for a few seconds.",
+        "fr": "Toutes tes autos ratent pendant quelques secondes."
+      },
+      "recharge": [
+        7
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -6841,7 +7828,17 @@
         "fr": "Grappin, puis te repousse."
       },
       "format": "mp4",
-      "effet": "attraction"
+      "raison": {
+        "en": "Hooked, you get his flay and his walls right after.",
+        "fr": "Un grab, puis son balayage et ses murs dans la foulée."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        19,
+        9
+      ]
     },
     "profil": {
       "role": "support",
@@ -6887,7 +7884,13 @@
         "en": "Knocks you far away.",
         "fr": "Te repousse loin."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "Your dive ends there: she blasts you far away.",
+        "fr": "Ton plongeon s'arrête là : elle t'éjecte très loin."
+      },
+      "recharge": [
+        100
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -6942,7 +7945,11 @@
       "raison": {
         "en": "The pillar cuts your path and slows you.",
         "fr": "Le pilier te coupe la route et te ralentit."
-      }
+      },
+      "recharge": [
+        21,
+        15
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -6991,7 +7998,11 @@
       "raison": {
         "en": "Your damage can't kill him for 5 seconds.",
         "fr": "Tes dégâts ne peuvent pas le tuer pendant 5 secondes."
-      }
+      },
+      "recharge": [
+        120,
+        80
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7044,7 +8055,16 @@
         "fr": "Carte jaune, stun ciblé."
       },
       "format": "mp4",
-      "effet": "stun"
+      "raison": {
+        "en": "A sure stun, and his team only has to shoot.",
+        "fr": "Un stun garanti, son équipe n'a plus qu'à tirer."
+      },
+      "action": {
+        "sinon": "Back off if yellow"
+      },
+      "recharge": [
+        6
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7089,7 +8109,13 @@
       "raison": {
         "en": "You don't see him coming until he shoots.",
         "fr": "Tu ne le vois pas arriver avant qu'il tire."
-      }
+      },
+      "action": {
+        "defaut": "Watch your flanks"
+      },
+      "recharge": [
+        16
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -7137,7 +8163,13 @@
         "en": "His first auto stuns. Recast, he ignores CC.",
         "fr": "Stun à sa première auto. Relancé, il ignore les CC."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He catches you easily and his first hit stuns.",
+        "fr": "Il te rattrape facilement et son premier coup stun."
+      },
+      "recharge": [
+        6
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7189,7 +8221,14 @@
         "en": "Flips you, then executes you.",
         "fr": "Te retourne, puis exécute."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "He flips you behind him, then finishes you with R.",
+        "fr": "Il te retourne derrière lui, puis t'achève avec son R."
+      },
+      "recharge": [
+        16,
+        14
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7239,7 +8278,17 @@
         "fr": "Root qui se propage."
       },
       "format": "mp4",
-      "effet": "root"
+      "raison": {
+        "en": "The root jumps from you to your allies nearby.",
+        "fr": "Le root passe de toi à tes alliés proches."
+      },
+      "action": {
+        "sinon": "Spread out"
+      },
+      "recharge": [
+        100,
+        60
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -7288,7 +8337,14 @@
         "en": "Knocks you back, and stuns you against a wall.",
         "fr": "Te repousse, stun contre un mur."
       },
-      "effet": "mur"
+      "raison": {
+        "en": "Knocked into a wall, you are stunned for 1.5 seconds.",
+        "fr": "Projeté contre un mur, tu es stun 1,5 seconde."
+      },
+      "recharge": [
+        20,
+        12
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -7340,7 +8396,14 @@
         "en": "Cage: don't touch the edges.",
         "fr": "Cage : ne touche pas les bords."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Touch the edge and his burst lands for sure.",
+        "fr": "Touche le bord et tout son burst passe."
+      },
+      "recharge": [
+        20,
+        14
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7385,7 +8448,17 @@
         "en": "Knocks you up.",
         "fr": "Te projette."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "Knocked up, his laser can't miss you.",
+        "fr": "En l'air, tu ne peux plus éviter son laser."
+      },
+      "action": {
+        "sinon": "Keep moving"
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7434,7 +8507,10 @@
         "en": "Her next spell fears you.",
         "fr": "Peur sur son prochain sort."
       },
-      "effet": "peur"
+      "raison": {
+        "en": "Her next spell fears you and stops your dash.",
+        "fr": "Son prochain sort te fait fuir et coupe ton dash."
+      }
     },
     "profil": {
       "role": "mage",
@@ -7478,7 +8554,17 @@
         "en": "Targeted: a dash is not enough to avoid it.",
         "fr": "Ciblé : un dash ne suffit pas à l'éviter."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "She locks onto you and nobody can stop her.",
+        "fr": "Elle te verrouille et personne ne peut l'arrêter."
+      },
+      "action": {
+        "sinon": "Stay near allies"
+      },
+      "recharge": [
+        140,
+        90
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7527,7 +8613,16 @@
         "en": "Charged stun.",
         "fr": "Stun chargé."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "The longer he charges, the longer you are stunned.",
+        "fr": "Plus il charge, plus le stun dure."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        8
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7575,7 +8670,14 @@
         "en": "The area stuns you if you stay.",
         "fr": "Zone qui stun si tu restes."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "Stay a little too long inside and you are stunned.",
+        "fr": "Si tu restes un peu trop dedans, tu es stun."
+      },
+      "recharge": [
+        17,
+        13
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7622,7 +8724,11 @@
       "raison": {
         "en": "Your key spells hit nothing for 2 seconds.",
         "fr": "Tes gros sorts ne touchent rien pendant 2 secondes."
-      }
+      },
+      "recharge": [
+        28,
+        16
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7673,7 +8779,14 @@
         "en": "Targeted stun at close range.",
         "fr": "Stun ciblé au contact."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "He runs you down and his first hit stuns.",
+        "fr": "Il te rattrape et son premier coup te stun."
+      },
+      "recharge": [
+        12,
+        10
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7725,7 +8838,17 @@
         "fr": "Suppression, puis peur."
       },
       "format": "mp4",
-      "effet": "suppression"
+      "raison": {
+        "en": "He leaps from afar and holds you for 1.5 seconds.",
+        "fr": "Il bondit de loin et te bloque 1,5 seconde."
+      },
+      "action": {
+        "sinon": "Sidestep it"
+      },
+      "recharge": [
+        110,
+        70
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7772,7 +8895,14 @@
         "en": "Knocks you up twice.",
         "fr": "Te projette deux fois."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He spins into your team and lifts everyone twice.",
+        "fr": "Il tourne dans ton équipe et soulève tout le monde deux fois."
+      },
+      "recharge": [
+        130,
+        110
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7828,7 +8958,11 @@
       "raison": {
         "en": "Your engage hits nothing, then her feathers root you.",
         "fr": "Ton engage ne touche rien, puis ses plumes t'immobilisent."
-      }
+      },
+      "recharge": [
+        140,
+        100
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -7878,7 +9012,17 @@
         "en": "Stun, longer from far away.",
         "fr": "Stun, plus long de loin."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "The farther it flies, the longer you are stunned.",
+        "fr": "Plus elle vient de loin, plus le stun dure."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        13,
+        11
+      ]
     },
     "profil": {
       "role": "mage",
@@ -7924,7 +9068,17 @@
         "en": "Knocks you up on the 3rd hit.",
         "fr": "Te projette au 3e coup."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "His third hit in a row knocks you up.",
+        "fr": "Son troisième coup d'affilée te soulève."
+      },
+      "action": {
+        "sinon": "Avoid the third hit"
+      },
+      "recharge": [
+        7,
+        5
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -7979,7 +9133,13 @@
         "en": "Tornado, then R.",
         "fr": "Tornade puis R."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "If the tornado lands, his R follows at once.",
+        "fr": "Si la tornade touche, son R suit aussitôt."
+      },
+      "action": {
+        "sinon": "Dodge the third Q"
+      }
     },
     "profil": {
       "role": "combattant",
@@ -8034,7 +9194,13 @@
         "en": "Knocks you up, then R in a line.",
         "fr": "Te projette, puis R en ligne."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He dashes with the gust and lifts whoever it hits.",
+        "fr": "Il fonce avec la rafale et soulève ceux qu'elle touche."
+      },
+      "action": {
+        "sinon": "Dodge the third Q"
+      }
     },
     "profil": {
       "role": "combattant",
@@ -8082,7 +9248,11 @@
       "raison": {
         "en": "You are stuck, with his ghouls on top of you.",
         "fr": "Tu es coincé avec ses goules sur le dos."
-      }
+      },
+      "recharge": [
+        20,
+        12
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -8126,7 +9296,14 @@
       "raison": {
         "en": "Her attacks and spells all get much stronger.",
         "fr": "Ses autos et ses sorts deviennent bien plus forts."
-      }
+      },
+      "action": {
+        "defaut": "Back off"
+      },
+      "recharge": [
+        100,
+        80
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -8231,7 +9408,17 @@
         "en": "Pulls you in, then his Q knocks you up. Can revive.",
         "fr": "T'attire, puis Q te projette. Peut ressusciter."
       },
-      "effet": "attraction"
+      "raison": {
+        "en": "His spear pulls you back into the melee.",
+        "fr": "Sa lance te ramène dans la mêlée."
+      },
+      "action": {
+        "sinon": "Stay out of reach"
+      },
+      "recharge": [
+        14,
+        12
+      ]
     },
     "profil": {
       "role": "combattant",
@@ -8284,7 +9471,17 @@
         "en": "Leaps from far away and knocks you up.",
         "fr": "Saute de loin et te projette."
       },
-      "effet": "projection"
+      "raison": {
+        "en": "He flies in from off-screen onto your team.",
+        "fr": "Il arrive de hors de l'écran sur ton équipe."
+      },
+      "action": {
+        "sinon": "Leave the circle"
+      },
+      "recharge": [
+        21,
+        9
+      ]
     },
     "profil": {
       "role": "tank",
@@ -8334,7 +9531,14 @@
       "raison": {
         "en": "You can't hit him, then his mark explodes for huge damage.",
         "fr": "Impossible à toucher, puis sa marque explose et fait très mal."
-      }
+      },
+      "action": {
+        "sinon": "Stay near allies"
+      },
+      "recharge": [
+        120,
+        100
+      ]
     },
     "profil": {
       "role": "assassin",
@@ -8386,7 +9590,11 @@
       "raison": {
         "en": "She escapes if you go in too early.",
         "fr": "Elle s'échappe si tu y vas trop tôt."
-      }
+      },
+      "recharge": [
+        24,
+        18
+      ]
     },
     "profil": {
       "role": "tireur",
@@ -8436,7 +9644,14 @@
         "en": "Knocks you back.",
         "fr": "Te repousse."
       },
-      "effet": "poussee"
+      "raison": {
+        "en": "It blows you away, or straight into his team.",
+        "fr": "Ça t'éjecte, parfois droit vers son équipe."
+      },
+      "recharge": [
+        20,
+        12
+      ]
     },
     "profil": {
       "role": "mage",
@@ -8488,7 +9703,17 @@
         "en": "A double bomb stuns. His R revives.",
         "fr": "Double bombe qui stun. R ressuscite."
       },
-      "effet": "stun"
+      "raison": {
+        "en": "One bomb hurts, two in a row stun you.",
+        "fr": "Une bombe fait mal, deux de suite te stun."
+      },
+      "action": {
+        "sinon": "Avoid the second bomb"
+      },
+      "recharge": [
+        10,
+        8
+      ]
     },
     "profil": {
       "role": "support",
@@ -8534,7 +9759,17 @@
         "en": "The bubble puts you to sleep.",
         "fr": "Bulle qui endort."
       },
-      "effet": "sommeil"
+      "raison": {
+        "en": "Asleep, you take her biggest hit at full damage.",
+        "fr": "Endormi, tu prends son plus gros coup de plein fouet."
+      },
+      "action": {
+        "sinon": "Stay behind minions"
+      },
+      "recharge": [
+        18,
+        14
+      ]
     },
     "profil": {
       "role": "mage",
@@ -8589,7 +9824,13 @@
         "en": "Root, then knock-up.",
         "fr": "Root, puis projection."
       },
-      "effet": "root"
+      "raison": {
+        "en": "It goes through minions, and her plants finish you.",
+        "fr": "Ça traverse les sbires, et ses plantes t'achèvent."
+      },
+      "recharge": [
+        11
+      ]
     },
     "profil": {
       "role": "mage",

@@ -110,7 +110,7 @@ export function actionPour(ennemi, moi) {
     const esquive = esquiveUtile(moi, menace);
     if (esquive) return `Save your ${esquive.sort === 'P' ? 'passive' : esquive.sort}`;
   }
-  return ACTIONS[menace.forme];
+  return a.sinon ?? ACTIONS[menace.forme];
 }
 
 /**
@@ -124,7 +124,7 @@ export function motifPour(ennemi, moi) {
   if (menace.antiAutos && p.attaque === 'autos') return { motif: 'autos' };
 
   const assassin = estFragile(moi) && ennemi.profil.role === 'assassin';
-  if (menace.raison && !menace.antiAutos) return assassin ? { motif: 'fragile' } : null;
+  if (!menace.effets.length) return assassin ? { motif: 'fragile' } : null;
 
   const vise = menace.forme === 'cible';
   const esquive = esquiveUtile(moi, menace);
@@ -222,9 +222,15 @@ export function briefing(ennemis, moi, lane) {
     action: actionPour(champion, moi),
     motif: motifPour(champion, moi),
   }));
+  const cartes = menaces.slice(0, 3);
+  // Le même motif sur deux cartes : `rang` fait choisir une autre phrase.
+  cartes.forEach((carte, i) => {
+    const deja = cartes.slice(0, i).filter((c) => c.motif?.motif === carte.motif?.motif);
+    if (carte.motif) carte.motif = { ...carte.motif, rang: deja.length };
+  });
   return {
     menaces,
-    cartes: menaces.slice(0, 3),
+    cartes,
     focus: focusPour(ennemis, moi),
     bottes: bottesPour(ennemis, moi),
     difficulte: moi ? difficultePour(ennemis, moi, lane) : null,

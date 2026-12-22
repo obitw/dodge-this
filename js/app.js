@@ -57,11 +57,12 @@ function creerCarte(champion, sort) {
 
   const touche = el('i');
   const nom = el('span');
+  const recharge = el('small');
   const action = el('b');
   const raison = el('p');
   media.append(video, touche, page);
-  const carte = el('section', { className: 't' }, media, el('div', { className: 'x' }, nom, action, raison));
-  return { carte, video, touche, page, nom, action, raison };
+  const carte = el('section', { className: 't' }, media, el('div', { className: 'x' }, el('div', { className: 'n' }, nom, recharge), action, raison));
+  return { carte, video, touche, page, nom, recharge, action, raison };
 }
 
 function afficherCartes(liste) {
@@ -82,7 +83,9 @@ function afficherCartes(liste) {
     c.page.href = pageChampion(champion, i18n.langue);
     c.nom.textContent = i18n.nom(champion);
     if (c.action.textContent !== i18n.action(action)) c.action.textContent = i18n.action(action);
-    c.raison.textContent = i18n.pourquoi(sort, motif);
+    c.raison.textContent = i18n.pourquoi(sort, motif, moi);
+    const recharge = i18n.recharge(sort);
+    c.recharge.replaceChildren(...(recharge ? [el('span', { textContent: `${i18n.t.recharge} ` }), recharge] : []));
   });
   for (const [cle, { carte }] of cartes) {
     if (!gardees.has(cle)) { carte.remove(); cartes.delete(cle); }

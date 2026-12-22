@@ -10,7 +10,18 @@ const ACTIONS_FR = {
   'Jump on them': 'Saute dessus', 'Leave the cone': 'Sors du cône', 'Avoid the 1v1': 'Évite le 1v1',
   'Avoid her ball': 'Évite sa boule', 'Leave the dome': 'Sors du dôme', 'Go around it': 'Contourne le pilier',
   'Avoid the edge': 'Évite le bord', 'Bait her fear': 'Attends sa peur', 'Break the wall': 'Casse le mur',
-  'Kill her host': 'Tue son allié',
+  'Kill her host': 'Tue son allié', 'Stay behind minions': 'Derrière tes sbires',
+  'Away from minions': 'Loin des sbires', 'Leave the circle': 'Sors du cercle', 'Back off if charged': 'Recule si chargée',
+  'Stay in the open': 'Reste à découvert', 'Avoid the traps': 'Évite ses pièges', 'Keep moving': 'Bouge sans arrêt',
+  'Stay out of reach': 'Reste hors de portée', 'Spread out': 'Ne vous groupez pas', 'Avoid the middle': 'Évite le milieu',
+  'Avoid his flag': 'Évite son drapeau', 'Avoid hammer form': 'Évite sa forme marteau', 'Watch her support': 'Surveille son support',
+  'Keep him in front': 'Garde-le devant toi', 'Dodge her spells first': "Esquive ses sorts d'abord",
+  'Bait the polymorph': 'Attends son polymorphe', 'Stay near allies': 'Reste en groupe', 'Avoid the ghost': 'Évite son fantôme',
+  'Leave the fire': 'Sors du feu', 'Avoid the box': 'Évite sa boîte', "Don't chase him": 'Ne le poursuis pas',
+  'Watch it return': 'Évite le retour', 'Leave the beam': 'Sors du rayon', 'Back off if yellow': 'Recule si jaune',
+  'Avoid the third hit': 'Évite le 3e coup', 'Dodge the third Q': 'Esquive le 3e Q', 'Avoid the second bomb': 'Évite la 2e bombe',
+  'Wait for his E': 'Attends son E', 'Wait for his Q': 'Attends son Q', 'Avoid the kegs': 'Évite ses barils',
+  'Leave the smoke': 'Sors de la fumée', 'Pop her shield': 'Casse son bouclier', 'Watch your flanks': 'Surveille les côtés',
 };
 
 // Noms courts, tirés des noms officiels du jeu en français.
@@ -32,27 +43,54 @@ const TEXTES = {
     focus: { viser: 'Focus', engager: 'Engage', proteger: 'Protect' },
     carry: (nom) => `Your carry from ${nom}`,
     niveaux: ['Very easy', 'Easy', 'Medium', 'Hard', 'Very hard'],
-    effets: {
-      stun: "Stuns you: you can't do anything.", root: 'Roots you in place.', charme: 'Charms you: you lose control.',
-      projection: 'Knocks you up: you can do nothing.', poussee: 'Throws you out of position.',
-      mur: 'Knocks you back, and stuns you near a wall.', attraction: 'Drags you into their team.',
-      suppression: 'Locks you down completely.', peur: 'Fears you: you lose control.',
-      provocation: 'Forces you to attack them.', silence: "Silences you: you can't cast.",
-      sommeil: 'Puts you to sleep: the next hit hurts more.', polymorphe: 'No attacks and no spells for you.',
-      folie: 'Makes you attack your allies.', aveuglement: 'Your auto attacks miss.',
-      ralentissement: 'Slows you a lot.',
-    },
+    recharge: 'Cooldown',
     motifs: {
-      autos: () => 'Your damage comes from autos.',
-      fragile: () => 'You are fragile: one combo can kill you.',
-      garder: (s) => `Your ${s} avoids it, so don't waste it.`,
-      aussi: (s) => `Your ${s} avoids it too.`,
-      dashInutile: (s) => `It's targeted: your ${s} won't avoid it.`,
-      cible: () => "It's targeted: your kit can't avoid it.",
-      engage: () => 'It stops your engage.',
-      approche: () => 'You have to walk up, with nothing to dodge it.',
-      contact: () => 'You fight up close, right where it hits.',
-      sansIssue: () => 'If it lands, you have no way out.',
+      autos: [(n) => `${n} relies on auto attacks.`],
+      fragile: [
+        (n) => `${n} dies in one combo.`,
+        () => 'One combo is enough to kill you.',
+        () => 'You are the target: stay with your team.',
+      ],
+      garder: [
+        (n, s) => `Your ${s} avoids it: don't waste it.`,
+        (n, s) => `Your ${s} works on this one too.`,
+        (n, s) => `Here again, your ${s} saves you.`,
+      ],
+      aussi: [
+        (n, s) => `Your ${s} avoids it too.`,
+        (n, s) => `Your ${s} works here as well.`,
+        (n, s) => `Here again, your ${s} saves you.`,
+      ],
+      dashInutile: [
+        (n, s) => `It's targeted: your ${s} won't avoid it.`,
+        (n, s) => `Targeted too: your ${s} is no help.`,
+        () => 'Also targeted: only distance helps.',
+      ],
+      cible: [
+        (n) => `It's targeted: ${n} can't dodge it.`,
+        () => 'Targeted too: only distance helps.',
+        () => 'Also targeted: let them waste it first.',
+      ],
+      engage: [
+        (n) => `It stops ${n}'s engage.`,
+        () => 'Go in once it has been used.',
+        () => 'Your team fights without its tank.',
+      ],
+      approche: [
+        (n) => `${n} has nothing to dodge it.`,
+        () => 'Go in once it has been used.',
+        () => 'You have to come close to deal damage.',
+      ],
+      contact: [
+        (n) => `${n} fights up close, right in it.`,
+        () => 'Go in once it has been used.',
+        () => 'You have to come close to deal damage.',
+      ],
+      sansIssue: [
+        (n) => `${n} has no spell to dodge it.`,
+        () => 'Only your positioning saves you.',
+        () => 'Keep your distance: you have no escape.',
+      ],
     },
   },
   fr: {
@@ -67,27 +105,54 @@ const TEXTES = {
     focus: { viser: 'Focus', engager: 'Engage', proteger: 'Protège' },
     carry: (nom) => `Ton carry de ${nom}`,
     niveaux: ['Très facile', 'Facile', 'Moyenne', 'Difficile', 'Très difficile'],
-    effets: {
-      stun: 'Te stun : tu ne peux plus rien faire.', root: "T'immobilise sur place.", charme: 'Te charme : tu perds le contrôle.',
-      projection: 'Te projette : tu ne peux rien faire.', poussee: "T'éjecte loin de ta position.",
-      mur: 'Te repousse, et te stun près d\'un mur.', attraction: "T'attire dans leur équipe.",
-      suppression: 'Te bloque complètement.', peur: 'Te fait fuir : tu perds le contrôle.',
-      provocation: 'Te force à attaquer.', silence: 'Te réduit au silence : plus de sorts.',
-      sommeil: "T'endort : le coup suivant fait plus mal.", polymorphe: 'Plus d\'autos ni de sorts pour toi.',
-      folie: 'Te fait taper tes alliés.', aveuglement: 'Tes autos ratent.',
-      ralentissement: 'Te ralentit beaucoup.',
-    },
+    recharge: 'Recharge',
     motifs: {
-      autos: () => 'Tes dégâts viennent des autos.',
-      fragile: () => 'Tu es fragile : un combo peut te tuer.',
-      garder: (s) => `Ton ${s} l'évite : ne le gâche pas.`,
-      aussi: (s) => `Ton ${s} l'évite aussi.`,
-      dashInutile: (s) => `C'est ciblé : ton ${s} ne l'évite pas.`,
-      cible: () => "C'est ciblé : ton kit ne peut pas l'éviter.",
-      engage: () => 'Ça coupe ton engage.',
-      approche: () => "Tu dois t'approcher, sans rien pour l'esquiver.",
-      contact: () => 'Tu te bats au contact, pile dans sa zone.',
-      sansIssue: () => "S'il te touche, tu n'as aucune issue.",
+      autos: [(n) => `${n} dépend de ses autos.`],
+      fragile: [
+        (n) => `${n} meurt en un combo.`,
+        () => 'Un seul combo suffit à te tuer.',
+        () => 'Tu es sa cible : reste avec ton équipe.',
+      ],
+      garder: [
+        (n, s) => `Ton ${s} l'évite : ne le gâche pas.`,
+        (n, s) => `Ton ${s} marche aussi sur celui-là.`,
+        (n, s) => `Là encore, ton ${s} te sauve.`,
+      ],
+      aussi: [
+        (n, s) => `Ton ${s} l'évite aussi.`,
+        (n, s) => `Ton ${s} marche ici aussi.`,
+        (n, s) => `Là encore, ton ${s} te sauve.`,
+      ],
+      dashInutile: [
+        (n, s) => `C'est ciblé : ton ${s} ne l'évite pas.`,
+        (n, s) => `Ciblé aussi : ton ${s} n'aide pas.`,
+        () => 'Ciblé aussi : seule la distance aide.',
+      ],
+      cible: [
+        (n) => `C'est ciblé : ${n} ne peut pas l'éviter.`,
+        () => 'Ciblé aussi : seule la distance aide.',
+        () => "Ciblé aussi : attends qu'il soit utilisé.",
+      ],
+      engage: [
+        (n) => `Ça coupe l'engage de ${n}.`,
+        () => 'Engage une fois que le sort est parti.',
+        () => 'Ton équipe se bat sans son tank.',
+      ],
+      approche: [
+        (n) => `${n} n'a rien pour l'esquiver.`,
+        () => 'Vas-y une fois que le sort est parti.',
+        () => "Tu dois t'approcher pour taper.",
+      ],
+      contact: [
+        (n) => `${n} se bat au contact, en plein dedans.`,
+        () => 'Vas-y une fois que le sort est parti.',
+        () => "Tu dois t'approcher pour taper.",
+      ],
+      sansIssue: [
+        (n) => `${n} n'a aucun sort pour l'esquiver.`,
+        () => 'Seul ton placement te sauve.',
+        () => "Garde tes distances : tu n'as pas de fuite.",
+      ],
     },
   },
 };
@@ -98,18 +163,24 @@ export function traducteur(langue) {
   const t = TEXTES[langue] ?? TEXTES.en;
   const fr = t === TEXTES.fr;
   const texte = (v) => (typeof v === 'string' ? v : v[fr ? 'fr' : 'en']);
+  const nom = (champion) => (fr && champion.nomFr) || champion.nom;
   return {
     langue: fr ? 'fr' : 'en',
     t,
-    nom: (champion) => (fr && champion.nomFr) || champion.nom,
+    nom,
     /** Texte de la base : une chaîne commune, ou { en, fr }. */
     texte,
     /** Ce que fait le sort, puis pourquoi c'est grave pour le champion joué. */
-    pourquoi: (sort, motif) => {
-      const effet = sort.raison ? texte(sort.raison) : t.effets[sort.effet];
-      const touche = motif?.sort === 'P' ? t.passif.toLowerCase() : motif?.sort;
-      return motif ? `${effet} ${t.motifs[motif.motif](touche)}` : effet;
+    pourquoi: (sort, motif, moi) => {
+      const effet = texte(sort.raison);
+      if (!motif) return effet;
+      const phrases = t.motifs[motif.motif];
+      const touche = motif.sort === 'P' ? t.passif.toLowerCase() : motif.sort;
+      return `${effet} ${phrases[(motif.rang ?? 0) % phrases.length](nom(moi), touche)}`;
     },
+    /** « 19 → 9 s » : au premier niveau du sort, puis au dernier. */
+    recharge: ({ recharge }) => (recharge
+      ? `${recharge.map((s) => s.toLocaleString(fr ? 'fr' : 'en')).join(' → ')} s` : ''),
     bottes: (nom) => (fr && BOTTES_FR[nom]) || nom,
     action: (a) => {
       if (!fr) return a;

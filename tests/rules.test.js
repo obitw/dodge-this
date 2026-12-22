@@ -24,15 +24,15 @@ const ATTENDU = {
     focus: 'viser Jinx', bottes: "Mercury's",
   },
   Jinx: {
-    cartes: ['Jax E : Back off', 'Leona E : Sidestep it', 'TwistedFate W : Stay away'],
+    cartes: ['Jax E : Back off', 'Leona E : Sidestep it', 'TwistedFate W : Back off if yellow'],
     focus: 'viser Jinx', bottes: "Berserker's",
   },
   Ahri: {
-    cartes: ['Leona E : Sidestep it', 'TwistedFate W : Stay away', 'Zed R : Stay away'],
+    cartes: ['Leona E : Sidestep it', 'TwistedFate W : Back off if yellow', 'Zed R : Stay near allies'],
     focus: 'viser Jinx', bottes: "Sorcerer's",
   },
   Leona: {
-    cartes: ['TwistedFate W : Stay away', 'Leona E : Sidestep it', 'Jax E : Stay away'],
+    cartes: ['TwistedFate W : Back off if yellow', 'Leona E : Sidestep it', 'Jax E : Stay away'],
     focus: 'engager Jinx', bottes: "Mercury's",
   },
   Zed: {
@@ -62,12 +62,12 @@ test('les assassins font peur aux carrys, pas aux tanks', () => {
 test("l'esquive affichée marche vraiment contre le sort", () => {
   assert.equal(actionPour(c('Vi'), c('MasterYi')), 'Save your Q');
   assert.equal(actionPour(c('Vi'), c('Sivir')), 'Save your E');
-  assert.equal(actionPour(c('Vi'), c('Ezreal')), 'Stay away'); // un dash n'évite pas un sort ciblé
+  assert.equal(actionPour(c('Vi'), c('Ezreal')), 'Stay near allies'); // un dash n'évite pas un sort ciblé
   assert.equal(actionPour(c('Malphite'), c('Ezreal')), 'Save your E'); // mais évite une charge
-  assert.equal(actionPour(c('Vi'), c('Gangplank')), 'Stay away'); // une projection ne se retire pas
+  assert.equal(actionPour(c('Vi'), c('Gangplank')), 'Stay near allies'); // une projection ne se retire pas
   assert.equal(actionPour(c('Pantheon'), c('Olaf')), 'Save your R');
   assert.equal(actionPour(c('Tristana'), c('Yasuo')), 'Save your W'); // projectile
-  assert.equal(actionPour(c('Vi'), c('Yasuo')), 'Stay away');
+  assert.equal(actionPour(c('Vi'), c('Yasuo')), 'Stay near allies');
   assert.equal(actionPour(c('Pantheon'), c('Kayle')), 'Stay away'); // invulnérable, mais stun quand même
 });
 
@@ -151,4 +151,16 @@ test('la raison dépend du champion joué', () => {
   assert.deepEqual(motif('Zed', 'Jinx'), { motif: 'fragile' });
   assert.equal(motif('Zed', 'Malphite'), null);
   assert.equal(motifPour(c('Zed')), null);
+});
+
+test('deux cartes ne donnent jamais la même raison mot pour mot', () => {
+  const { cartes } = briefing(equipe('Darius', 'LeeSin', 'Ahri', 'Ezreal', 'Thresh'), c('Jinx'));
+  assert.deepEqual(cartes.map((x) => x.motif.rang), [0, 1, 0]);
+});
+
+test("les sbires protègent d'un hook, pas de l'épée de Leona", () => {
+  assert.equal(actionPour(c('Thresh'), c('Jinx')), 'Stay behind minions');
+  assert.equal(actionPour(c('Leona'), c('Jinx')), 'Sidestep it');
+  assert.equal(actionPour(c('TwistedFate'), c('Jinx')), 'Back off if yellow');
+  assert.equal(actionPour(c('TwistedFate'), c('MasterYi')), 'Save your Q');
 });
