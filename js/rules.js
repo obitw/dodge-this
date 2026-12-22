@@ -181,12 +181,11 @@ export function bottesPour(ennemis, moi) {
     return m.niveau >= 4 && aDesCC(m);
   }).length;
   const seuil = habitude.ferme ? { cc: 4, ap: 5, ad: 5 } : { cc: 2, ap: 3, ad: 4 };
-  const choix = (nom, defensif) => ({ nom, ap, ad, cc, defensif });
 
-  if (cc >= seuil.cc || ap >= seuil.ap) return choix("Mercury's", true);
-  if (ad >= seuil.ad) return choix('Steelcaps', true);
-  if (habitude.nom !== 'defense') return choix(habitude.nom, false);
-  return choix(ap + cc >= ad ? "Mercury's" : 'Steelcaps', true);
+  if (cc >= seuil.cc || ap >= seuil.ap) return { nom: "Mercury's" };
+  if (ad >= seuil.ad) return { nom: 'Steelcaps' };
+  if (habitude.nom !== 'defense') return { nom: habitude.nom };
+  return { nom: ap + cc >= ad ? "Mercury's" : 'Steelcaps' };
 }
 
 // Seuils tirés de parties au hasard (300 par champion) : environ 10 % sont au niveau 1

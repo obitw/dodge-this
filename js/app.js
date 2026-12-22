@@ -121,22 +121,8 @@ function afficherLane(lane) {
   }));
 }
 
-function raisonDifficulte({ difficulte, menaces }, lane) {
-  const { t, nom, liste } = i18n;
-  const sorts = difficulte.sansReponse.map((c) => {
-    const { sort } = menaces.find((m) => m.champion === c);
-    return `${nom(c)} ${nomTouche(sort.sorts[0])}`;
-  });
-  return [
-    t.dangers(nom(moi), liste(menaces.slice(0, 3).map((m) => nom(m.champion)))),
-    sorts.length && t.sansReponse(liste(sorts)),
-    lane && t.compteDouble(nom(lane)),
-    t.estimation,
-  ].filter(Boolean).join(' ');
-}
-
 function afficher() {
-  const { t, nom, texte } = i18n;
+  const { t, nom } = i18n;
   const { trouves, inconnus } = recherche.analyser(champFoe.value);
   ennemis = trouves;
   if (laneChoisie && !ennemis.includes(laneChoisie)) laneChoisie = undefined;
@@ -165,20 +151,8 @@ function afficher() {
   $('bottes').textContent = b.bottes.nom;
   image($('focus-img'), imagePortrait(b.focus.cible));
   image($('bottes-img'), imageBottes(b.bottes.nom));
-  const niveau = b.difficulte ? t.niveaux[b.difficulte.niveau - 1] : t.choisir;
-  $('difficulte').textContent = niveau;
+  $('difficulte').textContent = b.difficulte ? t.niveaux[b.difficulte.niveau - 1] : t.choisir;
   $('jauge').dataset.niveau = b.difficulte?.niveau ?? 0;
-
-  const ligne = (titre, ...suite) => el('p', {}, el('strong', { textContent: titre }), ' ', ...suite);
-  $('details').replaceChildren(
-    ...b.menaces.map(({ champion, sort, action, motif }) => ligne(
-      `${nom(champion)}, ${texte(sort.libelle)}${t.deuxPoints} ${i18n.action(action)}.`,
-      `${i18n.pourquoi(sort, motif)} ${texte(sort.visuel)} ${texte(sort.conseil)} `, lien(champion, t.sorts),
-    )),
-    ligne(`${t.bottes}${t.deuxPoints} ${b.bottes.nom}.`, t.raisonBottes(b.bottes)),
-    ...(b.difficulte
-      ? [ligne(`${t.difficulte}${t.deuxPoints} ${niveau}.`, raisonDifficulte(b, lane))] : []),
-  );
 }
 
 // ---- Langue et partage
