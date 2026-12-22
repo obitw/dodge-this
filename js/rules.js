@@ -6,11 +6,11 @@ const PAR_DEFAUT = {
 const profilDe = (moi) => moi?.profil ?? PAR_DEFAUT;
 
 const ACTIONS = {
-  ligne: 'Pas de côté',
-  zone: 'Évite la zone',
-  cible: 'Reste loin',
-  saut: 'Recule vite',
-  autour: 'Attends la fin',
+  ligne: 'Sidestep it',
+  zone: 'Leave the area',
+  cible: 'Stay away',
+  saut: 'Back off',
+  autour: 'Wait it out',
 };
 
 // CC qu'on peut annuler ou ignorer. Une projection ou une suppression ne se retire pas.
@@ -91,11 +91,11 @@ export function actionPour(ennemi, moi) {
   if (a.autos && p.attaque === 'autos') return a.autos;
   if (a.melee && p.portee === 'melee') return a.melee;
   if (a.defaut) return a.defaut;
-  // Pas de côté et « Évite la zone » suffisent pour le reste : on garde l'esquive pour
+  // « Sidestep it » et « Leave the area » suffisent pour le reste : on garde l'esquive pour
   // ce qui ne s'évite pas à pied.
   if (menace.forme === 'cible' || menace.forme === 'saut') {
     const esquive = esquiveUtile(moi, menace);
-    if (esquive) return `Garde ton ${esquive.sort === 'P' ? 'passif' : esquive.sort}`;
+    if (esquive) return `Save your ${esquive.sort === 'P' ? 'passive' : esquive.sort}`;
   }
   return ACTIONS[menace.forme];
 }
@@ -110,7 +110,7 @@ export function focusPour(ennemis, moi) {
     const assassins = ennemis.filter((c) => c.profil.role === 'assassin');
     const tireur = { profil: { ...PAR_DEFAUT, role: 'tireur', portee: 'distance', attaque: 'autos' } };
     const cible = classerMenaces(assassins.length ? assassins : ennemis, tireur)[0];
-    return { type: 'proteger', titre: 'Protège', texte: `Ton carry de ${cible.nom}`, cible };
+    return { type: 'proteger', titre: 'Protect', texte: `Your carry from ${cible.nom}`, cible };
   }
   if (p.role === 'tank' || p.role === 'support') {
     const mobile = (c) =>
@@ -134,20 +134,43 @@ export function bottesPour(ennemis, moi) {
     const m = menacePour(c, moi);
     return m.niveau >= 4 && aDesCC(m);
   }).length;
-  const compte = `${ap} AP, ${ad} AD et ${cc} gros CC en face.`;
+  const compte = `${ap} AP, ${ad} AD and ${cc} heavy CC on the enemy team.`;
   // Les carrys perdent plus à changer de bottes : il leur faut une menace plus nette.
   const seuil = estFragile(moi) ? { cc: 4, type: 5 } : { cc: 2, type: 3 };
 
   if (cc >= seuil.cc || ap >= seuil.type) return { nom: "Mercury's", raison: compte };
   if (ad >= seuil.type + (seuil.type < 5 ? 1 : 0)) return { nom: 'Steelcaps', raison: compte };
 
-  const calme = `Pas assez de CC ou d'un seul type de dégâts pour des bottes défensives (${compte.slice(0, -1)}).`;
+  const calme = `Not enough CC or one damage type to need defensive boots (${compte.slice(0, -1)}).`;
   if (p.bottes && p.bottes !== 'defense') return { nom: p.bottes, raison: calme };
   if (!p.bottes && ['tireur', 'assassin', 'combattant', 'mage', 'support'].includes(p.role)) {
     if (p.attaque === 'autos') return { nom: "Berserker's", raison: calme };
     if (p.degats === 'AP' && p.role !== 'support') return { nom: "Sorcerer's", raison: calme };
   }
   return { nom: ap + cc >= ad ? "Mercury's" : 'Steelcaps', raison: compte };
+}
+
+// Seuils tirés de 51 900 parties au hasard (300 par champion) : environ 10 % sont
+// « Very easy » et 10 % « Very hard ». C'est une estimation, pas un taux de victoire.
+const NIVEAUX = [
+  { max: 2.2, nom: 'Very easy' },
+  { max: 2.7, nom: 'Easy' },
+  { max: 3.2, nom: 'Medium' },
+  { max: 3.7, nom: 'Hard' },
+  { max: Infinity, nom: 'Very hard' },
+];
+
+/** Difficulté de 1 à 5 : danger moyen d'en face, plus les gros sorts qu'on ne peut pas éviter. */
+export function difficultePour(ennemis, moi) {
+  const sansReponse = ennemis.filter((c) => {
+    const menace = menacePour(c, moi);
+    return danger(c, moi) >= 3 && ['cible', 'saut'].includes(menace.forme)
+      && !esquiveUtile(moi, menace);
+  });
+  const total = ennemis.reduce((somme, c) => somme + Math.max(0, danger(c, moi)), 0);
+  const score = (total + sansReponse.length * 0.75) / ennemis.length;
+  const niveau = NIVEAUX.findIndex((n) => score < n.max) + 1;
+  return { niveau, nom: NIVEAUX[niveau - 1].nom, score, sansReponse };
 }
 
 /** Tout le briefing. `moi` peut être absent : on prend alors un profil neutre. */
@@ -163,5 +186,6 @@ export function briefing(ennemis, moi) {
     cartes: menaces.slice(0, 3),
     focus: focusPour(ennemis, moi),
     bottes: bottesPour(ennemis, moi),
+    difficulte: moi ? difficultePour(ennemis, moi) : null,
   };
 }

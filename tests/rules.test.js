@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { briefing, actionPour, danger, bottesPour, focusPour } from '../js/rules.js';
+import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour } from '../js/rules.js';
 
 const champions = JSON.parse(readFileSync(new URL('../data/champions.json', import.meta.url)));
 const c = (id) => champions.find((x) => x.id === id) ?? assert.fail(id);
@@ -20,23 +20,23 @@ const resume = (moi) => {
 
 const ATTENDU = {
   MasterYi: {
-    cartes: ['Jax E : Recule vite', 'TwistedFate W : Garde ton Q', 'Leona E : Pas de côté'],
+    cartes: ['Jax E : Back off', 'TwistedFate W : Save your Q', 'Leona E : Sidestep it'],
     focus: 'Focus Jinx', bottes: "Mercury's",
   },
   Jinx: {
-    cartes: ['Jax E : Recule vite', 'Leona E : Pas de côté', 'TwistedFate W : Reste loin'],
+    cartes: ['Jax E : Back off', 'Leona E : Sidestep it', 'TwistedFate W : Stay away'],
     focus: 'Focus Jinx', bottes: "Berserker's",
   },
   Ahri: {
-    cartes: ['Leona E : Pas de côté', 'TwistedFate W : Reste loin', 'Zed R : Reste loin'],
+    cartes: ['Leona E : Sidestep it', 'TwistedFate W : Stay away', 'Zed R : Stay away'],
     focus: 'Focus Jinx', bottes: "Sorcerer's",
   },
   Leona: {
-    cartes: ['TwistedFate W : Reste loin', 'Leona E : Pas de côté', 'Jax E : Reste loin'],
+    cartes: ['TwistedFate W : Stay away', 'Leona E : Sidestep it', 'Jax E : Stay away'],
     focus: 'Engage Jinx', bottes: "Mercury's",
   },
   Zed: {
-    cartes: ['TwistedFate W : Garde ton R', 'Leona E : Pas de côté', 'Jax E : Reste loin'],
+    cartes: ['TwistedFate W : Save your R', 'Leona E : Sidestep it', 'Jax E : Stay away'],
     focus: 'Focus Jinx', bottes: "Mercury's",
   },
 };
@@ -60,19 +60,19 @@ test('les assassins font peur aux carrys, pas aux tanks', () => {
 });
 
 test("l'esquive affichée marche vraiment contre le sort", () => {
-  assert.equal(actionPour(c('Vi'), c('MasterYi')), 'Garde ton Q');
-  assert.equal(actionPour(c('Vi'), c('Sivir')), 'Garde ton E');
-  assert.equal(actionPour(c('Vi'), c('Ezreal')), 'Reste loin'); // un dash n'évite pas un sort ciblé
-  assert.equal(actionPour(c('Malphite'), c('Ezreal')), 'Garde ton E'); // mais évite une charge
-  assert.equal(actionPour(c('Vi'), c('Gangplank')), 'Reste loin'); // une projection ne se retire pas
-  assert.equal(actionPour(c('Pantheon'), c('Olaf')), 'Garde ton R');
-  assert.equal(actionPour(c('Tristana'), c('Yasuo')), 'Garde ton W'); // projectile
-  assert.equal(actionPour(c('Vi'), c('Yasuo')), 'Reste loin');
-  assert.equal(actionPour(c('Pantheon'), c('Kayle')), 'Reste loin'); // invulnérable, mais stun quand même
+  assert.equal(actionPour(c('Vi'), c('MasterYi')), 'Save your Q');
+  assert.equal(actionPour(c('Vi'), c('Sivir')), 'Save your E');
+  assert.equal(actionPour(c('Vi'), c('Ezreal')), 'Stay away'); // un dash n'évite pas un sort ciblé
+  assert.equal(actionPour(c('Malphite'), c('Ezreal')), 'Save your E'); // mais évite une charge
+  assert.equal(actionPour(c('Vi'), c('Gangplank')), 'Stay away'); // une projection ne se retire pas
+  assert.equal(actionPour(c('Pantheon'), c('Olaf')), 'Save your R');
+  assert.equal(actionPour(c('Tristana'), c('Yasuo')), 'Save your W'); // projectile
+  assert.equal(actionPour(c('Vi'), c('Yasuo')), 'Stay away');
+  assert.equal(actionPour(c('Pantheon'), c('Kayle')), 'Stay away'); // invulnérable, mais stun quand même
 });
 
 test('un support protège, un tank ou un support à engage engage', () => {
-  assert.equal(focusPour(EN_FACE, c('Lulu')).texte, 'Ton carry de Zed');
+  assert.equal(focusPour(EN_FACE, c('Lulu')).texte, 'Your carry from Zed');
   assert.equal(focusPour(EN_FACE, c('Thresh')).type, 'engager');
   assert.equal(focusPour(EN_FACE, c('Ornn')).type, 'engager');
 });
@@ -92,4 +92,31 @@ test("Berserker's seulement pour les champions à autos, Sorcerer's jamais en AD
 test('marche sans champion choisi et sans ennemi', () => {
   assert.equal(briefing([], c('Jinx')), null);
   assert.equal(briefing(EN_FACE).cartes.length, 3);
+});
+
+test('la difficulté dépend du champion joué et de l\'équipe en face', () => {
+  const dure = equipe('Leona', 'Vi', 'Malzahar', 'Zed', 'Nautilus');
+  const facile = equipe('Ezreal', 'Sivir', 'Yuumi', 'Corki', 'DrMundo');
+  for (const id of ['MasterYi', 'Jinx', 'Ahri', 'Leona', 'Zed']) {
+    const d = difficultePour(dure, c(id));
+    assert.ok(d.niveau >= 1 && d.niveau <= 5, id);
+    assert.ok(d.niveau > difficultePour(facile, c(id)).niveau, id);
+  }
+  // Yi évite les sorts ciblés avec son Q, Jinx n'a rien.
+  assert.ok(difficultePour(dure, c('Jinx')).score > difficultePour(dure, c('MasterYi')).score);
+  assert.deepEqual(difficultePour(dure, c('MasterYi')).sansReponse, []);
+  assert.equal(briefing(dure).difficulte, null);
+});
+
+test('les cinq niveaux existent, sans qu\'un seul domine', () => {
+  const compte = [0, 0, 0, 0, 0];
+  let n = 0;
+  for (const moi of champions) {
+    for (let i = 0; i < 173; i++) {
+      const e = [0, 31, 67, 101, 140].map((k, j) => champions[(i * (j + 1) + k) % 173]);
+      compte[difficultePour([...new Set(e)], moi).niveau - 1]++;
+      n++;
+    }
+  }
+  compte.forEach((x, i) => assert.ok(x / n > 0.03 && x / n < 0.45, `niveau ${i + 1} : ${x / n}`));
 });
