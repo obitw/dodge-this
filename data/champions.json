@@ -18,8 +18,8 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "Chaîne rouge qui sort du sol et t'accroche au centre d'un cercle.",
-      "conseil": "Te ramène au centre : sors vite de la zone."
+      "visuel": "A red chain bursts from the ground and hooks you to the centre of a circle.",
+      "conseil": "Drags you back to the centre: leave the area fast."
     },
     "profil": {
       "role": "combattant",
@@ -53,8 +53,8 @@
         "charme"
       ],
       "projectile": true,
-      "visuel": "Un cœur rose qui vole droit vers toi.",
-      "conseil": "Charme : esquive-le ou attends qu'il parte."
+      "visuel": "A pink heart flying straight at you.",
+      "conseil": "Charm: sidestep it or wait until it's gone."
     },
     "profil": {
       "role": "mage",
@@ -85,8 +85,8 @@
       "forme": "zone",
       "couleur": "gris",
       "effets": [],
-      "visuel": "Un grand anneau de fumée autour d'elle.",
-      "conseil": "Invisible dans sa fumée : attends la fin."
+      "visuel": "A large ring of smoke around her.",
+      "conseil": "Invisible inside her smoke: wait for it to end."
     },
     "profil": {
       "role": "assassin",
@@ -117,8 +117,11 @@
       "forme": "saut",
       "couleur": "orange",
       "effets": [],
-      "visuel": "Il tire un crochet dans un mur et se balance.",
-      "conseil": "S'échappe au grappin."
+      "visuel": "He hooks a wall and swings around it.",
+      "conseil": "Escapes with his grappling hook.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -149,14 +152,14 @@
         "Q",
         "W"
       ],
-      "libelle": "Q et W",
+      "libelle": "Q & W",
       "forme": "zone",
       "couleur": "orange",
       "effets": [
         "projection"
       ],
-      "visuel": "Il frappe le sol des poings, puis fonce tête baissée.",
-      "conseil": "Te projette puis te repousse."
+      "visuel": "He slams the ground, then charges head first.",
+      "conseil": "Knocks you up, then knocks you away."
     },
     "profil": {
       "role": "tank",
@@ -190,8 +193,8 @@
         "stun",
         "suppression"
       ],
-      "visuel": "Longue ligne devant elle, puis elle apparaît sur toi.",
-      "conseil": "T'attrape et te stun."
+      "visuel": "A long line in front of her, then she appears on you.",
+      "conseil": "Grabs you and stuns you."
     },
     "profil": {
       "role": "combattant",
@@ -220,15 +223,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "ligne",
       "couleur": "gris",
       "effets": [
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une bande de momie lancée tout droit. R : bandelettes partout autour de lui.",
-      "conseil": "Deux Q qui stun, puis R de zone."
+      "visuel": "A bandage thrown in a straight line. R: bandages all around him.",
+      "conseil": "Two stunning Qs, then an area R."
     },
     "profil": {
       "role": "tank",
@@ -257,8 +260,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une grosse boule de glace lente.",
-      "conseil": "Stun. Elle renaît en œuf : finis l'œuf."
+      "visuel": "A big, slow ball of ice.",
+      "conseil": "Stun. She revives as an egg: finish the egg."
     },
     "profil": {
       "role": "mage",
@@ -281,14 +284,14 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Stun passif",
+      "libelle": "Passive (stun)",
       "forme": "zone",
       "couleur": "orange",
       "effets": [
         "stun"
       ],
-      "visuel": "Un tourbillon blanc autour d'elle = stun prêt. R : un ours en feu tombe.",
-      "conseil": "Après 4 sorts, le suivant stun : souvent son R."
+      "visuel": "A white swirl around her means the stun is ready. R: a burning bear lands.",
+      "conseil": "After 4 spells the next one stuns: often her R."
     },
     "profil": {
       "role": "mage",
@@ -317,8 +320,8 @@
       "couleur": "bleu",
       "effets": [],
       "projectile": true,
-      "visuel": "Une lune lancée devant lui qui explose.",
-      "conseil": "Gros dégâts de zone, effet selon son arme (avec la violette : gros slow, puis root possible)."
+      "visuel": "A moon thrown forward that explodes.",
+      "conseil": "Heavy area damage. The effect depends on his weapon (purple: big slow, then a possible root)."
     },
     "profil": {
       "role": "tireur",
@@ -348,8 +351,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une énorme flèche de glace qui traverse la map.",
-      "conseil": "Flèche qui stun de loin."
+      "visuel": "A huge ice arrow crossing the map.",
+      "conseil": "A stunning arrow from very far away."
     },
     "profil": {
       "role": "tireur",
@@ -379,8 +382,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Un grand cercle au sol, puis une étoile tombe.",
-      "conseil": "Stun ou projection de zone."
+      "visuel": "A large circle on the ground, then a star falls.",
+      "conseil": "Area stun or knock-up."
     },
     "profil": {
       "role": "mage",
@@ -413,8 +416,8 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Un grand dôme s'ouvre autour d'elle.",
-      "conseil": "Zone qui te ralentit : elle se téléporte d'un bord à l'autre."
+      "visuel": "A large dome opens around her.",
+      "conseil": "The area slows you while she jumps from edge to edge."
     },
     "profil": {
       "role": "mage",
@@ -448,8 +451,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Un mur de soldats dorés qui avance vers toi.",
-      "conseil": "Mur qui te repousse."
+      "visuel": "A wall of golden soldiers marching at you.",
+      "conseil": "The wall pushes you back."
     },
     "profil": {
       "role": "mage",
@@ -478,7 +481,7 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "ligne",
       "couleur": "jaune",
       "effets": [
@@ -486,8 +489,8 @@
         "stase"
       ],
       "projectile": true,
-      "visuel": "Un trait doré. R : un cercle, puis tout devient une statue d'or.",
-      "conseil": "Stun contre un mur, stase de zone."
+      "visuel": "A golden bolt. R: a circle, then everything turns into a golden statue.",
+      "conseil": "Stuns you against a wall, and freezes a whole area."
     },
     "profil": {
       "role": "support",
@@ -515,8 +518,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Sa queue claque au sol en ligne devant elle.",
-      "conseil": "Te projette."
+      "visuel": "Her tail slams the ground in a line in front of her.",
+      "conseil": "Knocks you up."
     },
     "profil": {
       "role": "combattant",
@@ -553,8 +556,8 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "Son poing part tout droit au bout d'un bras.",
-      "conseil": "Grappin : reste derrière les sbires."
+      "visuel": "His fist shoots straight out on a long arm.",
+      "conseil": "Hook: stay behind minions."
     },
     "profil": {
       "role": "tank",
@@ -583,8 +586,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une boule de feu en ligne. Dangereux si tu es en flammes.",
-      "conseil": "Stun si tu brûles déjà."
+      "visuel": "A fireball in a line. Dangerous if you are burning.",
+      "conseil": "Stuns if you are already on fire."
     },
     "profil": {
       "role": "mage",
@@ -608,7 +611,7 @@
         "P",
         "R"
       ],
-      "libelle": "Passif et R",
+      "libelle": "Passive & R",
       "forme": "cible",
       "couleur": "bleu",
       "effets": [
@@ -616,10 +619,10 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "Des marques de glace sur toi : à 4, tu es stun.",
-      "conseil": "Stun au 4e coup, R de zone.",
+      "visuel": "Ice marks on you: at 4 you are stunned.",
+      "conseil": "Stun on the 4th hit, then an area R.",
       "action": {
-        "defaut": "Évite ses coups"
+        "defaut": "Avoid his hits"
       }
     },
     "profil": {
@@ -654,8 +657,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Elle bondit sur toi avec un éclat rouge.",
-      "conseil": "Stun ciblé. Fonce sans pouvoir s'arrêter."
+      "visuel": "She leaps at you with a red flash.",
+      "conseil": "Targeted stun. Once she charges, she can't stop."
     },
     "profil": {
       "role": "combattant",
@@ -686,8 +689,8 @@
       "effets": [
         "root"
       ],
-      "visuel": "Un piège à mâchoires posé au sol.",
-      "conseil": "Pièges qui root."
+      "visuel": "A jaw trap placed on the ground.",
+      "conseil": "Her traps root you."
     },
     "profil": {
       "role": "tireur",
@@ -721,8 +724,8 @@
         "projection",
         "stun"
       ],
-      "visuel": "Elle s'accroche à un mur, puis fonce sur toi. R : une cage hexagonale.",
-      "conseil": "Te projette et te stun en sortant du mur. Son R t'enferme."
+      "visuel": "She hooks a wall, then dives at you. R: a hexagonal cage.",
+      "conseil": "Knocks you up and stuns you off the wall. Her R locks you in."
     },
     "profil": {
       "role": "combattant",
@@ -758,10 +761,10 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Elle se dresse et ses yeux envoient un cône vert.",
-      "conseil": "Stun si tu la regardes : tourne-toi.",
+      "visuel": "She rises and her eyes fire a green cone.",
+      "conseil": "Stuns you if you face her: turn around.",
       "action": {
-        "defaut": "Tourne le dos"
+        "defaut": "Turn around"
       }
     },
     "profil": {
@@ -787,15 +790,15 @@
         "Q",
         "W"
       ],
-      "libelle": "Q et W",
+      "libelle": "Q & W",
       "forme": "zone",
       "couleur": "violet",
       "effets": [
         "projection",
         "silence"
       ],
-      "visuel": "Le sol se fissure en cercle, puis des pics sortent.",
-      "conseil": "Te projette, puis silence."
+      "visuel": "The ground cracks in a circle, then spikes burst out.",
+      "conseil": "Knocks you up, then silences you."
     },
     "profil": {
       "role": "tank",
@@ -821,8 +824,11 @@
       "forme": "saut",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "Son engin file tout droit en laissant du feu.",
-      "conseil": "S'échappe."
+      "visuel": "His machine flies straight ahead, leaving fire.",
+      "conseil": "Escapes.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -855,8 +861,8 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "Il tire sa hache vers lui en cône.",
-      "conseil": "T'attire. Fuis les longs combats."
+      "visuel": "He pulls his axe toward him in a cone.",
+      "conseil": "Pulls you in. Avoid long fights."
     },
     "profil": {
       "role": "combattant",
@@ -884,8 +890,8 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "Un cercle de lune autour d'elle attire tout le monde.",
-      "conseil": "Attire tout le monde sur elle."
+      "visuel": "A moon circle around her pulls everyone in.",
+      "conseil": "Pulls everyone onto her."
     },
     "profil": {
       "role": "combattant",
@@ -909,14 +915,14 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passif",
+      "libelle": "Passive",
       "forme": "autour",
       "couleur": "violet",
       "effets": [],
-      "visuel": "Une bonbonne violette tombe quand il bloque un CC.",
-      "conseil": "Ignore le premier CC, très tanky : garde-le pour la fin.",
+      "visuel": "A purple canister drops when he blocks a CC.",
+      "conseil": "Ignores the first CC and is very tanky: leave him for last.",
       "action": {
-        "defaut": "Tape-le en dernier"
+        "defaut": "Hit him last"
       }
     },
     "profil": {
@@ -951,8 +957,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Deux haches côte à côte lancées en ligne large.",
-      "conseil": "Te pousse et interrompt."
+      "visuel": "Two axes thrown side by side in a wide line.",
+      "conseil": "Pushes you aside and interrupts you."
     },
     "profil": {
       "role": "tireur",
@@ -980,8 +986,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Une grande sphère bleutée apparaît au sol.",
-      "conseil": "Zone qui stun : sors-en. Son R le soigne."
+      "visuel": "A large bluish sphere appears on the ground.",
+      "conseil": "The area stuns: get out. His R heals him."
     },
     "profil": {
       "role": "assassin",
@@ -1015,8 +1021,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une boule de toile blanche en ligne, en forme humaine seulement.",
-      "conseil": "Cocon qui stun."
+      "visuel": "A white ball of web in a line, in human form only.",
+      "conseil": "Her cocoon stuns."
     },
     "profil": {
       "role": "assassin",
@@ -1051,10 +1057,10 @@
       "effets": [
         "charme"
       ],
-      "visuel": "Un cœur au-dessus de ta tête : il se remplit, puis charme.",
-      "conseil": "Charme après la marque : éloigne-toi.",
+      "visuel": "A heart above your head fills up, then charms you.",
+      "conseil": "Charms you after the mark: move away.",
       "action": {
-        "defaut": "Éloigne-toi vite"
+        "defaut": "Get away"
       }
     },
     "profil": {
@@ -1089,8 +1095,11 @@
       "couleur": "jaune",
       "effets": [],
       "projectile": true,
-      "visuel": "Flash doré : il se téléporte tout près.",
-      "conseil": "Se téléporte tout près : attends-le avant d'aller sur lui."
+      "visuel": "A golden flash: he teleports a short distance.",
+      "conseil": "Teleports nearby: wait for it before you go in.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -1121,15 +1130,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "cible",
       "couleur": "vert",
       "effets": [
         "peur"
       ],
       "projectile": true,
-      "visuel": "Tu fuis tout seul. R : des corbeaux tournent autour de lui.",
-      "conseil": "Peur ciblée, R en sortant de l'ombre."
+      "visuel": "You run away on your own. R: crows circle around him.",
+      "conseil": "Targeted fear, and an R out of the shadows."
     },
     "profil": {
       "role": "mage",
@@ -1155,11 +1164,11 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Elle se fige lame levée, puis pique devant elle.",
-      "conseil": "Pare tout un court instant, sorts compris. Si elle pare un CC, elle te stun.",
+      "visuel": "She freezes with her blade up, then thrusts forward.",
+      "conseil": "Parries everything for a moment, spells included. If she parries a CC, she stuns you.",
       "action": {
-        "defaut": "Attends sa parade",
-        "autos": "Arrête de taper"
+        "defaut": "Bait her parry",
+        "autos": "Stop attacking"
       },
       "antiAutos": 1
     },
@@ -1196,8 +1205,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Il saute sur son trident. R : un poisson au sol, puis un requin.",
-      "conseil": "Intouchable. Son R te projette."
+      "visuel": "He hops onto his trident. R: a fish on the ground, then a shark.",
+      "conseil": "Untargetable. His R knocks you up."
     },
     "profil": {
       "role": "assassin",
@@ -1226,15 +1235,15 @@
         "W",
         "R"
       ],
-      "libelle": "W et R",
+      "libelle": "W & R",
       "forme": "autour",
       "couleur": "rouge",
       "effets": [
         "projection",
         "provocation"
       ],
-      "visuel": "Il croise les bras avec un bouclier. R : un cercle annonce où il tombe.",
-      "conseil": "Provocation, puis projection."
+      "visuel": "He crosses his arms behind a shield. R: a circle shows where he lands.",
+      "conseil": "Taunt, then knock-up."
     },
     "profil": {
       "role": "tank",
@@ -1269,8 +1278,8 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Des barils de poudre reliés entre eux au sol.",
-      "conseil": "Barils : ne reste pas à côté."
+      "visuel": "Powder kegs linked together on the ground.",
+      "conseil": "Kegs: don't stand next to them."
     },
     "profil": {
       "role": "combattant",
@@ -1304,8 +1313,8 @@
         "silence"
       ],
       "parAuto": true,
-      "visuel": "Son épée brille et il court vers toi.",
-      "conseil": "Silence : tu ne peux plus lancer de sorts. Son R exécute."
+      "visuel": "His sword glows and he runs at you.",
+      "conseil": "Silence: you can't cast. His R executes."
     },
     "profil": {
       "role": "combattant",
@@ -1334,10 +1343,10 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Il est devenu un gros monstre : il te jette vers le mur.",
-      "conseil": "En Mega, stun contre un mur.",
+      "visuel": "He has become a big monster and throws you at the wall.",
+      "conseil": "In Mega form, he stuns you against a wall.",
       "action": {
-        "defaut": "Loin des murs"
+        "defaut": "Avoid walls"
       }
     },
     "profil": {
@@ -1368,15 +1377,15 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "saut",
       "couleur": "orange",
       "effets": [
         "projection",
         "stun"
       ],
-      "visuel": "Il charge ventre en avant. R : un gros baril est lancé.",
-      "conseil": "Stun, puis te repousse."
+      "visuel": "He charges belly first. R: a big barrel is thrown.",
+      "conseil": "Stuns you, then blasts you away."
     },
     "profil": {
       "role": "tank",
@@ -1410,8 +1419,8 @@
         "ralentissement"
       ],
       "projectile": true,
-      "visuel": "Un nuage de fumée noire.",
-      "conseil": "Fumée qui coupe la vision."
+      "visuel": "A cloud of black smoke.",
+      "conseil": "His smoke cuts your vision."
     },
     "profil": {
       "role": "tireur",
@@ -1442,11 +1451,11 @@
       "forme": "zone",
       "couleur": "blanc",
       "effets": [],
-      "visuel": "Un cercle de brume claire autour d'elle.",
-      "conseil": "Intouchable de l'extérieur : entre dans la brume.",
+      "visuel": "A circle of pale mist around her.",
+      "conseil": "Untargetable from outside: step into the mist.",
       "action": {
-        "defaut": "Attends la fin",
-        "melee": "Entre dedans"
+        "defaut": "Wait it out",
+        "melee": "Step inside"
       }
     },
     "profil": {
@@ -1484,8 +1493,8 @@
       "effets": [
         "peur"
       ],
-      "visuel": "Une charge de cavaliers fantômes verts.",
-      "conseil": "Charge avec peur."
+      "visuel": "A charge of green ghost riders.",
+      "conseil": "A charge that fears you."
     },
     "profil": {
       "role": "combattant",
@@ -1516,8 +1525,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une grenade ronde lancée en cloche.",
-      "conseil": "Grenade qui stun."
+      "visuel": "A round grenade lobbed at you.",
+      "conseil": "His grenade stuns."
     },
     "profil": {
       "role": "mage",
@@ -1547,8 +1556,8 @@
         "peur"
       ],
       "projectile": true,
-      "visuel": "Il peint dans l'air, puis un trait ou un œil arrive sur toi.",
-      "conseil": "Peur, root ou attraction."
+      "visuel": "He paints in the air, then a bolt or an eye comes at you.",
+      "conseil": "Fear, root or pull."
     },
     "profil": {
       "role": "mage",
@@ -1574,8 +1583,8 @@
       "forme": "zone",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Elle plante son idole et des tentacules sortent.",
-      "conseil": "Sors de sa zone, ne te bats pas dedans."
+      "visuel": "She slams her idol down and tentacles rise.",
+      "conseil": "Leave her area, don't fight inside it."
     },
     "profil": {
       "role": "combattant",
@@ -1604,8 +1613,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Deux lames posées au sol qui se rejoignent.",
-      "conseil": "Stun entre les deux lames."
+      "visuel": "Two blades on the ground that fly together.",
+      "conseil": "Stuns between the two blades."
     },
     "profil": {
       "role": "combattant",
@@ -1641,7 +1650,7 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une racine lancée tout droit.",
+      "visuel": "A root thrown in a straight line.",
       "conseil": "Root."
     },
     "profil": {
@@ -1666,15 +1675,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "Une tornade qui grossit. R : un grand souffle autour d'elle.",
-      "conseil": "Te projette, te repousse."
+      "visuel": "A tornado that grows. R: a big gust around her.",
+      "conseil": "Knocks you up, then pushes you away."
     },
     "profil": {
       "role": "support",
@@ -1707,8 +1716,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Un drapeau planté, puis il fonce dessus. R : un cercle de roche.",
-      "conseil": "Te projette. Son R t'enferme."
+      "visuel": "A flag is planted, then he dashes to it. R: a ring of rock.",
+      "conseil": "Knocks you up. His R locks you in."
     },
     "profil": {
       "role": "combattant",
@@ -1741,11 +1750,11 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Il fait tournoyer son arme au-dessus de sa tête.",
-      "conseil": "Esquive toutes les autos, puis stun autour de lui : recule.",
+      "visuel": "He spins his weapon above his head.",
+      "conseil": "Dodges every auto attack, then stuns around him: back off.",
       "action": {
-        "defaut": "Reste loin",
-        "autos": "Recule vite"
+        "defaut": "Stay away",
+        "autos": "Back off"
       },
       "antiAutos": 1.5
     },
@@ -1786,8 +1795,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Il a son marteau en main et te frappe d'un grand coup.",
-      "conseil": "Coup de marteau qui te repousse."
+      "visuel": "He holds his hammer and hits you with a big swing.",
+      "conseil": "The hammer blow knocks you back."
     },
     "profil": {
       "role": "combattant",
@@ -1816,8 +1825,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Un long rayon fin tiré de loin.",
-      "conseil": "Root si tu es déjà marqué."
+      "visuel": "A long thin beam fired from far away.",
+      "conseil": "Roots you if you are already marked."
     },
     "profil": {
       "role": "tireur",
@@ -1847,8 +1856,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Trois mâchoires rouges posées au sol.",
-      "conseil": "Pièges qui root."
+      "visuel": "Three red jaws placed on the ground.",
+      "conseil": "Her traps root you."
     },
     "profil": {
       "role": "tireur",
@@ -1861,7 +1870,7 @@
   {
     "id": "KSante",
     "key": 897,
-    "nom": "K'Santé",
+    "nom": "K'Sante",
     "surnoms": [],
     "degats": "AD",
     "style": "engage",
@@ -1877,8 +1886,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Ses armes se brisent et il te plaque à travers le mur.",
-      "conseil": "T'emporte hors du fight."
+      "visuel": "His weapons shatter and he rams you through the wall.",
+      "conseil": "Carries you out of the fight."
     },
     "profil": {
       "role": "tank",
@@ -1909,8 +1918,8 @@
       "forme": "saut",
       "couleur": "violet",
       "effets": [],
-      "visuel": "Elle vole d'un coup près d'une cible marquée.",
-      "conseil": "Se repositionne avec un bouclier."
+      "visuel": "She flies in a flash next to a marked target.",
+      "conseil": "Repositions with a shield."
     },
     "profil": {
       "role": "tireur",
@@ -1938,8 +1947,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Son allié disparaît près d'elle, puis fonce en ligne.",
-      "conseil": "Lance son support, qui te projette."
+      "visuel": "Her ally vanishes next to her, then charges in a line.",
+      "conseil": "Throws her support, who knocks you back."
     },
     "profil": {
       "role": "tireur",
@@ -1973,10 +1982,10 @@
       "effets": [
         "root"
       ],
-      "visuel": "Un lien entre elle et toi : casse-le en t'éloignant.",
-      "conseil": "Root si tu restes près d'elle.",
+      "visuel": "A tether between you and her: break it by moving away.",
+      "conseil": "Roots you if you stay close to her.",
       "action": {
-        "defaut": "Casse le lien"
+        "defaut": "Break the tether"
       }
     },
     "profil": {
@@ -1999,14 +2008,14 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passif",
+      "libelle": "Passive",
       "forme": "autour",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Mort, il flotte encore sur place et lance des sorts.",
-      "conseil": "Fait des dégâts même mort : éloigne-toi.",
+      "visuel": "Even dead, he floats in place and keeps casting.",
+      "conseil": "Still deals damage after death: move away.",
       "action": {
-        "defaut": "Éloigne-toi vite"
+        "defaut": "Get away"
       }
     },
     "profil": {
@@ -2035,8 +2044,8 @@
       "forme": "saut",
       "couleur": "violet",
       "effets": [],
-      "visuel": "Il disparaît et réapparaît dans un éclat violet.",
-      "conseil": "Blinks répétés."
+      "visuel": "He vanishes and reappears in a purple flash.",
+      "conseil": "Teleports again and again."
     },
     "profil": {
       "role": "assassin",
@@ -2069,11 +2078,11 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Elle tourne sur place en lançant plein de dagues.",
-      "conseil": "Canalise : tape-la à ce moment.",
+      "visuel": "She spins in place, throwing daggers everywhere.",
+      "conseil": "She channels: hit her with a CC then.",
       "action": {
-        "defaut": "Reste loin",
-        "plongeur": "Interromps-la vite"
+        "defaut": "Stay away",
+        "plongeur": "Interrupt her"
       }
     },
     "profil": {
@@ -2105,10 +2114,10 @@
       "forme": "autour",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "Une lumière dorée entoure la cible, avec des épées autour.",
-      "conseil": "Invincible : change de cible puis reviens.",
+      "visuel": "A golden light surrounds the target, with swords around it.",
+      "conseil": "Invulnerable: switch target, then come back.",
       "action": {
-        "defaut": "Change de cible"
+        "defaut": "Switch target"
       }
     },
     "profil": {
@@ -2142,8 +2151,8 @@
       "forme": "cible",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Il entre dans ton corps, puis en ressort.",
-      "conseil": "Intouchable dans ton corps. En forme rouge (Rhaast), son W te projette."
+      "visuel": "He enters your body, then bursts out of it.",
+      "conseil": "Untargetable inside you. In red form (Rhaast), his W knocks you up."
     },
     "profil": {
       "role": "combattant",
@@ -2177,8 +2186,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Un orage tourne autour de lui.",
-      "conseil": "Stun de zone : ne reste pas dedans."
+      "visuel": "A storm spins around him.",
+      "conseil": "Area stun: don't stay inside."
     },
     "profil": {
       "role": "mage",
@@ -2207,8 +2216,8 @@
       "forme": "autour",
       "couleur": "violet",
       "effets": [],
-      "visuel": "Il devient transparent. Une marque sur toi = tu es isolé.",
-      "conseil": "Invisible. Ne reste pas isolé."
+      "visuel": "He turns transparent. A mark on you means you are isolated.",
+      "conseil": "Invisible. Don't stay alone."
     },
     "profil": {
       "role": "assassin",
@@ -2239,10 +2248,10 @@
       "forme": "zone",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Un grand cercle au sol, tout le monde y survit.",
-      "conseil": "Personne ne meurt dans la zone.",
+      "visuel": "A large circle on the ground where everyone survives.",
+      "conseil": "Nobody dies inside the area.",
       "action": {
-        "defaut": "Attends la fin"
+        "defaut": "Wait it out"
       }
     },
     "profil": {
@@ -2278,8 +2287,8 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "Un piège à ours au bout d'une corde.",
-      "conseil": "T'attire. Charge en R."
+      "visuel": "A bear trap on the end of a rope.",
+      "conseil": "Pulls you in. Charges with R."
     },
     "profil": {
       "role": "combattant",
@@ -2316,11 +2325,11 @@
         "ralentissement"
       ],
       "projectile": true,
-      "visuel": "Une traînée de bave violette au sol.",
-      "conseil": "Ralentit. Aucune fuite : vas-y si tu peux le rejoindre.",
+      "visuel": "A trail of purple slime on the ground.",
+      "conseil": "Slows. He has no escape: go in if you can reach him.",
       "action": {
-        "defaut": "Évite la traînée",
-        "plongeur": "Saute dessus"
+        "defaut": "Avoid the slime",
+        "plongeur": "Jump on them"
       }
     },
     "profil": {
@@ -2352,10 +2361,10 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une chaîne dorée qui s'accroche à toi.",
-      "conseil": "Chaîne qui root : casse la distance.",
+      "visuel": "A golden chain that latches onto you.",
+      "conseil": "The chain roots you: get out of range.",
       "action": {
-        "defaut": "Casse le lien"
+        "defaut": "Break the tether"
       }
     },
     "profil": {
@@ -2391,8 +2400,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Il se colle à toi et donne un grand coup de pied.",
-      "conseil": "Coup de pied qui te sort du fight."
+      "visuel": "He gets next to you and lands a big kick.",
+      "conseil": "His kick throws you out of the fight."
     },
     "profil": {
       "role": "combattant",
@@ -2422,7 +2431,7 @@
         "Q",
         "R"
       ],
-      "libelle": "E puis Q, R",
+      "libelle": "E then Q, R",
       "forme": "ligne",
       "couleur": "jaune",
       "effets": [
@@ -2430,8 +2439,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une épée de lumière la tire vers toi. R : un rayon de soleil tombe.",
-      "conseil": "Root, stun, puis stun de zone."
+      "visuel": "A sword of light pulls her to you. R: a sunbeam falls.",
+      "conseil": "Root, stun, then an area stun."
     },
     "profil": {
       "role": "tank",
@@ -2460,8 +2469,8 @@
         "sommeil"
       ],
       "projectile": true,
-      "visuel": "Tu deviens somnolent, puis tu dors.",
-      "conseil": "T'endort si elle t'a touché avant."
+      "visuel": "You get drowsy, then fall asleep.",
+      "conseil": "Puts you to sleep if she hit you before."
     },
     "profil": {
       "role": "combattant",
@@ -2487,15 +2496,15 @@
         "W",
         "R"
       ],
-      "libelle": "W et R",
+      "libelle": "W & R",
       "forme": "zone",
       "couleur": "bleu",
       "effets": [
         "stun",
         "root"
       ],
-      "visuel": "Un anneau de glace autour d'elle. R : un bloc de glace sur toi.",
-      "conseil": "Root, puis stun ciblé."
+      "visuel": "A ring of ice around her. R: a block of ice on you.",
+      "conseil": "Root, then a targeted stun."
     },
     "profil": {
       "role": "mage",
@@ -2526,8 +2535,8 @@
       "forme": "saut",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Il se téléporte tout près, puis bondit sur sa cible.",
-      "conseil": "Se téléporte puis fonce. Son R exécute : n'entre pas avec peu de vie."
+      "visuel": "He teleports nearby, then leaps at his target.",
+      "conseil": "Teleports, then dashes. His R executes: don't go in on low health."
     },
     "profil": {
       "role": "assassin",
@@ -2558,8 +2567,11 @@
       "forme": "saut",
       "couleur": "blanc",
       "effets": [],
-      "visuel": "Petite glissade rapide.",
-      "conseil": "Dash court."
+      "visuel": "A quick little slide.",
+      "conseil": "Short dash.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -2594,8 +2606,8 @@
         "polymorphe"
       ],
       "projectile": true,
-      "visuel": "Tu deviens une petite bête inoffensive.",
-      "conseil": "Polymorph ciblé : attends-le absolument."
+      "visuel": "You turn into a harmless little critter.",
+      "conseil": "Targeted polymorph: wait for it before you go in."
     },
     "profil": {
       "role": "support",
@@ -2624,7 +2636,7 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une boule de lumière tout droit : elle attache deux cibles.",
+      "visuel": "A ball of light in a straight line: it binds two targets.",
       "conseil": "Root."
     },
     "profil": {
@@ -2656,8 +2668,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Un rocher fonce à toute vitesse sur une zone.",
-      "conseil": "Te projette. Son E ralentit la vitesse des autos."
+      "visuel": "A rock rushing at full speed toward an area.",
+      "conseil": "Knocks you up. His E slows attack speed."
     },
     "profil": {
       "role": "tank",
@@ -2687,8 +2699,8 @@
       "effets": [
         "suppression"
       ],
-      "visuel": "Un rayon violet te relie à lui, avec une zone au sol.",
-      "conseil": "Suppression : attends qu'il le mette sur un autre."
+      "visuel": "A purple beam links you to him, with an area on the ground.",
+      "conseil": "Suppression: wait until he uses it on someone else."
     },
     "profil": {
       "role": "mage",
@@ -2719,14 +2731,14 @@
         "W",
         "R"
       ],
-      "libelle": "W et R",
+      "libelle": "W & R",
       "forme": "cible",
       "couleur": "vert",
       "effets": [
         "root"
       ],
-      "visuel": "Il devient une racine et fonce sur toi. R : un mur de racines avance.",
-      "conseil": "Root ciblé, vague de root."
+      "visuel": "He turns into roots and rushes you. R: a wall of roots advances.",
+      "conseil": "Targeted root, then a wave of roots."
     },
     "profil": {
       "role": "tank",
@@ -2744,9 +2756,10 @@
   {
     "id": "MasterYi",
     "key": 11,
-    "nom": "Maître Yi",
+    "nom": "Master Yi",
     "surnoms": [
-      "yi"
+      "yi",
+      "maitreyi"
     ],
     "degats": "AD",
     "focus": 4,
@@ -2759,8 +2772,8 @@
       "forme": "cible",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "Il disparaît et frappe plusieurs cibles.",
-      "conseil": "Intouchable pendant son Q."
+      "visuel": "He vanishes and strikes several targets.",
+      "conseil": "Untargetable during his Q."
     },
     "profil": {
       "role": "assassin",
@@ -2794,8 +2807,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Un orbe doré qui avance avec une zone autour.",
-      "conseil": "Root. Son W renvoie les projectiles."
+      "visuel": "A golden orb moving forward with an area around it.",
+      "conseil": "Root. Her W reflects projectiles."
     },
     "profil": {
       "role": "mage",
@@ -2831,8 +2844,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Une balle de feu qui rebondit.",
-      "conseil": "Te repousse. Son R retire les CC."
+      "visuel": "A bouncing fireball.",
+      "conseil": "Pushes you back. His R removes CC."
     },
     "profil": {
       "role": "support",
@@ -2866,11 +2879,11 @@
       "couleur": "rouge",
       "effets": [],
       "projectile": true,
-      "visuel": "Elle reste sur place et arrose en grand cône.",
-      "conseil": "Canalise sur place : interromps-la ou sors du cône.",
+      "visuel": "She stands still and sprays a wide cone.",
+      "conseil": "She channels in place: interrupt her or leave the cone.",
       "action": {
-        "defaut": "Sors du cône",
-        "plongeur": "Saute dessus"
+        "defaut": "Leave the cone",
+        "plongeur": "Jump on them"
       }
     },
     "profil": {
@@ -2899,10 +2912,10 @@
       "forme": "cible",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Le décor devient sombre : vous êtes seuls tous les deux.",
-      "conseil": "T'isole en 1v1 et vole tes stats.",
+      "visuel": "The world turns dark: it's just the two of you.",
+      "conseil": "Isolates you in a 1v1 and steals your stats.",
       "action": {
-        "defaut": "Évite le 1v1"
+        "defaut": "Avoid the 1v1"
       }
     },
     "profil": {
@@ -2928,7 +2941,7 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "ligne",
       "couleur": "violet",
       "effets": [
@@ -2936,8 +2949,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une boule sombre et lente. R : des chaînes te relient à elle.",
-      "conseil": "Long root, puis stun si tu restes près."
+      "visuel": "A slow, dark ball. R: chains link you to her.",
+      "conseil": "Long root, then a stun if you stay close."
     },
     "profil": {
       "role": "mage",
@@ -2968,8 +2981,8 @@
       "forme": "saut",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Une meute de chiens fonce vers toi.",
-      "conseil": "Fonce sur toi avec sa meute. Son W la rend intouchable."
+      "visuel": "A pack of hounds rushes at you.",
+      "conseil": "Rushes you with her pack. Her W makes her untargetable."
     },
     "profil": {
       "role": "assassin",
@@ -2998,7 +3011,7 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "zone",
       "couleur": "bleu",
       "effets": [
@@ -3006,8 +3019,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une bulle tombe en cloche. R : une énorme vague.",
-      "conseil": "Bulle qui stun, vague."
+      "visuel": "A bubble drops on you. R: a huge wave.",
+      "conseil": "A stunning bubble, then a wave."
     },
     "profil": {
       "role": "support",
@@ -3035,8 +3048,8 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Tu vieillis à l'écran et tu marches au ralenti.",
-      "conseil": "Énorme slow et autos ralenties.",
+      "visuel": "You wither on screen and walk in slow motion.",
+      "conseil": "Huge slow, and slower auto attacks.",
       "antiAutos": 1
     },
     "profil": {
@@ -3064,7 +3077,7 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
@@ -3073,8 +3086,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une ancre au bout d'une chaîne. R : des explosions au sol te suivent.",
-      "conseil": "Grappin, R ciblé, root sur auto."
+      "visuel": "An anchor on a chain. R: explosions in the ground follow you.",
+      "conseil": "Hook, targeted R, and his first auto roots."
     },
     "profil": {
       "role": "tank",
@@ -3098,7 +3111,7 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "ligne",
       "couleur": "rose",
       "effets": [
@@ -3107,8 +3120,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une spirale en ligne. R : un cercle au sol, puis elle saute.",
-      "conseil": "Root, puis stun de zone."
+      "visuel": "A spiral in a line. R: a circle on the ground, then she jumps.",
+      "conseil": "Root, then an area stun."
     },
     "profil": {
       "role": "mage",
@@ -3135,8 +3148,8 @@
       "couleur": "jaune",
       "effets": [],
       "projectile": true,
-      "visuel": "Une lance fine tirée de loin.",
-      "conseil": "Lance qui fait mal de loin."
+      "visuel": "A thin spear thrown from far away.",
+      "conseil": "The farther her spear flies, the more it hurts."
     },
     "profil": {
       "role": "assassin",
@@ -3167,11 +3180,11 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Un voile d'eau l'entoure.",
-      "conseil": "Esquive toutes les autos : attends la fin.",
+      "visuel": "A veil of water surrounds her.",
+      "conseil": "Dodges every auto attack: wait it out.",
       "action": {
-        "defaut": "Attends la fin",
-        "autos": "Arrête de taper"
+        "defaut": "Wait it out",
+        "autos": "Stop attacking"
       },
       "antiAutos": 2
     },
@@ -3209,10 +3222,10 @@
       "effets": [
         "peur"
       ],
-      "visuel": "Un lien sombre vous relie : éloigne-toi.",
-      "conseil": "Peur si tu restes attaché.",
+      "visuel": "A dark tether links you: move away.",
+      "conseil": "Fears you if you stay tethered.",
       "action": {
-        "defaut": "Casse le lien"
+        "defaut": "Break the tether"
       }
     },
     "profil": {
@@ -3231,7 +3244,7 @@
   {
     "id": "Nunu",
     "key": 20,
-    "nom": "Nunu et Willump",
+    "nom": "Nunu & Willump",
     "surnoms": [
       "nunuwillump"
     ],
@@ -3250,8 +3263,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Une boule de neige qui grossit en roulant.",
-      "conseil": "Boule de neige qui te projette."
+      "visuel": "A snowball that grows as it rolls.",
+      "conseil": "His snowball knocks you up."
     },
     "profil": {
       "role": "tank",
@@ -3277,10 +3290,10 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Il devient rouge et court droit sur toi.",
-      "conseil": "Ignore tous les CC tant qu'il attaque : garde tes distances.",
+      "visuel": "He turns red and runs straight at you.",
+      "conseil": "Ignores all CC while he keeps attacking: keep your distance.",
       "action": {
-        "defaut": "Recule vite"
+        "defaut": "Back off"
       }
     },
     "profil": {
@@ -3317,10 +3330,10 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "Sa boule de métal aspire tout autour d'elle.",
-      "conseil": "T'attire sur la boule.",
+      "visuel": "Her metal ball pulls in everything around it.",
+      "conseil": "Pulls you onto the ball.",
       "action": {
-        "defaut": "Évite sa boule"
+        "defaut": "Avoid her ball"
       }
     },
     "profil": {
@@ -3345,15 +3358,15 @@
         "R",
         "E"
       ],
-      "libelle": "R et E",
+      "libelle": "R & E",
       "forme": "ligne",
       "couleur": "orange",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "Un bélier de feu géant arrive : il le renvoie d'un coup de tête.",
-      "conseil": "Te projette deux fois."
+      "visuel": "A giant fire ram is coming: he headbutts it back at you.",
+      "conseil": "Knocks you up twice."
     },
     "profil": {
       "role": "tank",
@@ -3388,8 +3401,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Il saute sur toi, bouclier en avant.",
-      "conseil": "Stun ciblé. Son E bloque de face."
+      "visuel": "He leaps at you, shield first.",
+      "conseil": "Targeted stun. His E blocks everything from the front."
     },
     "profil": {
       "role": "combattant",
@@ -3424,10 +3437,10 @@
         "projection",
         "stun"
       ],
-      "visuel": "Elle te pousse avec son marteau.",
-      "conseil": "Stun contre un mur : reste loin des murs.",
+      "visuel": "She pushes you with her hammer.",
+      "conseil": "Stuns you against a wall: stay away from walls.",
       "action": {
-        "defaut": "Loin des murs"
+        "defaut": "Avoid walls"
       }
     },
     "profil": {
@@ -3457,8 +3470,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Il glisse et laisse un fantôme, qui revient vers lui.",
-      "conseil": "Stun au retour du fantôme."
+      "visuel": "He slides and leaves a ghost that comes back to him.",
+      "conseil": "Stuns when the ghost returns."
     },
     "profil": {
       "role": "support",
@@ -3492,8 +3505,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une onde poussée vers un mur, qui explose le long du mur.",
-      "conseil": "Stun près des murs et de la rivière."
+      "visuel": "A wave pushed at a wall, exploding along it.",
+      "conseil": "Stuns near walls and the river."
     },
     "profil": {
       "role": "assassin",
@@ -3526,8 +3539,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Elle saute sur toi, puis rebondit en arrière.",
-      "conseil": "T'interrompt, te ralentit et rebondit loin. Son Q réduit ta vision."
+      "visuel": "She jumps on you, then bounces back.",
+      "conseil": "Interrupts and slows you, then leaps away. Her Q cuts your vision."
     },
     "profil": {
       "role": "tireur",
@@ -3551,15 +3564,15 @@
         "W",
         "R"
       ],
-      "libelle": "W et R",
+      "libelle": "W & R",
       "forme": "saut",
       "couleur": "jaune",
       "effets": [
         "projection",
         "charme"
       ],
-      "visuel": "Il plonge et te soulève. R : il court en brillant.",
-      "conseil": "Te projette, puis charme."
+      "visuel": "He dives and lifts you. R: he runs while glowing.",
+      "conseil": "Knocks you up, then charms you."
     },
     "profil": {
       "role": "support",
@@ -3593,8 +3606,8 @@
       "effets": [
         "provocation"
       ],
-      "visuel": "Tu marches vers lui tout seul. W : il se met en boule de défense.",
-      "conseil": "Provocation ciblée, et son W renvoie les coups."
+      "visuel": "You walk toward him on your own. W: he curls into a defensive ball.",
+      "conseil": "Targeted taunt, and his W returns damage to attackers."
     },
     "profil": {
       "role": "tank",
@@ -3624,8 +3637,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Sous terre, puis elle jaillit sous tes pieds.",
-      "conseil": "Te projette en sortant de terre."
+      "visuel": "She burrows, then bursts out under your feet.",
+      "conseil": "Knocks you up when she surfaces."
     },
     "profil": {
       "role": "combattant",
@@ -3655,14 +3668,14 @@
         "W",
         "R"
       ],
-      "libelle": "W et R",
+      "libelle": "W & R",
       "forme": "saut",
       "couleur": "jaune",
       "effets": [
         "projection"
       ],
-      "visuel": "Elle saute de sa monture en armure. R : elle attire tout autour d'elle.",
-      "conseil": "Te projette, puis attire."
+      "visuel": "She leaps off her mount in armour. R: she pulls in everyone around her.",
+      "conseil": "Knocks you up, then pulls you in."
     },
     "profil": {
       "role": "tank",
@@ -3697,8 +3710,8 @@
         "folie"
       ],
       "projectile": true,
-      "visuel": "Un large nuage rose qui avance lentement.",
-      "conseil": "Te fait taper tes alliés."
+      "visuel": "A wide pink cloud moving slowly.",
+      "conseil": "Makes you attack your allies."
     },
     "profil": {
       "role": "support",
@@ -3727,8 +3740,8 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "Il te frappe deux ou trois fois d'affilée avec sa lame.",
-      "conseil": "Stun ciblé."
+      "visuel": "He hits you two or three times in a row with his blade.",
+      "conseil": "Targeted stun."
     },
     "profil": {
       "role": "combattant",
@@ -3762,8 +3775,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Des bolas lancées tout droit.",
-      "conseil": "Root en version renforcée."
+      "visuel": "Bolas thrown in a straight line.",
+      "conseil": "Roots you when empowered."
     },
     "profil": {
       "role": "assassin",
@@ -3796,8 +3809,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Un petit éclat vert autour d'elle.",
-      "conseil": "Stun court autour d'elle."
+      "visuel": "A small green burst around her.",
+      "conseil": "Short stun around her."
     },
     "profil": {
       "role": "combattant",
@@ -3830,8 +3843,8 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Une ligne de missiles qui laisse le sol en feu.",
-      "conseil": "Traînée au sol : sors-en."
+      "visuel": "A line of missiles that sets the ground on fire.",
+      "conseil": "Fire trail on the ground: get out of it."
     },
     "profil": {
       "role": "combattant",
@@ -3859,8 +3872,8 @@
       "effets": [
         "root"
       ],
-      "visuel": "Une cage de runes bleues autour de toi.",
-      "conseil": "Root si E avant."
+      "visuel": "A cage of blue runes around you.",
+      "conseil": "Roots you if his E hit first."
     },
     "profil": {
       "role": "mage",
@@ -3886,10 +3899,10 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Elle tourne en tirant dans tous les sens.",
-      "conseil": "Tourbillon : stun-la ou recule.",
+      "visuel": "She spins, shooting in every direction.",
+      "conseil": "Whirlwind of bullets: stun her or back off.",
       "action": {
-        "defaut": "Recule vite"
+        "defaut": "Back off"
       }
     },
     "profil": {
@@ -3929,8 +3942,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une arme de glace lancée en ligne.",
-      "conseil": "Stun de loin. E stun au contact."
+      "visuel": "An ice weapon thrown in a line.",
+      "conseil": "Long-range stun. Her E stuns up close."
     },
     "profil": {
       "role": "tank",
@@ -3964,8 +3977,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une masse sombre en ligne, qui s'étend après un délai.",
-      "conseil": "Root à retardement."
+      "visuel": "A dark mass in a line that spreads after a delay.",
+      "conseil": "Delayed root."
     },
     "profil": {
       "role": "support",
@@ -3978,7 +3991,7 @@
   {
     "id": "Seraphine",
     "key": 147,
-    "nom": "Séraphine",
+    "nom": "Seraphine",
     "surnoms": [
       "sera"
     ],
@@ -3997,8 +4010,8 @@
         "charme"
       ],
       "projectile": true,
-      "visuel": "Une large vague de musique en ligne.",
-      "conseil": "Charme en ligne."
+      "visuel": "A wide wave of music in a line.",
+      "conseil": "Charms everyone in a line."
     },
     "profil": {
       "role": "support",
@@ -4026,8 +4039,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Il tire des deux côtés et te cogne contre l'autre. W : gros coup de poing.",
-      "conseil": "Stun. Évite le centre de son W."
+      "visuel": "He grabs both sides and slams you together. W: a huge punch.",
+      "conseil": "Stun. Avoid the centre of his W."
     },
     "profil": {
       "role": "combattant",
@@ -4056,8 +4069,8 @@
       "effets": [
         "peur"
       ],
-      "visuel": "Une boîte à surprise qui surgit.",
-      "conseil": "Boîtes qui font peur. R crée un clone."
+      "visuel": "A jack-in-the-box pops up.",
+      "conseil": "Boxes that fear you. His R makes a clone."
     },
     "profil": {
       "role": "assassin",
@@ -4089,10 +4102,10 @@
       "forme": "zone",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Un dôme autour de son épée fantôme. E : il glisse vers toi.",
-      "conseil": "Bloque les autos dans sa zone. Son E provoque.",
+      "visuel": "A dome around his spirit sword. E: he slides at you.",
+      "conseil": "Blocks auto attacks inside the dome. His E taunts.",
       "action": {
-        "defaut": "Sors du dôme"
+        "defaut": "Leave the dome"
       },
       "antiAutos": 2,
       "sansAutos": {
@@ -4106,8 +4119,8 @@
         "effets": [
           "provocation"
         ],
-        "visuel": "Il glisse vers toi, traînée derrière lui.",
-        "conseil": "Provocation : il te force à le taper."
+        "visuel": "He slides toward you, leaving a trail.",
+        "conseil": "Taunt: he forces you to attack him."
       }
     },
     "profil": {
@@ -4148,8 +4161,8 @@
       "effets": [
         "peur"
       ],
-      "visuel": "Elle devient un dragon et bondit en ligne.",
-      "conseil": "Se transforme et fait peur sur son passage."
+      "visuel": "She turns into a dragon and leaps in a line.",
+      "conseil": "Transforms and fears everyone in her path."
     },
     "profil": {
       "role": "combattant",
@@ -4182,8 +4195,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Il te jette par-dessus son épaule.",
-      "conseil": "Te jette derrière lui : ne le poursuis pas."
+      "visuel": "He flings you over his shoulder.",
+      "conseil": "Throws you behind him: don't chase him."
     },
     "profil": {
       "role": "tank",
@@ -4207,15 +4220,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q et R",
+      "libelle": "Q & R",
       "forme": "zone",
       "couleur": "rouge",
       "effets": [
         "projection",
         "stun"
       ],
-      "visuel": "Il lève sa hache et charge une zone devant lui.",
-      "conseil": "Stun chargé, charge de loin."
+      "visuel": "He raises his axe and charges an area in front of him.",
+      "conseil": "A charged stun, and a long-range charge."
     },
     "profil": {
       "role": "tank",
@@ -4241,8 +4254,8 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "Un bouclier brillant l'entoure un instant.",
-      "conseil": "Bouclier contre un sort."
+      "visuel": "A bright shield surrounds her for a moment.",
+      "conseil": "Her shield blocks one spell."
     },
     "profil": {
       "role": "tireur",
@@ -4276,8 +4289,8 @@
       "effets": [
         "suppression"
       ],
-      "visuel": "Trois queues frappent devant lui, puis il te traîne.",
-      "conseil": "T'attrape et t'emporte."
+      "visuel": "Three tails strike in front of him, then he drags you.",
+      "conseil": "Grabs you and carries you away."
     },
     "profil": {
       "role": "tank",
@@ -4303,8 +4316,11 @@
       "forme": "saut",
       "couleur": "orange",
       "effets": [],
-      "visuel": "Le petit dragon s'envole.",
-      "conseil": "S'envole au-dessus des murs."
+      "visuel": "The little dragon takes off.",
+      "conseil": "Flies over walls.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -4339,8 +4355,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une large onde dorée : tu te mets à danser.",
-      "conseil": "Stun de zone."
+      "visuel": "A wide golden wave: you start dancing.",
+      "conseil": "Area stun."
     },
     "profil": {
       "role": "support",
@@ -4370,8 +4386,8 @@
         "root",
         "silence"
       ],
-      "visuel": "Un cercle étoilé au sol.",
-      "conseil": "Zone de silence, root si tu restes."
+      "visuel": "A starry circle on the ground.",
+      "conseil": "Silence area, and a root if you stay."
     },
     "profil": {
       "role": "support",
@@ -4400,8 +4416,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une main sombre part en ligne, puis revient.",
-      "conseil": "Root au retour."
+      "visuel": "A dark hand goes out in a line, then returns.",
+      "conseil": "Roots you on the way back."
     },
     "profil": {
       "role": "mage",
@@ -4431,8 +4447,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Il lance ses chaînes et se tire vers toi.",
-      "conseil": "Chaîne puis projection. Vole un ult."
+      "visuel": "He throws his chains and pulls himself to you.",
+      "conseil": "Chain, then knock-up. Steals an ultimate."
     },
     "profil": {
       "role": "assassin",
@@ -4467,8 +4483,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Elle pousse ses boules sombres en éventail.",
-      "conseil": "Te repousse et stun avec ses boules."
+      "visuel": "She pushes her dark spheres in a fan.",
+      "conseil": "Pushes you back, and her spheres stun."
     },
     "profil": {
       "role": "mage",
@@ -4500,8 +4516,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Sa langue part tout droit.",
-      "conseil": "Stun à 3 marques. Peut t'avaler."
+      "visuel": "His tongue shoots straight out.",
+      "conseil": "Stuns at 3 stacks. Can swallow you."
     },
     "profil": {
       "role": "tank",
@@ -4534,8 +4550,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Le sol se soulève et te pousse.",
-      "conseil": "Te projette. Évite de dash dans son E."
+      "visuel": "The ground rises and shoves you.",
+      "conseil": "Throws you. Don't dash through her E."
     },
     "profil": {
       "role": "mage",
@@ -4561,8 +4577,8 @@
       "forme": "autour",
       "couleur": "gris",
       "effets": [],
-      "visuel": "Un cercle de lames, puis il disparaît.",
-      "conseil": "Invisible un instant."
+      "visuel": "A ring of blades, then he disappears.",
+      "conseil": "Invisible for a moment."
     },
     "profil": {
       "role": "assassin",
@@ -4586,14 +4602,14 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
         "stun"
       ],
-      "visuel": "Un trait de lumière qui grandit avant d'exploser.",
-      "conseil": "Stun, puis équipe invincible."
+      "visuel": "A beam of light that builds up before it explodes.",
+      "conseil": "Stun, then his team becomes invulnerable."
     },
     "profil": {
       "role": "support",
@@ -4628,11 +4644,11 @@
         "aveuglement"
       ],
       "projectile": true,
-      "visuel": "Une fléchette te touche : écran assombri.",
-      "conseil": "Aveuglé : tes autos ratent, attends la fin. Les sorts passent.",
+      "visuel": "A dart hits you and your screen darkens.",
+      "conseil": "Blind: your auto attacks miss, so wait it out. Spells still land.",
       "action": {
-        "defaut": "Reste loin",
-        "autos": "Attends la fin"
+        "defaut": "Stay away",
+        "autos": "Wait it out"
       },
       "antiAutos": 3
     },
@@ -4659,7 +4675,7 @@
         "Q",
         "E"
       ],
-      "libelle": "Q et E",
+      "libelle": "Q & E",
       "forme": "ligne",
       "couleur": "vert",
       "effets": [
@@ -4667,8 +4683,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Il fait tourner sa faux, puis lance un crochet.",
-      "conseil": "Grappin, puis te repousse."
+      "visuel": "He swings his scythe, then throws a hook.",
+      "conseil": "Hook, then he flings you."
     },
     "profil": {
       "role": "support",
@@ -4699,8 +4715,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Un gros boulet de canon te repousse.",
-      "conseil": "Te repousse loin."
+      "visuel": "A big cannonball knocks you back.",
+      "conseil": "Knocks you far away."
     },
     "profil": {
       "role": "tireur",
@@ -4733,10 +4749,10 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Un pilier de glace sort du sol.",
-      "conseil": "Pilier qui bloque. Vole tes stats aux tanks.",
+      "visuel": "A pillar of ice rises from the ground.",
+      "conseil": "The pillar blocks your path. He steals stats from tanks.",
       "action": {
-        "defaut": "Contourne le pilier"
+        "defaut": "Go around it"
       }
     },
     "profil": {
@@ -4766,10 +4782,10 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Il rugit et devient rouge, sa vie ne descend plus.",
-      "conseil": "Immortel 5 s : change de cible.",
+      "visuel": "He roars and turns red, and his health stops dropping.",
+      "conseil": "Can't die for 5 s: switch target.",
       "action": {
-        "defaut": "Change de cible"
+        "defaut": "Switch target"
       }
     },
     "profil": {
@@ -4807,8 +4823,8 @@
       ],
       "projectile": true,
       "parAuto": true,
-      "visuel": "Une carte tourne au-dessus de sa tête : jaune = stun.",
-      "conseil": "Carte jaune, stun ciblé."
+      "visuel": "A card spins above his head: yellow means stun.",
+      "conseil": "Yellow card: targeted stun."
     },
     "profil": {
       "role": "mage",
@@ -4834,8 +4850,8 @@
       "forme": "autour",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Il disparaît, puis tire de très loin à son retour.",
-      "conseil": "Invisible. Très fragile."
+      "visuel": "He vanishes, then shoots from very far when he returns.",
+      "conseil": "Invisible. Very fragile."
     },
     "profil": {
       "role": "tireur",
@@ -4864,10 +4880,10 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "Il court plus vite, puis te donne un coup.",
-      "conseil": "Stun à sa première auto. Relancé, il ignore les CC.",
+      "visuel": "He runs faster, then hits you.",
+      "conseil": "His first auto stuns. Recast, he ignores CC.",
       "action": {
-        "defaut": "Recule vite"
+        "defaut": "Back off"
       }
     },
     "profil": {
@@ -4897,14 +4913,14 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "saut",
       "couleur": "vert",
       "effets": [
         "projection"
       ],
-      "visuel": "Il fonce et te retourne derrière lui. R : une foreuse part en ligne.",
-      "conseil": "Te retourne, puis exécute."
+      "visuel": "He charges and flips you behind him. R: a drill in a line.",
+      "conseil": "Flips you, then executes you."
     },
     "profil": {
       "role": "combattant",
@@ -4939,8 +4955,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Une vrille rouge en ligne, qui saute sur les voisins.",
-      "conseil": "Root qui se propage."
+      "visuel": "A red tendril in a line that jumps to people nearby.",
+      "conseil": "A root that spreads."
     },
     "profil": {
       "role": "tireur",
@@ -4970,10 +4986,10 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Un gros carreau te repousse en arrière.",
-      "conseil": "Te repousse, stun contre un mur.",
+      "visuel": "A big bolt knocks you backwards.",
+      "conseil": "Knocks you back, and stuns you against a wall.",
       "action": {
-        "defaut": "Loin des murs"
+        "defaut": "Avoid walls"
       }
     },
     "profil": {
@@ -5007,10 +5023,10 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Un cercle de piliers violets : le bord stun.",
-      "conseil": "Cage : ne touche pas les bords.",
+      "visuel": "A ring of purple pillars: the edge stuns.",
+      "conseil": "Cage: don't touch the edges.",
       "action": {
-        "defaut": "Évite le bord"
+        "defaut": "Avoid the edge"
       }
     },
     "profil": {
@@ -5040,8 +5056,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Une petite zone au sol qui explose après un délai.",
-      "conseil": "Te projette."
+      "visuel": "A small area on the ground that explodes after a delay.",
+      "conseil": "Knocks you up."
     },
     "profil": {
       "role": "mage",
@@ -5063,16 +5079,16 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passif",
+      "libelle": "Passive",
       "forme": "autour",
       "couleur": "gris",
       "effets": [
         "peur"
       ],
-      "visuel": "Une ombre grandit autour d'elle quand la peur est prête.",
-      "conseil": "Peur sur son prochain sort.",
+      "visuel": "A shadow grows around her when the fear is ready.",
+      "conseil": "Her next spell fears you.",
       "action": {
-        "defaut": "Attends sa peur"
+        "defaut": "Bait her fear"
       }
     },
     "profil": {
@@ -5102,8 +5118,8 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Elle fonce sur toi et te soulève, rien ne l'arrête.",
-      "conseil": "Ciblé : un dash ne suffit pas à l'éviter."
+      "visuel": "She charges at you and lifts you, and nothing stops her.",
+      "conseil": "Targeted: a dash is not enough to avoid it."
     },
     "profil": {
       "role": "combattant",
@@ -5138,8 +5154,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Il charge, puis bondit en envoyant de la brume.",
-      "conseil": "Stun chargé."
+      "visuel": "He charges up, then leaps while throwing mist.",
+      "conseil": "Charged stun."
     },
     "profil": {
       "role": "combattant",
@@ -5172,8 +5188,8 @@
       "effets": [
         "stun"
       ],
-      "visuel": "Une zone ronde au sol qui te ralentit de plus en plus.",
-      "conseil": "Zone qui stun si tu restes."
+      "visuel": "A round area on the ground that slows you more and more.",
+      "conseil": "The area stuns you if you stay."
     },
     "profil": {
       "role": "mage",
@@ -5201,8 +5217,8 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "Il devient une flaque de sang.",
-      "conseil": "Intouchable 2 s : garde tes gros sorts pour après."
+      "visuel": "He turns into a pool of blood.",
+      "conseil": "Untargetable for 2 s: keep your big spells for after."
     },
     "profil": {
       "role": "mage",
@@ -5238,8 +5254,8 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "Il court à quatre pattes, puis te saute dessus.",
-      "conseil": "Stun ciblé au contact."
+      "visuel": "He runs on all fours, then pounces on you.",
+      "conseil": "Targeted stun at close range."
     },
     "profil": {
       "role": "combattant",
@@ -5265,15 +5281,15 @@
         "R",
         "E"
       ],
-      "libelle": "R et E",
+      "libelle": "R & E",
       "forme": "saut",
       "couleur": "rouge",
       "effets": [
         "peur",
         "suppression"
       ],
-      "visuel": "Un long bond droit sur toi. E : il hurle.",
-      "conseil": "Suppression, puis peur."
+      "visuel": "A long leap straight at you. E: he howls.",
+      "conseil": "Suppression, then fear."
     },
     "profil": {
       "role": "combattant",
@@ -5303,10 +5319,10 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Il tourne sur lui-même avec son bâton.",
-      "conseil": "Te projette deux fois.",
+      "visuel": "He spins with his staff.",
+      "conseil": "Knocks you up twice.",
       "action": {
-        "defaut": "Recule vite"
+        "defaut": "Back off"
       }
     },
     "profil": {
@@ -5335,15 +5351,15 @@
         "R",
         "E"
       ],
-      "libelle": "R et E",
+      "libelle": "R & E",
       "forme": "autour",
       "couleur": "rose",
       "effets": [
         "root"
       ],
       "projectile": true,
-      "visuel": "Elle saute en l'air. E : ses plumes au sol reviennent vers elle.",
-      "conseil": "Intouchable, puis root des plumes."
+      "visuel": "She jumps into the air. E: her feathers fly back to her.",
+      "conseil": "Untargetable, then her feathers root you."
     },
     "profil": {
       "role": "tireur",
@@ -5377,8 +5393,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une boule d'énergie bleue en ligne.",
-      "conseil": "Stun, plus long de loin."
+      "visuel": "A blue ball of energy in a line.",
+      "conseil": "Stun, longer from far away."
     },
     "profil": {
       "role": "mage",
@@ -5409,8 +5425,8 @@
         "projection"
       ],
       "parAuto": true,
-      "visuel": "Trois coups de lance rapides, le 3e te soulève.",
-      "conseil": "Te projette au 3e coup."
+      "visuel": "Three quick spear hits, and the 3rd lifts you.",
+      "conseil": "Knocks you up on the 3rd hit."
     },
     "profil": {
       "role": "combattant",
@@ -5440,15 +5456,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q3 et R",
+      "libelle": "Q3 & R",
       "forme": "ligne",
       "couleur": "blanc",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "Une tornade en ligne. Un tourbillon autour de lui = elle est prête.",
-      "conseil": "Tornade puis R."
+      "visuel": "A tornado in a line. A swirl around him means it's ready.",
+      "conseil": "Tornado, then R."
     },
     "profil": {
       "role": "combattant",
@@ -5477,15 +5493,15 @@
         "Q",
         "R"
       ],
-      "libelle": "Q3 et R",
+      "libelle": "Q3 & R",
       "forme": "ligne",
       "couleur": "rouge",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "Il fonce avec une bourrasque. R : une longue ligne, puis il est derrière toi.",
-      "conseil": "Te projette, puis R en ligne."
+      "visuel": "He dashes with a gust. R: a long line, then he is behind you.",
+      "conseil": "Knocks you up, then R in a line."
     },
     "profil": {
       "role": "combattant",
@@ -5511,10 +5527,10 @@
       "forme": "zone",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Un cercle de murs autour de toi.",
-      "conseil": "T'enferme dans un mur : casse-le.",
+      "visuel": "A ring of walls around you.",
+      "conseil": "Traps you in a wall: break it.",
       "action": {
-        "defaut": "Casse le mur"
+        "defaut": "Break the wall"
       }
     },
     "profil": {
@@ -5542,8 +5558,8 @@
       "forme": "autour",
       "couleur": "rose",
       "effets": [],
-      "visuel": "Elle se transforme et ses tirs grossissent.",
-      "conseil": "Beaucoup plus forte pendant son R."
+      "visuel": "She transforms and her shots get bigger.",
+      "conseil": "Much stronger during her R."
     },
     "profil": {
       "role": "tireur",
@@ -5571,14 +5587,14 @@
       "sorts": [
         "W"
       ],
-      "libelle": "W (attachée)",
+      "libelle": "W (attached)",
       "forme": "autour",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "Le chat est posé sur un allié.",
-      "conseil": "Intouchable sur un allié : tue l'allié.",
+      "visuel": "The cat is sitting on an ally.",
+      "conseil": "Untargetable on an ally: kill the ally.",
       "action": {
-        "defaut": "Tue son allié"
+        "defaut": "Kill her host"
       }
     },
     "profil": {
@@ -5612,8 +5628,8 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "Il pique devant lui avec sa lance et te tire vers lui.",
-      "conseil": "T'attire, puis Q te projette. Peut ressusciter."
+      "visuel": "He thrusts his spear forward and pulls you in.",
+      "conseil": "Pulls you in, then his Q knocks you up. Can revive."
     },
     "profil": {
       "role": "combattant",
@@ -5642,14 +5658,14 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "saut",
       "couleur": "vert",
       "effets": [
         "projection"
       ],
-      "visuel": "Il s'étire sur place, puis s'envole vers un cercle.",
-      "conseil": "Saute de loin et te projette."
+      "visuel": "He stretches in place, then flies toward a circle.",
+      "conseil": "Leaps from far away and knocks you up."
     },
     "profil": {
       "role": "tank",
@@ -5680,8 +5696,8 @@
       "forme": "cible",
       "couleur": "gris",
       "effets": [],
-      "visuel": "Il devient une ombre et apparaît derrière toi, avec une marque.",
-      "conseil": "Intouchable, puis réapparaît sur toi."
+      "visuel": "He turns into a shadow and appears behind you, with a mark.",
+      "conseil": "Untargetable, then reappears on you."
     },
     "profil": {
       "role": "assassin",
@@ -5712,8 +5728,11 @@
       "forme": "saut",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Elle glisse à travers les murs avec des étincelles.",
-      "conseil": "S'échappe par les murs."
+      "visuel": "She glides through walls with sparks.",
+      "conseil": "Escapes over walls.",
+      "action": {
+        "defaut": "Bait the escape"
+      }
     },
     "profil": {
       "role": "tireur",
@@ -5747,8 +5766,8 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Un paquet d'explosifs posé au sol, puis il saute.",
-      "conseil": "Te repousse."
+      "visuel": "A pack of explosives on the ground, then it blows.",
+      "conseil": "Knocks you back."
     },
     "profil": {
       "role": "mage",
@@ -5785,8 +5804,8 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Une bombe-horloge collée au sol ou à quelqu'un. Deux = stun.",
-      "conseil": "Double bombe qui stun. R ressuscite."
+      "visuel": "A clock bomb stuck to the ground or to someone. Two means a stun.",
+      "conseil": "A double bomb stuns. His R revives."
     },
     "profil": {
       "role": "support",
@@ -5799,7 +5818,7 @@
   {
     "id": "Zoe",
     "key": 142,
-    "nom": "Zoé",
+    "nom": "Zoe",
     "surnoms": [],
     "degats": "AP",
     "focus": 5,
@@ -5815,8 +5834,8 @@
         "sommeil"
       ],
       "projectile": true,
-      "visuel": "Une bulle en ligne, qui reste au sol si elle rate.",
-      "conseil": "Bulle qui endort."
+      "visuel": "A bubble in a line that stays on the ground if it misses.",
+      "conseil": "The bubble puts you to sleep."
     },
     "profil": {
       "role": "mage",
@@ -5844,7 +5863,7 @@
         "E",
         "R"
       ],
-      "libelle": "E et R",
+      "libelle": "E & R",
       "forme": "ligne",
       "couleur": "vert",
       "effets": [
@@ -5852,8 +5871,8 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Des racines en ligne. R : des ronces en cercle, puis elles te soulèvent.",
-      "conseil": "Root, puis projection."
+      "visuel": "Roots in a line. R: thorns in a circle, then they lift you.",
+      "conseil": "Root, then knock-up."
     },
     "profil": {
       "role": "mage",

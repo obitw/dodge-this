@@ -5,8 +5,8 @@ const COULEURS = {
   bleu: '#7cc8ff', violet: '#b99bff', gris: '#93a59f', blanc: '#ffffff',
 };
 const TITRES = {
-  ligne: 'Sort en ligne', zone: 'Zone au sol', cible: 'Sort ciblé',
-  saut: 'Il fonce ou saute', autour: 'Autour de lui',
+  ligne: 'Skillshot in a line', zone: 'Area on the ground', cible: 'Targeted spell',
+  saut: 'Dash or leap', autour: 'Around the enemy',
 };
 const LUI = '<circle cx="16" cy="24" r="7" fill="#f3efdc"/>';
 const TOI = '<path d="M88 16l8 8-8 8-8-8z" fill="none" stroke="#f3efdc" stroke-width="2"/>';
