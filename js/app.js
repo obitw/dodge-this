@@ -148,7 +148,7 @@ function afficher() {
   if (!b) return;
   $('focus-titre').textContent = t.focus[b.focus.type];
   $('focus').textContent = b.focus.type === 'proteger' ? t.carry(nom(b.focus.cible)) : nom(b.focus.cible);
-  $('bottes').textContent = b.bottes.nom;
+  $('bottes').textContent = i18n.bottes(b.bottes.nom);
   image($('focus-img'), imagePortrait(b.focus.cible));
   image($('bottes-img'), imageBottes(b.bottes.nom));
   $('difficulte').textContent = b.difficulte ? t.niveaux[b.difficulte.niveau - 1] : t.choisir;

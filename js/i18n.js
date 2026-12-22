@@ -13,6 +13,12 @@ const ACTIONS_FR = {
   'Kill her host': 'Tue son allié',
 };
 
+// Noms courts, tirés des noms officiels du jeu en français.
+const BOTTES_FR = {
+  "Mercury's": 'Mercure', Steelcaps: 'Coques en acier', "Berserker's": 'Berzerker',
+  "Sorcerer's": 'Sorcier', Swiftness: 'Célérité', Ionian: 'Lucidité', Gluttonous: 'Gloutonnes',
+};
+
 const TEXTES = {
   en: {
     moi: 'My champion', foe: 'Enemy team', bottes: 'Boots', difficulte: 'Difficulty',
@@ -104,6 +110,7 @@ export function traducteur(langue) {
       const touche = motif?.sort === 'P' ? t.passif.toLowerCase() : motif?.sort;
       return motif ? `${effet} ${t.motifs[motif.motif](touche)}` : effet;
     },
+    bottes: (nom) => (fr && BOTTES_FR[nom]) || nom,
     action: (a) => {
       if (!fr) return a;
       const garde = a.match(/^Save your (.*)$/);

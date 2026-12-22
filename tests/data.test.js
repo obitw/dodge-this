@@ -90,3 +90,12 @@ test('chaque duel a une raison courte dans les deux langues', () => {
     }
   }
 });
+
+test('toutes les bottes ont un nom français', () => {
+  const noms = new Set(["Mercury's", 'Steelcaps', ...champions.map((c) => c.profil.bottes.nom)]);
+  noms.delete('defense');
+  for (const nom of noms) {
+    assert.notEqual(traducteur('fr').bottes(nom), nom);
+    assert.equal(traducteur('en').bottes(nom), nom);
+  }
+});
