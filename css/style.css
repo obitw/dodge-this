@@ -20,6 +20,8 @@ header{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
 h1{margin:0 14px 0 0;font-size:46px;font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:-.01em}
 h1 em{color:var(--red)}
 header label{font-size:14px;font-weight:600;color:var(--soft)}
+.outils{display:flex;gap:8px}
+.outils button{min-height:44px;border-color:var(--line);font-size:15px}
 .moi{flex:0 1 210px}.foe{flex:1 1 320px}
 input,button{font:inherit;color:var(--ink);min-height:44px;border:1px solid var(--line);border-radius:8px;background:rgb(7 21 18/.86);padding:0 14px}
 input{display:block;width:100%;margin-top:2px;font-size:18px;font-weight:400}
@@ -29,7 +31,12 @@ button{cursor:pointer;min-height:36px;border-color:var(--sun);background:var(--d
 button:hover{background:var(--sun);color:#221b00}
 
 /* Les suggestions passent par-dessus : la page ne bouge pas pendant la frappe. */
-.aide{position:relative;min-height:32px;padding:5px 0}
+.aide{position:relative;min-height:44px;padding:6px 0;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+#lane{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:600;color:var(--soft)}
+#lane-choix{display:flex;gap:6px}
+#lane button{display:flex;gap:7px;align-items:center;min-height:32px;padding:0 12px 0 3px;border:1px solid var(--line);border-radius:16px;font-size:14px;font-weight:600}
+#lane img{width:26px;height:26px;border-radius:50%}
+#lane button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#221b00}
 #msg{margin:0;font-size:15px;color:var(--soft)}
 #sug{position:absolute;z-index:3;inset:6px 0 auto;display:flex;flex-wrap:wrap;gap:8px}
 
@@ -37,7 +44,7 @@ button:hover{background:var(--sun);color:#221b00}
 .t{position:relative;border-radius:12px;overflow:hidden;background:var(--deep);box-shadow:0 0 0 1px var(--line),0 14px 30px rgb(0 0 0/.35);animation:entre .28s ease-out}
 .t.one{box-shadow:0 0 0 3px var(--red),0 14px 44px rgb(255 93 67/.3)}
 @keyframes entre{from{opacity:0;transform:translateY(12px)}}
-.m{position:relative;height:clamp(230px,calc(100vh - 322px),500px);display:grid;place-items:center;padding-bottom:90px}
+.m{position:relative;height:clamp(230px,calc(100vh - 334px),500px);display:grid;place-items:center;padding-bottom:90px}
 .m svg{width:min(64%,300px);height:auto}
 .m video{position:absolute;inset:0;width:100%;height:calc(100% - 82px);object-fit:cover}
 .one .m video{height:calc(100% - 96px)}
@@ -76,7 +83,12 @@ footer{padding:2px 20px 8px;font-size:12px;line-height:1.3;color:var(--soft)}
 @media(max-width:760px){
   main{padding:10px 14px 0}
   header{gap:6px 10px}
-  h1{flex:1 1 100%;font-size:32px}
+  h1{flex:1 0 auto;margin:0;font-size:32px}
+  header .outils{order:-1}h1{order:-2}
+  .outils button{min-height:36px;padding:0 10px;font-size:14px}
+  #lane{gap:8px}#lane-choix{gap:6px}
+  #lane button{min-height:36px;padding:3px;border-radius:50%;border-width:2px}
+  #lane button span{display:none}
   .moi{flex:1 1 34%}.foe{flex:1 1 56%}
   #cartes{grid-template-columns:minmax(0,1fr);gap:10px}
   .t{display:grid;grid-template-columns:48% 1fr;background:var(--card)}

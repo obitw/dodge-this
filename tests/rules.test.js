@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour } from '../js/rules.js';
+import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour, devinerLane } from '../js/rules.js';
 
 const champions = JSON.parse(readFileSync(new URL('../data/champions.json', import.meta.url)));
 const c = (id) => champions.find((x) => x.id === id) ?? assert.fail(id);
@@ -13,7 +13,7 @@ const resume = (moi) => {
   const b = briefing(EN_FACE, c(moi));
   return {
     cartes: b.cartes.map((k) => `${k.champion.id} ${k.sort.sorts[0]} : ${k.action}`),
-    focus: `${b.focus.titre} ${b.focus.texte}`,
+    focus: `${b.focus.type} ${b.focus.cible.id}`,
     bottes: b.bottes.nom,
   };
 };
@@ -21,23 +21,23 @@ const resume = (moi) => {
 const ATTENDU = {
   MasterYi: {
     cartes: ['Jax E : Back off', 'TwistedFate W : Save your Q', 'Leona E : Sidestep it'],
-    focus: 'Focus Jinx', bottes: "Mercury's",
+    focus: 'viser Jinx', bottes: "Mercury's",
   },
   Jinx: {
     cartes: ['Jax E : Back off', 'Leona E : Sidestep it', 'TwistedFate W : Stay away'],
-    focus: 'Focus Jinx', bottes: "Berserker's",
+    focus: 'viser Jinx', bottes: "Berserker's",
   },
   Ahri: {
     cartes: ['Leona E : Sidestep it', 'TwistedFate W : Stay away', 'Zed R : Stay away'],
-    focus: 'Focus Jinx', bottes: "Sorcerer's",
+    focus: 'viser Jinx', bottes: "Sorcerer's",
   },
   Leona: {
     cartes: ['TwistedFate W : Stay away', 'Leona E : Sidestep it', 'Jax E : Stay away'],
-    focus: 'Engage Jinx', bottes: "Mercury's",
+    focus: 'engager Jinx', bottes: "Mercury's",
   },
   Zed: {
     cartes: ['TwistedFate W : Save your R', 'Leona E : Sidestep it', 'Jax E : Stay away'],
-    focus: 'Focus Jinx', bottes: "Mercury's",
+    focus: 'viser Jinx', bottes: 'Ionian',
   },
 };
 for (const [moi, attendu] of Object.entries(ATTENDU)) {
@@ -72,7 +72,8 @@ test("l'esquive affichée marche vraiment contre le sort", () => {
 });
 
 test('un support protège, un tank ou un support à engage engage', () => {
-  assert.equal(focusPour(EN_FACE, c('Lulu')).texte, 'Your carry from Zed');
+  assert.equal(focusPour(EN_FACE, c('Lulu')).type, 'proteger');
+  assert.equal(focusPour(EN_FACE, c('Lulu')).cible.id, 'Zed');
   assert.equal(focusPour(EN_FACE, c('Thresh')).type, 'engager');
   assert.equal(focusPour(EN_FACE, c('Ornn')).type, 'engager');
 });
@@ -82,7 +83,8 @@ test("Berserker's seulement pour les champions à autos, Sorcerer's jamais en AD
   for (const moi of champions) {
     for (const e of equipes) {
       const { nom } = bottesPour(e, moi);
-      if (nom === "Berserker's") assert.equal(moi.profil.attaque, 'autos', moi.id);
+      // Garen : ses autos comptent peu, mais son E frappe plus vite avec la vitesse d'attaque.
+      if (nom === "Berserker's" && moi.id !== 'Garen') assert.equal(moi.profil.attaque, 'autos', moi.id);
       if (nom === "Sorcerer's") assert.equal(moi.profil.degats, 'AP', moi.id);
     }
   }
@@ -119,4 +121,20 @@ test('les cinq niveaux existent, sans qu\'un seul domine', () => {
     }
   }
   compte.forEach((x, i) => assert.ok(x / n > 0.03 && x / n < 0.45, `niveau ${i + 1} : ${x / n}`));
+});
+
+test("l'adversaire de lane est deviné par le poste et pèse plus lourd", () => {
+  assert.equal(devinerLane(EN_FACE, c('Garen')).id, 'Jax');
+  assert.equal(devinerLane(EN_FACE, c('Ahri')).id, 'Zed');
+  assert.equal(devinerLane(equipe('Jinx', 'Leona'), c('MasterYi')), undefined); // pas de jungler en face
+  const e = equipe('Leona', 'Yuumi', 'Sivir', 'Ezreal', 'Vi');
+  assert.ok(difficultePour(e, c('Jinx'), c('Vi')).score > difficultePour(e, c('Jinx'), c('Yuumi')).score);
+  assert.ok(danger(c('Vi'), c('Jinx'), c('Vi')) > danger(c('Vi'), c('Jinx')));
+});
+
+test('les bottes habituelles restent, sauf équipe extrême', () => {
+  const calme = equipe('Garen', 'LeeSin', 'Ahri', 'Lucian', 'Karma');
+  assert.equal(bottesPour(calme, c('Jhin')).nom, 'Swiftness');
+  assert.equal(bottesPour(calme, c('Zed')).nom, 'Ionian');
+  assert.equal(bottesPour(equipe('Leona', 'Amumu', 'TwistedFate', 'Malzahar', 'Jinx'), c('Jinx')).nom, "Mercury's");
 });

@@ -40,8 +40,11 @@ export function menacePour(ennemi, moi) {
   return menace.sansAutos && profilDe(moi).attaque !== 'autos' ? menace.sansAutos : menace;
 }
 
-/** Danger d'un ennemi pour le champion joué. Plus c'est haut, plus c'est grave. */
-export function danger(ennemi, moi) {
+/**
+ * Danger d'un ennemi pour le champion joué. Plus c'est haut, plus c'est grave.
+ * `lane` est l'adversaire direct : on le croise plus tôt et plus souvent.
+ */
+export function danger(ennemi, moi, lane) {
   const p = profilDe(moi);
   const menace = menacePour(ennemi, moi);
   let score = menace.niveau;
@@ -51,11 +54,21 @@ export function danger(ennemi, moi) {
     else if (engage(ennemi)) score += 0.5;
   }
   if (p.role === 'tank' && ennemi.profil.role === 'assassin') score -= 1;
+  if (lane && ennemi === lane) score += 1;
   return score;
 }
 
-export function classerMenaces(ennemis, moi) {
-  return [...ennemis].sort((a, b) => danger(b, moi) - danger(a, moi) || b.focus - a.focus);
+export function classerMenaces(ennemis, moi, lane) {
+  return [...ennemis].sort(
+    (a, b) => danger(b, moi, lane) - danger(a, moi, lane) || b.focus - a.focus,
+  );
+}
+
+/** Adversaire direct probable : celui qui joue d'habitude au même poste. */
+export function devinerLane(ennemis, moi) {
+  if (!moi) return undefined;
+  const [poste] = moi.postes;
+  return ennemis.find((c) => c.postes[0] === poste) ?? ennemis.find((c) => c.postes.includes(poste));
 }
 
 /** Une esquive marche-t-elle contre ce sort ? */
@@ -110,73 +123,72 @@ export function focusPour(ennemis, moi) {
     const assassins = ennemis.filter((c) => c.profil.role === 'assassin');
     const tireur = { profil: { ...PAR_DEFAUT, role: 'tireur', portee: 'distance', attaque: 'autos' } };
     const cible = classerMenaces(assassins.length ? assassins : ennemis, tireur)[0];
-    return { type: 'proteger', titre: 'Protect', texte: `Your carry from ${cible.nom}`, cible };
+    return { type: 'proteger', cible };
   }
   if (p.role === 'tank' || p.role === 'support') {
     const mobile = (c) =>
       c.profil.esquives.some((e) => ['dash', 'intouchable', 'bouclier'].includes(e.type));
     const cible = meilleur(ennemis,
       (c) => c.focus - (mobile(c) ? 1.5 : 0) - danger(c, moi) * 0.01);
-    return { type: 'engager', titre: 'Engage', texte: cible.nom, cible };
+    return { type: 'engager', cible };
   }
   // À distance, une cible fragile mais dangereuse à approcher vaut moins.
   const prudence = estFragile(moi) ? 0.5 : 0.01;
   const cible = meilleur(ennemis, (c) => c.focus - danger(c, moi) * prudence);
-  return { type: 'viser', titre: 'Focus', texte: cible.nom, cible };
+  return { type: 'viser', cible };
 }
 
-/** Bottes, avec la raison affichée dans « Plus de détails ». */
+/**
+ * Bottes : celles qu'on prend d'habitude sur ce champion (`profil.bottes`), sauf si
+ * l'équipe d'en face impose Mercury's ou Steelcaps. `ferme` : choix presque toujours
+ * gardé par les joueurs, il faut donc une menace plus nette pour en changer.
+ */
 export function bottesPour(ennemis, moi) {
-  const p = profilDe(moi);
+  const habitude = profilDe(moi).bottes ?? { nom: 'defense' };
   const ap = ennemis.filter((c) => c.degats === 'AP').length;
-  const ad = ennemis.length - ap;
+  const ad = ennemis.filter((c) => c.degats === 'AD').length;
   const cc = ennemis.filter((c) => {
     const m = menacePour(c, moi);
     return m.niveau >= 4 && aDesCC(m);
   }).length;
-  const compte = `${ap} AP, ${ad} AD and ${cc} heavy CC on the enemy team.`;
-  // Les carrys perdent plus à changer de bottes : il leur faut une menace plus nette.
-  const seuil = estFragile(moi) ? { cc: 4, type: 5 } : { cc: 2, type: 3 };
+  const seuil = habitude.ferme ? { cc: 4, ap: 5, ad: 5 } : { cc: 2, ap: 3, ad: 4 };
+  const choix = (nom, defensif) => ({ nom, ap, ad, cc, defensif });
 
-  if (cc >= seuil.cc || ap >= seuil.type) return { nom: "Mercury's", raison: compte };
-  if (ad >= seuil.type + (seuil.type < 5 ? 1 : 0)) return { nom: 'Steelcaps', raison: compte };
-
-  const calme = `Not enough CC or one damage type to need defensive boots (${compte.slice(0, -1)}).`;
-  if (p.bottes && p.bottes !== 'defense') return { nom: p.bottes, raison: calme };
-  if (!p.bottes && ['tireur', 'assassin', 'combattant', 'mage', 'support'].includes(p.role)) {
-    if (p.attaque === 'autos') return { nom: "Berserker's", raison: calme };
-    if (p.degats === 'AP' && p.role !== 'support') return { nom: "Sorcerer's", raison: calme };
-  }
-  return { nom: ap + cc >= ad ? "Mercury's" : 'Steelcaps', raison: compte };
+  if (cc >= seuil.cc || ap >= seuil.ap) return choix("Mercury's", true);
+  if (ad >= seuil.ad) return choix('Steelcaps', true);
+  if (habitude.nom !== 'defense') return choix(habitude.nom, false);
+  return choix(ap + cc >= ad ? "Mercury's" : 'Steelcaps', true);
 }
 
-// Seuils tirés de 51 900 parties au hasard (300 par champion) : environ 10 % sont
-// « Very easy » et 10 % « Very hard ». C'est une estimation, pas un taux de victoire.
-const NIVEAUX = [
-  { max: 2.2, nom: 'Very easy' },
-  { max: 2.7, nom: 'Easy' },
-  { max: 3.2, nom: 'Medium' },
-  { max: 3.7, nom: 'Hard' },
-  { max: Infinity, nom: 'Very hard' },
-];
+// Seuils tirés de parties au hasard (300 par champion) : environ 10 % sont au niveau 1
+// et 10 % au niveau 5. C'est une estimation, pas un taux de victoire.
+const SEUILS = [2.2, 2.65, 3.15, 3.6];
 
 /** Difficulté de 1 à 5 : danger moyen d'en face, plus les gros sorts qu'on ne peut pas éviter. */
-export function difficultePour(ennemis, moi) {
+export function difficultePour(ennemis, moi, lane) {
   const sansReponse = ennemis.filter((c) => {
     const menace = menacePour(c, moi);
     return danger(c, moi) >= 3 && ['cible', 'saut'].includes(menace.forme)
       && !esquiveUtile(moi, menace);
   });
-  const total = ennemis.reduce((somme, c) => somme + Math.max(0, danger(c, moi)), 0);
-  const score = (total + sansReponse.length * 0.75) / ennemis.length;
-  const niveau = NIVEAUX.findIndex((n) => score < n.max) + 1;
-  return { niveau, nom: NIVEAUX[niveau - 1].nom, score, sansReponse };
+  let total = 0;
+  let poids = 0;
+  for (const c of ennemis) {
+    const p = c === lane ? 2 : 1; // l'adversaire direct compte double
+    total += p * (Math.max(0, danger(c, moi)) + (sansReponse.includes(c) ? 0.75 : 0));
+    poids += p;
+  }
+  const score = total / poids;
+  return { niveau: 1 + SEUILS.filter((s) => score >= s).length, score, sansReponse };
 }
 
-/** Tout le briefing. `moi` peut être absent : on prend alors un profil neutre. */
-export function briefing(ennemis, moi) {
+/**
+ * Tout le briefing. `moi` peut être absent : on prend alors un profil neutre.
+ * `lane` peut être un ennemi, ou absent.
+ */
+export function briefing(ennemis, moi, lane) {
   if (!ennemis.length) return null;
-  const menaces = classerMenaces(ennemis, moi).map((champion) => ({
+  const menaces = classerMenaces(ennemis, moi, lane).map((champion) => ({
     champion,
     sort: menacePour(champion, moi),
     action: actionPour(champion, moi),
@@ -186,6 +198,6 @@ export function briefing(ennemis, moi) {
     cartes: menaces.slice(0, 3),
     focus: focusPour(ennemis, moi),
     bottes: bottesPour(ennemis, moi),
-    difficulte: moi ? difficultePour(ennemis, moi) : null,
+    difficulte: moi ? difficultePour(ennemis, moi, lane) : null,
   };
 }

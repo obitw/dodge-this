@@ -4,10 +4,6 @@ const COULEURS = {
   rouge: '#ff6a5a', rose: '#ff8fd0', orange: '#ff9d3d', jaune: '#ffd84a', vert: '#7fe08a',
   bleu: '#7cc8ff', violet: '#b99bff', gris: '#93a59f', blanc: '#ffffff',
 };
-const TITRES = {
-  ligne: 'Skillshot in a line', zone: 'Area on the ground', cible: 'Targeted spell',
-  saut: 'Dash or leap', autour: 'Around the enemy',
-};
 const LUI = '<circle cx="16" cy="24" r="7" fill="#f3efdc"/>';
 const TOI = '<path d="M88 16l8 8-8 8-8-8z" fill="none" stroke="#f3efdc" stroke-width="2"/>';
 
@@ -20,4 +16,4 @@ const DESSINS = {
 };
 
 export const schema = ({ forme, couleur }) =>
-  `<svg viewBox="0 0 108 48" role="img" aria-label="${TITRES[forme]}">${DESSINS[forme](COULEURS[couleur])}</svg>`;
+  `<svg viewBox="0 0 108 48" aria-hidden="true">${DESSINS[forme](COULEURS[couleur])}</svg>`;

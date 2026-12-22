@@ -4,6 +4,9 @@
     "key": 266,
     "nom": "Aatrox",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -18,8 +21,14 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "A red chain bursts from the ground and hooks you to the centre of a circle.",
-      "conseil": "Drags you back to the centre: leave the area fast."
+      "visuel": {
+        "en": "A red chain bursts from the ground and hooks you to the centre of a circle.",
+        "fr": "Chaîne rouge qui sort du sol et t'accroche au centre d'un cercle."
+      },
+      "conseil": {
+        "en": "Drags you back to the centre: leave the area fast.",
+        "fr": "Te ramène au centre : sors vite de la zone."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -31,7 +40,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -39,6 +52,9 @@
     "key": 103,
     "nom": "Ahri",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -53,8 +69,14 @@
         "charme"
       ],
       "projectile": true,
-      "visuel": "A pink heart flying straight at you.",
-      "conseil": "Charm: sidestep it or wait until it's gone."
+      "visuel": {
+        "en": "A pink heart flying straight at you.",
+        "fr": "Un cœur rose qui vole droit vers toi."
+      },
+      "conseil": {
+        "en": "Charm: sidestep it or wait until it's gone.",
+        "fr": "Charme : esquive-le ou attends qu'il parte."
+      }
     },
     "profil": {
       "role": "mage",
@@ -66,7 +88,11 @@
           "sort": "R",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -74,6 +100,10 @@
     "key": 84,
     "nom": "Akali",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -85,8 +115,14 @@
       "forme": "zone",
       "couleur": "gris",
       "effets": [],
-      "visuel": "A large ring of smoke around her.",
-      "conseil": "Invisible inside her smoke: wait for it to end."
+      "visuel": {
+        "en": "A large ring of smoke around her.",
+        "fr": "Un grand anneau de fumée autour d'elle."
+      },
+      "conseil": {
+        "en": "Invisible inside her smoke: wait for it to end.",
+        "fr": "Invisible dans sa fumée : attends la fin."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -98,7 +134,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -106,6 +146,9 @@
     "key": 166,
     "nom": "Akshan",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -117,10 +160,16 @@
       "forme": "saut",
       "couleur": "orange",
       "effets": [],
-      "visuel": "He hooks a wall and swings around it.",
-      "conseil": "Escapes with his grappling hook.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "He hooks a wall and swings around it.",
+        "fr": "Il tire un crochet dans un mur et se balance."
+      },
+      "conseil": {
+        "en": "Escapes with his grappling hook.",
+        "fr": "S'échappe au grappin."
       }
     },
     "profil": {
@@ -133,7 +182,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": false
+      }
     }
   },
   {
@@ -142,6 +195,9 @@
     "nom": "Alistar",
     "surnoms": [
       "ali"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "engage",
@@ -152,14 +208,24 @@
         "Q",
         "W"
       ],
-      "libelle": "Q & W",
+      "libelle": {
+        "en": "Q & W",
+        "fr": "Q et W"
+      },
       "forme": "zone",
       "couleur": "orange",
       "effets": [
         "projection"
       ],
-      "visuel": "He slams the ground, then charges head first.",
-      "conseil": "Knocks you up, then knocks you away."
+      "visuel": {
+        "en": "He slams the ground, then charges head first.",
+        "fr": "Il frappe le sol des poings, puis fonce tête baissée."
+      },
+      "conseil": {
+        "en": "Knocks you up, then knocks you away.",
+        "fr": "Te projette puis te repousse."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "tank",
@@ -171,7 +237,11 @@
           "sort": "R",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -179,6 +249,9 @@
     "key": 799,
     "nom": "Ambessa",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 2,
     "menace": {
@@ -193,8 +266,14 @@
         "stun",
         "suppression"
       ],
-      "visuel": "A long line in front of her, then she appears on you.",
-      "conseil": "Grabs you and stuns you."
+      "visuel": {
+        "en": "A long line in front of her, then she appears on you.",
+        "fr": "Longue ligne devant elle, puis elle apparaît sur toi."
+      },
+      "conseil": {
+        "en": "Grabs you and stuns you.",
+        "fr": "T'attrape et te stun."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -206,7 +285,11 @@
           "sort": "P",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -214,6 +297,10 @@
     "key": 32,
     "nom": "Amumu",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -223,22 +310,35 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "ligne",
       "couleur": "gris",
       "effets": [
         "stun"
       ],
       "projectile": true,
-      "visuel": "A bandage thrown in a straight line. R: bandages all around him.",
-      "conseil": "Two stunning Qs, then an area R."
+      "visuel": {
+        "en": "A bandage thrown in a straight line. R: bandages all around him.",
+        "fr": "Une bande de momie lancée tout droit. R : bandelettes partout autour de lui."
+      },
+      "conseil": {
+        "en": "Two stunning Qs, then an area R.",
+        "fr": "Deux Q qui stun, puis R de zone."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -246,6 +346,10 @@
     "key": 34,
     "nom": "Anivia",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -260,15 +364,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A big, slow ball of ice.",
-      "conseil": "Stun. She revives as an egg: finish the egg."
+      "visuel": {
+        "en": "A big, slow ball of ice.",
+        "fr": "Une grosse boule de glace lente."
+      },
+      "conseil": {
+        "en": "Stun. She revives as an egg: finish the egg.",
+        "fr": "Stun. Elle renaît en œuf : finis l'œuf."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -276,6 +390,9 @@
     "key": 1,
     "nom": "Annie",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 4,
@@ -284,21 +401,34 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passive (stun)",
+      "libelle": {
+        "en": "Passive (stun)",
+        "fr": "Stun passif"
+      },
       "forme": "zone",
       "couleur": "orange",
       "effets": [
         "stun"
       ],
-      "visuel": "A white swirl around her means the stun is ready. R: a burning bear lands.",
-      "conseil": "After 4 spells the next one stuns: often her R."
+      "visuel": {
+        "en": "A white swirl around her means the stun is ready. R: a burning bear lands.",
+        "fr": "Un tourbillon blanc autour d'elle = stun prêt. R : un ours en feu tombe."
+      },
+      "conseil": {
+        "en": "After 4 spells the next one stuns: often her R.",
+        "fr": "Après 4 sorts, le suivant stun : souvent son R."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -307,6 +437,9 @@
     "nom": "Aphelios",
     "surnoms": [
       "aphe"
+    ],
+    "postes": [
+      "adc"
     ],
     "degats": "AD",
     "focus": 5,
@@ -320,15 +453,25 @@
       "couleur": "bleu",
       "effets": [],
       "projectile": true,
-      "visuel": "A moon thrown forward that explodes.",
-      "conseil": "Heavy area damage. The effect depends on his weapon (purple: big slow, then a possible root)."
+      "visuel": {
+        "en": "A moon thrown forward that explodes.",
+        "fr": "Une lune lancée devant lui qui explose."
+      },
+      "conseil": {
+        "en": "Heavy area damage. The effect depends on his weapon: with the purple one, a 99% slow, then a possible root.",
+        "fr": "Gros dégâts de zone. L'effet dépend de son arme : avec la violette, ralentit de 99 %, puis root possible."
+      }
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": false
+      }
     }
   },
   {
@@ -336,6 +479,9 @@
     "key": 22,
     "nom": "Ashe",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 5,
@@ -351,15 +497,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A huge ice arrow crossing the map.",
-      "conseil": "A stunning arrow from very far away."
+      "visuel": {
+        "en": "A huge ice arrow crossing the map.",
+        "fr": "Une énorme flèche de glace qui traverse la map."
+      },
+      "conseil": {
+        "en": "A stunning arrow from very far away.",
+        "fr": "Flèche qui stun de loin."
+      }
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -368,6 +524,10 @@
     "nom": "Aurelion Sol",
     "surnoms": [
       "asol"
+    ],
+    "postes": [
+      "mid",
+      "adc"
     ],
     "degats": "AP",
     "focus": 5,
@@ -382,8 +542,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A large circle on the ground, then a star falls.",
-      "conseil": "Area stun or knock-up."
+      "visuel": {
+        "en": "A large circle on the ground, then a star falls.",
+        "fr": "Un grand cercle au sol, puis une étoile tombe."
+      },
+      "conseil": {
+        "en": "Area stun or knock-up.",
+        "fr": "Stun ou projection de zone."
+      }
     },
     "profil": {
       "role": "mage",
@@ -395,7 +561,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -403,6 +573,10 @@
     "key": 893,
     "nom": "Aurora",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -416,8 +590,14 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "A large dome opens around her.",
-      "conseil": "The area slows you while she jumps from edge to edge."
+      "visuel": {
+        "en": "A large dome opens around her.",
+        "fr": "Un grand dôme s'ouvre autour d'elle."
+      },
+      "conseil": {
+        "en": "The area slows you while she jumps from edge to edge.",
+        "fr": "Zone qui te ralentit : elle se téléporte d'un bord à l'autre."
+      }
     },
     "profil": {
       "role": "mage",
@@ -429,7 +609,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -437,6 +621,9 @@
     "key": 268,
     "nom": "Azir",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -451,8 +638,14 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A wall of golden soldiers marching at you.",
-      "conseil": "The wall pushes you back."
+      "visuel": {
+        "en": "A wall of golden soldiers marching at you.",
+        "fr": "Un mur de soldats dorés qui avance vers toi."
+      },
+      "conseil": {
+        "en": "The wall pushes you back.",
+        "fr": "Mur qui te repousse."
+      }
     },
     "profil": {
       "role": "mage",
@@ -464,7 +657,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -472,6 +669,9 @@
     "key": 432,
     "nom": "Bard",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 2,
@@ -481,7 +681,10 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "ligne",
       "couleur": "jaune",
       "effets": [
@@ -489,15 +692,25 @@
         "stase"
       ],
       "projectile": true,
-      "visuel": "A golden bolt. R: a circle, then everything turns into a golden statue.",
-      "conseil": "Stuns you against a wall, and freezes a whole area."
+      "visuel": {
+        "en": "A golden bolt. R: a circle, then everything turns into a golden statue.",
+        "fr": "Un trait doré. R : un cercle, puis tout devient une statue d'or."
+      },
+      "conseil": {
+        "en": "Stuns you against a wall, and freezes a whole area.",
+        "fr": "Stun contre un mur, stase de zone."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -505,6 +718,9 @@
     "key": 200,
     "nom": "Bel'Veth",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -518,8 +734,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Her tail slams the ground in a line in front of her.",
-      "conseil": "Knocks you up."
+      "visuel": {
+        "en": "Her tail slams the ground in a line in front of her.",
+        "fr": "Sa queue claque au sol en ligne devant elle."
+      },
+      "conseil": {
+        "en": "Knocks you up.",
+        "fr": "Te projette."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -531,7 +753,11 @@
           "sort": "Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -540,6 +766,9 @@
     "nom": "Blitzcrank",
     "surnoms": [
       "blitz"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "engage",
@@ -556,15 +785,25 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "His fist shoots straight out on a long arm.",
-      "conseil": "Hook: stay behind minions."
+      "visuel": {
+        "en": "His fist shoots straight out on a long arm.",
+        "fr": "Son poing part tout droit au bout d'un bras."
+      },
+      "conseil": {
+        "en": "Hook: stay behind minions.",
+        "fr": "Grappin : reste derrière les sbires."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -572,6 +811,9 @@
     "key": 63,
     "nom": "Brand",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -586,15 +828,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A fireball in a line. Dangerous if you are burning.",
-      "conseil": "Stuns if you are already on fire."
+      "visuel": {
+        "en": "A fireball in a line. Dangerous if you are burning.",
+        "fr": "Une boule de feu en ligne. Dangereux si tu es en flammes."
+      },
+      "conseil": {
+        "en": "Stuns if you are already on fire.",
+        "fr": "Stun si tu brûles déjà."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -602,6 +854,9 @@
     "key": 201,
     "nom": "Braum",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -611,7 +866,10 @@
         "P",
         "R"
       ],
-      "libelle": "Passive & R",
+      "libelle": {
+        "en": "Passive & R",
+        "fr": "Passif et R"
+      },
       "forme": "cible",
       "couleur": "bleu",
       "effets": [
@@ -619,10 +877,16 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "Ice marks on you: at 4 you are stunned.",
-      "conseil": "Stun on the 4th hit, then an area R.",
       "action": {
         "defaut": "Avoid his hits"
+      },
+      "visuel": {
+        "en": "Ice marks on you: at 4 you are stunned.",
+        "fr": "Des marques de glace sur toi : à 4, tu es stun."
+      },
+      "conseil": {
+        "en": "Stun on the 4th hit, then an area R.",
+        "fr": "Stun au 4e coup, R de zone."
       }
     },
     "profil": {
@@ -636,7 +900,11 @@
           "type": "parade",
           "contre": "projectiles"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -644,6 +912,9 @@
     "key": 233,
     "nom": "Briar",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -657,8 +928,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "She leaps at you with a red flash.",
-      "conseil": "Targeted stun. Once she charges, she can't stop."
+      "visuel": {
+        "en": "She leaps at you with a red flash.",
+        "fr": "Elle bondit sur toi avec un éclat rouge."
+      },
+      "conseil": {
+        "en": "Targeted stun. Once she charges, she can't stop.",
+        "fr": "Stun ciblé. Fonce sans pouvoir s'arrêter."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -666,7 +943,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -675,6 +955,9 @@
     "nom": "Caitlyn",
     "surnoms": [
       "cait"
+    ],
+    "postes": [
+      "adc"
     ],
     "degats": "AD",
     "focus": 5,
@@ -689,8 +972,14 @@
       "effets": [
         "root"
       ],
-      "visuel": "A jaw trap placed on the ground.",
-      "conseil": "Her traps root you."
+      "visuel": {
+        "en": "A jaw trap placed on the ground.",
+        "fr": "Un piège à mâchoires posé au sol."
+      },
+      "conseil": {
+        "en": "Her traps root you.",
+        "fr": "Pièges qui root."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -702,7 +991,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -710,6 +1003,10 @@
     "key": 164,
     "nom": "Camille",
     "surnoms": [],
+    "postes": [
+      "top",
+      "support"
+    ],
     "degats": "AD",
     "focus": 2,
     "menace": {
@@ -724,8 +1021,15 @@
         "projection",
         "stun"
       ],
-      "visuel": "She hooks a wall, then dives at you. R: a hexagonal cage.",
-      "conseil": "Knocks you up and stuns you off the wall. Her R locks you in."
+      "visuel": {
+        "en": "She hooks a wall, then dives at you. R: a hexagonal cage.",
+        "fr": "Elle s'accroche à un mur, puis fonce sur toi. R : une cage hexagonale."
+      },
+      "conseil": {
+        "en": "Knocks you up and stuns you off the wall. Her R locks you in.",
+        "fr": "Te projette et te stun en sortant du mur. Son R t'enferme."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "combattant",
@@ -738,7 +1042,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -747,6 +1054,9 @@
     "nom": "Cassiopeia",
     "surnoms": [
       "cass"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 4,
@@ -761,10 +1071,16 @@
       "effets": [
         "stun"
       ],
-      "visuel": "She rises and her eyes fire a green cone.",
-      "conseil": "Stuns you if you face her: turn around.",
       "action": {
         "defaut": "Turn around"
+      },
+      "visuel": {
+        "en": "She rises and her eyes fire a green cone.",
+        "fr": "Elle se dresse et ses yeux envoient un cône vert."
+      },
+      "conseil": {
+        "en": "Stuns you if you face her: turn around.",
+        "fr": "Stun si tu la regardes : tourne-toi."
       }
     },
     "profil": {
@@ -772,7 +1088,11 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -782,6 +1102,10 @@
     "surnoms": [
       "cho"
     ],
+    "postes": [
+      "jungle",
+      "top"
+    ],
     "degats": "AP",
     "focus": 1,
     "menace": {
@@ -790,22 +1114,35 @@
         "Q",
         "W"
       ],
-      "libelle": "Q & W",
+      "libelle": {
+        "en": "Q & W",
+        "fr": "Q et W"
+      },
       "forme": "zone",
       "couleur": "violet",
       "effets": [
         "projection",
         "silence"
       ],
-      "visuel": "The ground cracks in a circle, then spikes burst out.",
-      "conseil": "Knocks you up, then silences you."
+      "visuel": {
+        "en": "The ground cracks in a circle, then spikes burst out.",
+        "fr": "Le sol se fissure en cercle, puis des pics sortent."
+      },
+      "conseil": {
+        "en": "Knocks you up, then silences you.",
+        "fr": "Te projette, puis silence."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -813,6 +1150,9 @@
     "key": 42,
     "nom": "Corki",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -824,10 +1164,16 @@
       "forme": "saut",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "His machine flies straight ahead, leaving fire.",
-      "conseil": "Escapes.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "His machine flies straight ahead, leaving fire.",
+        "fr": "Son engin file tout droit en laissant du feu."
+      },
+      "conseil": {
+        "en": "Escapes.",
+        "fr": "S'échappe."
       }
     },
     "profil": {
@@ -840,7 +1186,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -848,6 +1198,9 @@
     "key": 122,
     "nom": "Darius",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -861,15 +1214,25 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "He pulls his axe toward him in a cone.",
-      "conseil": "Pulls you in. Avoid long fights."
+      "visuel": {
+        "en": "He pulls his axe toward him in a cone.",
+        "fr": "Il tire sa hache vers lui en cône."
+      },
+      "conseil": {
+        "en": "Pulls you in. Avoid long fights.",
+        "fr": "T'attire. Fuis les longs combats."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -877,6 +1240,10 @@
     "key": 131,
     "nom": "Diana",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -890,15 +1257,25 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "A moon circle around her pulls everyone in.",
-      "conseil": "Pulls everyone onto her."
+      "visuel": {
+        "en": "A moon circle around her pulls everyone in.",
+        "fr": "Un cercle de lune autour d'elle attire tout le monde."
+      },
+      "conseil": {
+        "en": "Pulls everyone onto her.",
+        "fr": "Attire tout le monde sur elle."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -908,6 +1285,9 @@
     "surnoms": [
       "mundo"
     ],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 0,
     "menace": {
@@ -915,14 +1295,23 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passive",
+      "libelle": {
+        "en": "Passive",
+        "fr": "Passif"
+      },
       "forme": "autour",
       "couleur": "violet",
       "effets": [],
-      "visuel": "A purple canister drops when he blocks a CC.",
-      "conseil": "Ignores the first CC and is very tanky: leave him for last.",
       "action": {
         "defaut": "Hit him last"
+      },
+      "visuel": {
+        "en": "A purple canister drops when he blocks a CC.",
+        "fr": "Une bonbonne violette tombe quand il bloque un CC."
+      },
+      "conseil": {
+        "en": "Ignores the first CC and is very tanky: leave him for last.",
+        "fr": "Ignore le premier CC, très tanky : garde-le pour la fin."
       }
     },
     "profil": {
@@ -935,7 +1324,11 @@
           "sort": "P",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -943,6 +1336,9 @@
     "key": 119,
     "nom": "Draven",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -957,15 +1353,25 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "Two axes thrown side by side in a wide line.",
-      "conseil": "Pushes you aside and interrupts you."
+      "visuel": {
+        "en": "Two axes thrown side by side in a wide line.",
+        "fr": "Deux haches côte à côte lancées en ligne large."
+      },
+      "conseil": {
+        "en": "Pushes you aside and interrupts you.",
+        "fr": "Te pousse et interrompt."
+      }
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -973,6 +1379,10 @@
     "key": 245,
     "nom": "Ekko",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -986,8 +1396,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A large bluish sphere appears on the ground.",
-      "conseil": "The area stuns: get out. His R heals him."
+      "visuel": {
+        "en": "A large bluish sphere appears on the ground.",
+        "fr": "Une grande sphère bleutée apparaît au sol."
+      },
+      "conseil": {
+        "en": "The area stuns: get out. His R heals him.",
+        "fr": "Zone qui stun : sors-en. Son R le soigne."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -999,7 +1415,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1007,6 +1427,10 @@
     "key": 60,
     "nom": "Elise",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "support"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -1021,8 +1445,15 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A white ball of web in a line, in human form only.",
-      "conseil": "Her cocoon stuns."
+      "visuel": {
+        "en": "A white ball of web in a line, in human form only.",
+        "fr": "Une boule de toile blanche en ligne, en forme humaine seulement."
+      },
+      "conseil": {
+        "en": "Her cocoon stuns.",
+        "fr": "Cocon qui stun."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -1034,7 +1465,11 @@
           "sort": "E",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1043,6 +1478,9 @@
     "nom": "Evelynn",
     "surnoms": [
       "eve"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AP",
     "focus": 3,
@@ -1057,10 +1495,16 @@
       "effets": [
         "charme"
       ],
-      "visuel": "A heart above your head fills up, then charms you.",
-      "conseil": "Charms you after the mark: move away.",
       "action": {
         "defaut": "Get away"
+      },
+      "visuel": {
+        "en": "A heart above your head fills up, then charms you.",
+        "fr": "Un cœur au-dessus de ta tête : il se remplit, puis charme."
+      },
+      "conseil": {
+        "en": "Charms you after the mark: move away.",
+        "fr": "Charme après la marque : éloigne-toi."
       }
     },
     "profil": {
@@ -1073,7 +1517,11 @@
           "sort": "R",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1082,6 +1530,10 @@
     "nom": "Ezreal",
     "surnoms": [
       "ez"
+    ],
+    "postes": [
+      "adc",
+      "mid"
     ],
     "degats": "AD",
     "focus": 4,
@@ -1095,10 +1547,16 @@
       "couleur": "jaune",
       "effets": [],
       "projectile": true,
-      "visuel": "A golden flash: he teleports a short distance.",
-      "conseil": "Teleports nearby: wait for it before you go in.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "A golden flash: he teleports a short distance.",
+        "fr": "Flash doré : il se téléporte tout près."
+      },
+      "conseil": {
+        "en": "Teleports nearby: wait for it before you go in.",
+        "fr": "Se téléporte tout près : attends-le avant d'aller sur lui."
       }
     },
     "profil": {
@@ -1111,7 +1569,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -1120,6 +1582,9 @@
     "nom": "Fiddlesticks",
     "surnoms": [
       "fiddle"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AP",
     "style": "engage",
@@ -1130,22 +1595,35 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "cible",
       "couleur": "vert",
       "effets": [
         "peur"
       ],
       "projectile": true,
-      "visuel": "You run away on your own. R: crows circle around him.",
-      "conseil": "Targeted fear, and an R out of the shadows."
+      "visuel": {
+        "en": "You run away on your own. R: crows circle around him.",
+        "fr": "Tu fuis tout seul. R : des corbeaux tournent autour de lui."
+      },
+      "conseil": {
+        "en": "Targeted fear, and an R out of the shadows.",
+        "fr": "Peur ciblée, R en sortant de l'ombre."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1153,6 +1631,9 @@
     "key": 114,
     "nom": "Fiora",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 2,
     "menace": {
@@ -1164,13 +1645,19 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "She freezes with her blade up, then thrusts forward.",
-      "conseil": "Parries everything for a moment, spells included. If she parries a CC, she stuns you.",
       "action": {
         "defaut": "Bait her parry",
         "autos": "Stop attacking"
       },
-      "antiAutos": 1
+      "antiAutos": 1,
+      "visuel": {
+        "en": "She freezes with her blade up, then thrusts forward.",
+        "fr": "Elle se fige lame levée, puis pique devant elle."
+      },
+      "conseil": {
+        "en": "Parries everything for a moment, spells included. If she parries a CC, she stuns you.",
+        "fr": "Pare tout un court instant, sorts compris. Si elle pare un CC, elle te stun."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -1184,7 +1671,10 @@
           "contre": "tout"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1192,6 +1682,9 @@
     "key": 105,
     "nom": "Fizz",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -1205,8 +1698,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "He hops onto his trident. R: a fish on the ground, then a shark.",
-      "conseil": "Untargetable. His R knocks you up."
+      "visuel": {
+        "en": "He hops onto his trident. R: a fish on the ground, then a shark.",
+        "fr": "Il saute sur son trident. R : un poisson au sol, puis un requin."
+      },
+      "conseil": {
+        "en": "Untargetable. His R knocks you up.",
+        "fr": "Intouchable. Son R te projette."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -1218,7 +1717,11 @@
           "sort": "E",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1226,6 +1729,10 @@
     "key": 3,
     "nom": "Galio",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 1,
@@ -1235,15 +1742,24 @@
         "W",
         "R"
       ],
-      "libelle": "W & R",
+      "libelle": {
+        "en": "W & R",
+        "fr": "W et R"
+      },
       "forme": "autour",
       "couleur": "rouge",
       "effets": [
         "projection",
         "provocation"
       ],
-      "visuel": "He crosses his arms behind a shield. R: a circle shows where he lands.",
-      "conseil": "Taunt, then knock-up."
+      "visuel": {
+        "en": "He crosses his arms behind a shield. R: a circle shows where he lands.",
+        "fr": "Il croise les bras avec un bouclier. R : un cercle annonce où il tombe."
+      },
+      "conseil": {
+        "en": "Taunt, then knock-up.",
+        "fr": "Provocation, puis projection."
+      }
     },
     "profil": {
       "role": "tank",
@@ -1255,7 +1771,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1264,6 +1784,9 @@
     "nom": "Gangplank",
     "surnoms": [
       "gp"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AD",
     "focus": 3,
@@ -1278,8 +1801,14 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "Powder kegs linked together on the ground.",
-      "conseil": "Kegs: don't stand next to them."
+      "visuel": {
+        "en": "Powder kegs linked together on the ground.",
+        "fr": "Des barils de poudre reliés entre eux au sol."
+      },
+      "conseil": {
+        "en": "Kegs: don't stand next to them.",
+        "fr": "Barils : ne reste pas à côté."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -1291,7 +1820,11 @@
           "sort": "W",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1299,6 +1832,9 @@
     "key": 86,
     "nom": "Garen",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -1313,15 +1849,25 @@
         "silence"
       ],
       "parAuto": true,
-      "visuel": "His sword glows and he runs at you.",
-      "conseil": "Silence: you can't cast. His R executes."
+      "visuel": {
+        "en": "His sword glows and he runs at you.",
+        "fr": "Son épée brille et il court vers toi."
+      },
+      "conseil": {
+        "en": "Silence: you can't cast. His R executes.",
+        "fr": "Silence : tu ne peux plus lancer de sorts. Son R exécute."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1329,6 +1875,9 @@
     "key": 150,
     "nom": "Gnar",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 2,
@@ -1343,10 +1892,16 @@
       "effets": [
         "stun"
       ],
-      "visuel": "He has become a big monster and throws you at the wall.",
-      "conseil": "In Mega form, he stuns you against a wall.",
       "action": {
         "defaut": "Avoid walls"
+      },
+      "visuel": {
+        "en": "He has become a big monster and throws you at the wall.",
+        "fr": "Il est devenu un gros monstre : il te jette vers le mur."
+      },
+      "conseil": {
+        "en": "In Mega form, he stuns you against a wall.",
+        "fr": "En Mega, stun contre un mur."
       }
     },
     "profil": {
@@ -1360,7 +1915,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1368,6 +1926,10 @@
     "key": 79,
     "nom": "Gragas",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 1,
@@ -1377,15 +1939,24 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "saut",
       "couleur": "orange",
       "effets": [
         "projection",
         "stun"
       ],
-      "visuel": "He charges belly first. R: a big barrel is thrown.",
-      "conseil": "Stuns you, then blasts you away."
+      "visuel": {
+        "en": "He charges belly first. R: a big barrel is thrown.",
+        "fr": "Il charge ventre en avant. R : un gros baril est lancé."
+      },
+      "conseil": {
+        "en": "Stuns you, then blasts you away.",
+        "fr": "Stun, puis te repousse."
+      }
     },
     "profil": {
       "role": "tank",
@@ -1397,7 +1968,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -1405,6 +1980,9 @@
     "key": 104,
     "nom": "Graves",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -1419,8 +1997,14 @@
         "ralentissement"
       ],
       "projectile": true,
-      "visuel": "A cloud of black smoke.",
-      "conseil": "His smoke cuts your vision."
+      "visuel": {
+        "en": "A cloud of black smoke.",
+        "fr": "Un nuage de fumée noire."
+      },
+      "conseil": {
+        "en": "His smoke cuts your vision.",
+        "fr": "Fumée qui coupe la vision."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -1432,7 +2016,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1440,6 +2028,10 @@
     "key": 887,
     "nom": "Gwen",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -1451,11 +2043,17 @@
       "forme": "zone",
       "couleur": "blanc",
       "effets": [],
-      "visuel": "A circle of pale mist around her.",
-      "conseil": "Untargetable from outside: step into the mist.",
       "action": {
         "defaut": "Wait it out",
         "melee": "Step inside"
+      },
+      "visuel": {
+        "en": "A circle of pale mist around her.",
+        "fr": "Un cercle de brume claire autour d'elle."
+      },
+      "conseil": {
+        "en": "Untargetable from outside: step into the mist.",
+        "fr": "Intouchable de l'extérieur : entre dans la brume."
       }
     },
     "profil": {
@@ -1469,7 +2067,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -1478,6 +2079,9 @@
     "nom": "Hecarim",
     "surnoms": [
       "hec"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "style": "engage",
@@ -1493,15 +2097,25 @@
       "effets": [
         "peur"
       ],
-      "visuel": "A charge of green ghost riders.",
-      "conseil": "A charge that fears you."
+      "visuel": {
+        "en": "A charge of green ghost riders.",
+        "fr": "Une charge de cavaliers fantômes verts."
+      },
+      "conseil": {
+        "en": "A charge that fears you.",
+        "fr": "Charge avec peur."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -1510,6 +2124,9 @@
     "nom": "Heimerdinger",
     "surnoms": [
       "heimer"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AP",
     "focus": 4,
@@ -1525,15 +2142,26 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A round grenade lobbed at you.",
-      "conseil": "His grenade stuns."
+      "visuel": {
+        "en": "A round grenade lobbed at you.",
+        "fr": "Une grenade ronde lancée en cloche."
+      },
+      "conseil": {
+        "en": "His grenade stuns.",
+        "fr": "Grenade qui stun."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1541,6 +2169,10 @@
     "key": 910,
     "nom": "Hwei",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "adc"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -1556,15 +2188,25 @@
         "peur"
       ],
       "projectile": true,
-      "visuel": "He paints in the air, then a bolt or an eye comes at you.",
-      "conseil": "Fear, root or pull."
+      "visuel": {
+        "en": "He paints in the air, then a bolt or an eye comes at you.",
+        "fr": "Il peint dans l'air, puis un trait ou un œil arrive sur toi."
+      },
+      "conseil": {
+        "en": "Fear, root or pull.",
+        "fr": "Peur, root ou attraction."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1572,6 +2214,9 @@
     "key": 420,
     "nom": "Illaoi",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -1583,15 +2228,25 @@
       "forme": "zone",
       "couleur": "vert",
       "effets": [],
-      "visuel": "She slams her idol down and tentacles rise.",
-      "conseil": "Leave her area, don't fight inside it."
+      "visuel": {
+        "en": "She slams her idol down and tentacles rise.",
+        "fr": "Elle plante son idole et des tentacules sortent."
+      },
+      "conseil": {
+        "en": "Leave her area, don't fight inside it.",
+        "fr": "Sors de sa zone, ne te bats pas dedans."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1599,6 +2254,10 @@
     "key": 39,
     "nom": "Irelia",
     "surnoms": [],
+    "postes": [
+      "top",
+      "mid"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -1613,8 +2272,14 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "Two blades on the ground that fly together.",
-      "conseil": "Stuns between the two blades."
+      "visuel": {
+        "en": "Two blades on the ground that fly together.",
+        "fr": "Deux lames posées au sol qui se rejoignent."
+      },
+      "conseil": {
+        "en": "Stuns between the two blades.",
+        "fr": "Stun entre les deux lames."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -1627,7 +2292,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1635,6 +2303,9 @@
     "key": 427,
     "nom": "Ivern",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 1,
@@ -1650,15 +2321,26 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A root thrown in a straight line.",
-      "conseil": "Root."
+      "visuel": {
+        "en": "A root thrown in a straight line.",
+        "fr": "Une racine lancée tout droit."
+      },
+      "conseil": {
+        "en": "Root.",
+        "fr": "Root."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -1666,6 +2348,9 @@
     "key": 40,
     "nom": "Janna",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 2,
@@ -1675,22 +2360,35 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "A tornado that grows. R: a big gust around her.",
-      "conseil": "Knocks you up, then pushes you away."
+      "visuel": {
+        "en": "A tornado that grows. R: a big gust around her.",
+        "fr": "Une tornade qui grossit. R : un grand souffle autour d'elle."
+      },
+      "conseil": {
+        "en": "Knocks you up, then pushes you away.",
+        "fr": "Te projette, te repousse."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -1700,6 +2398,9 @@
     "surnoms": [
       "j4",
       "jarvan"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "style": "engage",
@@ -1716,8 +2417,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "A flag is planted, then he dashes to it. R: a ring of rock.",
-      "conseil": "Knocks you up. His R locks you in."
+      "visuel": {
+        "en": "A flag is planted, then he dashes to it. R: a ring of rock.",
+        "fr": "Un drapeau planté, puis il fonce dessus. R : un cercle de roche."
+      },
+      "conseil": {
+        "en": "Knocks you up. His R locks you in.",
+        "fr": "Te projette. Son R t'enferme."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -1729,7 +2436,11 @@
           "sort": "E+Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1737,6 +2448,9 @@
     "key": 24,
     "nom": "Jax",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 2,
     "menace": {
@@ -1750,13 +2464,19 @@
       "effets": [
         "stun"
       ],
-      "visuel": "He spins his weapon above his head.",
-      "conseil": "Dodges every auto attack, then stuns around him: back off.",
       "action": {
         "defaut": "Stay away",
         "autos": "Back off"
       },
-      "antiAutos": 1.5
+      "antiAutos": 1.5,
+      "visuel": {
+        "en": "He spins his weapon above his head.",
+        "fr": "Il fait tournoyer son arme au-dessus de sa tête."
+      },
+      "conseil": {
+        "en": "Dodges every auto attack, then stuns around him: back off.",
+        "fr": "Esquive toutes les autos, puis stun autour de lui : recule."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -1774,7 +2494,10 @@
           "contre": "autos"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1782,6 +2505,10 @@
     "key": 126,
     "nom": "Jayce",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -1795,15 +2522,25 @@
       "effets": [
         "projection"
       ],
-      "visuel": "He holds his hammer and hits you with a big swing.",
-      "conseil": "The hammer blow knocks you back."
+      "visuel": {
+        "en": "He holds his hammer and hits you with a big swing.",
+        "fr": "Il a son marteau en main et te frappe d'un grand coup."
+      },
+      "conseil": {
+        "en": "The hammer blow knocks you back.",
+        "fr": "Coup de marteau qui te repousse."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -1811,6 +2548,9 @@
     "key": 202,
     "nom": "Jhin",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -1825,8 +2565,14 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A long thin beam fired from far away.",
-      "conseil": "Roots you if you are already marked."
+      "visuel": {
+        "en": "A long thin beam fired from far away.",
+        "fr": "Un long rayon fin tiré de loin."
+      },
+      "conseil": {
+        "en": "Roots you if you are already marked.",
+        "fr": "Root si tu es déjà marqué."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -1834,7 +2580,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "Swiftness"
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -1842,6 +2591,9 @@
     "key": 222,
     "nom": "Jinx",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -1856,22 +2608,36 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Three red jaws placed on the ground.",
-      "conseil": "Her traps root you."
+      "visuel": {
+        "en": "Three red jaws placed on the ground.",
+        "fr": "Trois mâchoires rouges posées au sol."
+      },
+      "conseil": {
+        "en": "Her traps root you.",
+        "fr": "Pièges qui root."
+      }
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
     "id": "KSante",
     "key": 897,
     "nom": "K'Sante",
+    "nomFr": "K'Santé",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 0,
@@ -1886,8 +2652,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "His weapons shatter and he rams you through the wall.",
-      "conseil": "Carries you out of the fight."
+      "visuel": {
+        "en": "His weapons shatter and he rams you through the wall.",
+        "fr": "Ses armes se brisent et il te plaque à travers le mur."
+      },
+      "conseil": {
+        "en": "Carries you out of the fight.",
+        "fr": "T'emporte hors du fight."
+      }
     },
     "profil": {
       "role": "tank",
@@ -1899,7 +2671,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -1907,6 +2683,9 @@
     "key": 145,
     "nom": "Kai'Sa",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -1918,15 +2697,26 @@
       "forme": "saut",
       "couleur": "violet",
       "effets": [],
-      "visuel": "She flies in a flash next to a marked target.",
-      "conseil": "Repositions with a shield."
+      "visuel": {
+        "en": "She flies in a flash next to a marked target.",
+        "fr": "Elle vole d'un coup près d'une cible marquée."
+      },
+      "conseil": {
+        "en": "Repositions with a shield.",
+        "fr": "Se repositionne avec un bouclier."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -1934,6 +2724,9 @@
     "key": 429,
     "nom": "Kalista",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -1947,8 +2740,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "Her ally vanishes next to her, then charges in a line.",
-      "conseil": "Throws her support, who knocks you back."
+      "visuel": {
+        "en": "Her ally vanishes next to her, then charges in a line.",
+        "fr": "Son allié disparaît près d'elle, puis fonce en ligne."
+      },
+      "conseil": {
+        "en": "Throws her support, who knocks you back.",
+        "fr": "Lance son support, qui te projette."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -1960,7 +2759,11 @@
           "sort": "P",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": true
+      }
     }
   },
   {
@@ -1968,6 +2771,9 @@
     "key": 43,
     "nom": "Karma",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 3,
@@ -1982,10 +2788,16 @@
       "effets": [
         "root"
       ],
-      "visuel": "A tether between you and her: break it by moving away.",
-      "conseil": "Roots you if you stay close to her.",
       "action": {
         "defaut": "Break the tether"
+      },
+      "visuel": {
+        "en": "A tether between you and her: break it by moving away.",
+        "fr": "Un lien entre elle et toi : casse-le en t'éloignant."
+      },
+      "conseil": {
+        "en": "Roots you if you stay close to her.",
+        "fr": "Root si tu restes près d'elle."
       }
     },
     "profil": {
@@ -1993,7 +2805,11 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -2001,6 +2817,10 @@
     "key": 30,
     "nom": "Karthus",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "adc"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -2008,14 +2828,23 @@
       "sorts": [
         "P"
       ],
-      "libelle": "Passive",
+      "libelle": {
+        "en": "Passive",
+        "fr": "Passif"
+      },
       "forme": "autour",
       "couleur": "vert",
       "effets": [],
-      "visuel": "Even dead, he floats in place and keeps casting.",
-      "conseil": "Still deals damage after death: move away.",
       "action": {
         "defaut": "Get away"
+      },
+      "visuel": {
+        "en": "Even dead, he floats in place and keeps casting.",
+        "fr": "Mort, il flotte encore sur place et lance des sorts."
+      },
+      "conseil": {
+        "en": "Still deals damage after death: move away.",
+        "fr": "Fait des dégâts même mort : éloigne-toi."
       }
     },
     "profil": {
@@ -2023,7 +2852,11 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2032,6 +2865,9 @@
     "nom": "Kassadin",
     "surnoms": [
       "kass"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 4,
@@ -2044,8 +2880,14 @@
       "forme": "saut",
       "couleur": "violet",
       "effets": [],
-      "visuel": "He vanishes and reappears in a purple flash.",
-      "conseil": "Teleports again and again."
+      "visuel": {
+        "en": "He vanishes and reappears in a purple flash.",
+        "fr": "Il disparaît et réapparaît dans un éclat violet."
+      },
+      "conseil": {
+        "en": "Teleports again and again.",
+        "fr": "Blinks répétés."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -2057,7 +2899,11 @@
           "sort": "R",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2066,6 +2912,9 @@
     "nom": "Katarina",
     "surnoms": [
       "kata"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 4,
@@ -2078,12 +2927,19 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "She spins in place, throwing daggers everywhere.",
-      "conseil": "She channels: hit her with a CC then.",
       "action": {
         "defaut": "Stay away",
         "plongeur": "Interrupt her"
-      }
+      },
+      "visuel": {
+        "en": "She spins in place, throwing daggers everywhere.",
+        "fr": "Elle tourne sur place en lançant plein de dagues."
+      },
+      "conseil": {
+        "en": "She channels: hit her with a CC then.",
+        "fr": "Canalise : tape-la à ce moment."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -2095,7 +2951,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2103,6 +2963,9 @@
     "key": 10,
     "nom": "Kayle",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -2114,10 +2977,16 @@
       "forme": "autour",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "A golden light surrounds the target, with swords around it.",
-      "conseil": "Invulnerable: switch target, then come back.",
       "action": {
         "defaut": "Switch target"
+      },
+      "visuel": {
+        "en": "A golden light surrounds the target, with swords around it.",
+        "fr": "Une lumière dorée entoure la cible, avec des épées autour."
+      },
+      "conseil": {
+        "en": "Invulnerable: switch target, then come back.",
+        "fr": "Invincible : change de cible puis reviens."
       }
     },
     "profil": {
@@ -2132,7 +3001,10 @@
           "contre": "degats"
         }
       ],
-      "bottes": "Swiftness"
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -2140,6 +3012,9 @@
     "key": 141,
     "nom": "Kayn",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -2151,8 +3026,14 @@
       "forme": "cible",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "He enters your body, then bursts out of it.",
-      "conseil": "Untargetable inside you. In red form (Rhaast), his W knocks you up."
+      "visuel": {
+        "en": "He enters your body, then bursts out of it.",
+        "fr": "Il entre dans ton corps, puis en ressort."
+      },
+      "conseil": {
+        "en": "Untargetable inside you. In red form (Rhaast), his W knocks you up.",
+        "fr": "Intouchable dans ton corps. En forme rouge (Rhaast), son W te projette."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -2164,7 +3045,11 @@
           "sort": "R",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -2172,6 +3057,9 @@
     "key": 85,
     "nom": "Kennen",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 3,
@@ -2186,15 +3074,25 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A storm spins around him.",
-      "conseil": "Area stun: don't stay inside."
+      "visuel": {
+        "en": "A storm spins around him.",
+        "fr": "Un orage tourne autour de lui."
+      },
+      "conseil": {
+        "en": "Area stun: don't stay inside.",
+        "fr": "Stun de zone : ne reste pas dedans."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2204,6 +3102,9 @@
     "surnoms": [
       "kha",
       "k6"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 4,
@@ -2216,8 +3117,15 @@
       "forme": "autour",
       "couleur": "violet",
       "effets": [],
-      "visuel": "He turns transparent. A mark on you means you are isolated.",
-      "conseil": "Invisible. Don't stay alone."
+      "visuel": {
+        "en": "He turns transparent. A mark on you means you are isolated.",
+        "fr": "Il devient transparent. Une marque sur toi = tu es isolé."
+      },
+      "conseil": {
+        "en": "Invisible. Don't stay alone.",
+        "fr": "Invisible. Ne reste pas isolé."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -2229,7 +3137,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -2237,6 +3149,9 @@
     "key": 203,
     "nom": "Kindred",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -2248,10 +3163,16 @@
       "forme": "zone",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "A large circle on the ground where everyone survives.",
-      "conseil": "Nobody dies inside the area.",
       "action": {
         "defaut": "Wait it out"
+      },
+      "visuel": {
+        "en": "A large circle on the ground where everyone survives.",
+        "fr": "Un grand cercle au sol, tout le monde y survit."
+      },
+      "conseil": {
+        "en": "Nobody dies inside the area.",
+        "fr": "Personne ne meurt dans la zone."
       }
     },
     "profil": {
@@ -2264,7 +3185,11 @@
           "sort": "Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2272,6 +3197,9 @@
     "key": 240,
     "nom": "Kled",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 2,
@@ -2287,8 +3215,15 @@
         "attraction"
       ],
       "projectile": true,
-      "visuel": "A bear trap on the end of a rope.",
-      "conseil": "Pulls you in. Charges with R."
+      "visuel": {
+        "en": "A bear trap on the end of a rope.",
+        "fr": "Un piège à ours au bout d'une corde."
+      },
+      "conseil": {
+        "en": "Pulls you in. Charges with R.",
+        "fr": "T'attire. Charge en R."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "combattant",
@@ -2301,7 +3236,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2311,7 +3249,10 @@
     "surnoms": [
       "kog"
     ],
-    "degats": "AP",
+    "postes": [
+      "adc"
+    ],
+    "degats": "MIXTE",
     "focus": 5,
     "menace": {
       "niveau": 1,
@@ -2325,11 +3266,17 @@
         "ralentissement"
       ],
       "projectile": true,
-      "visuel": "A trail of purple slime on the ground.",
-      "conseil": "Slows. He has no escape: go in if you can reach him.",
       "action": {
         "defaut": "Avoid the slime",
         "plongeur": "Jump on them"
+      },
+      "visuel": {
+        "en": "A trail of purple slime on the ground.",
+        "fr": "Une traînée de bave violette au sol."
+      },
+      "conseil": {
+        "en": "Slows. He has no escape: go in if you can reach him.",
+        "fr": "Ralentit. Aucune fuite : vas-y si tu peux le rejoindre."
       }
     },
     "profil": {
@@ -2337,7 +3284,11 @@
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2346,6 +3297,9 @@
     "nom": "LeBlanc",
     "surnoms": [
       "lb"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 4,
@@ -2361,10 +3315,16 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A golden chain that latches onto you.",
-      "conseil": "The chain roots you: get out of range.",
       "action": {
         "defaut": "Break the tether"
+      },
+      "visuel": {
+        "en": "A golden chain that latches onto you.",
+        "fr": "Une chaîne dorée qui s'accroche à toi."
+      },
+      "conseil": {
+        "en": "The chain roots you: get out of range.",
+        "fr": "Chaîne qui root : casse la distance."
       }
     },
     "profil": {
@@ -2377,7 +3337,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2386,6 +3350,9 @@
     "nom": "Lee Sin",
     "surnoms": [
       "lee"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 2,
@@ -2400,8 +3367,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "He gets next to you and lands a big kick.",
-      "conseil": "His kick throws you out of the fight."
+      "visuel": {
+        "en": "He gets next to you and lands a big kick.",
+        "fr": "Il se colle à toi et donne un grand coup de pied."
+      },
+      "conseil": {
+        "en": "His kick throws you out of the fight.",
+        "fr": "Coup de pied qui te sort du fight."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -2413,7 +3386,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2421,6 +3398,9 @@
     "key": 89,
     "nom": "Leona",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -2431,7 +3411,10 @@
         "Q",
         "R"
       ],
-      "libelle": "E then Q, R",
+      "libelle": {
+        "en": "E then Q, R",
+        "fr": "E puis Q, R"
+      },
       "forme": "ligne",
       "couleur": "jaune",
       "effets": [
@@ -2439,15 +3422,25 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A sword of light pulls her to you. R: a sunbeam falls.",
-      "conseil": "Root, stun, then an area stun."
+      "visuel": {
+        "en": "A sword of light pulls her to you. R: a sunbeam falls.",
+        "fr": "Une épée de lumière la tire vers toi. R : un rayon de soleil tombe."
+      },
+      "conseil": {
+        "en": "Root, stun, then an area stun.",
+        "fr": "Root, stun, puis stun de zone."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2455,6 +3448,9 @@
     "key": 876,
     "nom": "Lillia",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -2469,15 +3465,25 @@
         "sommeil"
       ],
       "projectile": true,
-      "visuel": "You get drowsy, then fall asleep.",
-      "conseil": "Puts you to sleep if she hit you before."
+      "visuel": {
+        "en": "You get drowsy, then fall asleep.",
+        "fr": "Tu deviens somnolent, puis tu dors."
+      },
+      "conseil": {
+        "en": "Puts you to sleep if she hit you before.",
+        "fr": "T'endort si elle t'a touché avant."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -2486,6 +3492,9 @@
     "nom": "Lissandra",
     "surnoms": [
       "liss"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "style": "engage",
@@ -2496,15 +3505,24 @@
         "W",
         "R"
       ],
-      "libelle": "W & R",
+      "libelle": {
+        "en": "W & R",
+        "fr": "W et R"
+      },
       "forme": "zone",
       "couleur": "bleu",
       "effets": [
         "stun",
         "root"
       ],
-      "visuel": "A ring of ice around her. R: a block of ice on you.",
-      "conseil": "Root, then a targeted stun."
+      "visuel": {
+        "en": "A ring of ice around her. R: a block of ice on you.",
+        "fr": "Un anneau de glace autour d'elle. R : un bloc de glace sur toi."
+      },
+      "conseil": {
+        "en": "Root, then a targeted stun.",
+        "fr": "Root, puis stun ciblé."
+      }
     },
     "profil": {
       "role": "mage",
@@ -2516,7 +3534,11 @@
           "sort": "R",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2524,6 +3546,9 @@
     "key": 805,
     "nom": "Locke",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -2535,8 +3560,14 @@
       "forme": "saut",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "He teleports nearby, then leaps at his target.",
-      "conseil": "Teleports, then dashes. His R executes: don't go in on low health."
+      "visuel": {
+        "en": "He teleports nearby, then leaps at his target.",
+        "fr": "Il se téléporte tout près, puis bondit sur sa cible."
+      },
+      "conseil": {
+        "en": "Teleports, then dashes. His R executes: don't go in on low health.",
+        "fr": "Se téléporte puis fonce. Son R exécute : n'entre pas avec peu de vie."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -2548,7 +3579,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2556,6 +3591,9 @@
     "key": 236,
     "nom": "Lucian",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -2567,10 +3605,16 @@
       "forme": "saut",
       "couleur": "blanc",
       "effets": [],
-      "visuel": "A quick little slide.",
-      "conseil": "Short dash.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "A quick little slide.",
+        "fr": "Petite glissade rapide."
+      },
+      "conseil": {
+        "en": "Short dash.",
+        "fr": "Dash court."
       }
     },
     "profil": {
@@ -2583,7 +3627,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": false
+      }
     }
   },
   {
@@ -2591,6 +3639,9 @@
     "key": 117,
     "nom": "Lulu",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 3,
@@ -2606,15 +3657,25 @@
         "polymorphe"
       ],
       "projectile": true,
-      "visuel": "You turn into a harmless little critter.",
-      "conseil": "Targeted polymorph: wait for it before you go in."
+      "visuel": {
+        "en": "You turn into a harmless little critter.",
+        "fr": "Tu deviens une petite bête inoffensive."
+      },
+      "conseil": {
+        "en": "Targeted polymorph: wait for it before you go in.",
+        "fr": "Polymorph ciblé : attends-le absolument."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -2622,6 +3683,10 @@
     "key": 99,
     "nom": "Lux",
     "surnoms": [],
+    "postes": [
+      "support",
+      "mid"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -2636,15 +3701,25 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A ball of light in a straight line: it binds two targets.",
-      "conseil": "Root."
+      "visuel": {
+        "en": "A ball of light in a straight line: it binds two targets.",
+        "fr": "Une boule de lumière tout droit : elle attache deux cibles."
+      },
+      "conseil": {
+        "en": "Root.",
+        "fr": "Root."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2653,6 +3728,9 @@
     "nom": "Malphite",
     "surnoms": [
       "malph"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AP",
     "style": "engage",
@@ -2668,15 +3746,25 @@
       "effets": [
         "projection"
       ],
-      "visuel": "A rock rushing at full speed toward an area.",
-      "conseil": "Knocks you up. His E slows attack speed."
+      "visuel": {
+        "en": "A rock rushing at full speed toward an area.",
+        "fr": "Un rocher fonce à toute vitesse sur une zone."
+      },
+      "conseil": {
+        "en": "Knocks you up. His E slows attack speed.",
+        "fr": "Te projette. Son E ralentit la vitesse des autos."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2685,6 +3773,9 @@
     "nom": "Malzahar",
     "surnoms": [
       "malz"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 4,
@@ -2699,8 +3790,14 @@
       "effets": [
         "suppression"
       ],
-      "visuel": "A purple beam links you to him, with an area on the ground.",
-      "conseil": "Suppression: wait until he uses it on someone else."
+      "visuel": {
+        "en": "A purple beam links you to him, with an area on the ground.",
+        "fr": "Un rayon violet te relie à lui, avec une zone au sol."
+      },
+      "conseil": {
+        "en": "Suppression: wait until he uses it on someone else.",
+        "fr": "Suppression : attends qu'il le mette sur un autre."
+      }
     },
     "profil": {
       "role": "mage",
@@ -2712,7 +3809,11 @@
           "sort": "P",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2721,6 +3822,9 @@
     "nom": "Maokai",
     "surnoms": [
       "mao"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "engage",
@@ -2731,14 +3835,23 @@
         "W",
         "R"
       ],
-      "libelle": "W & R",
+      "libelle": {
+        "en": "W & R",
+        "fr": "W et R"
+      },
       "forme": "cible",
       "couleur": "vert",
       "effets": [
         "root"
       ],
-      "visuel": "He turns into roots and rushes you. R: a wall of roots advances.",
-      "conseil": "Targeted root, then a wave of roots."
+      "visuel": {
+        "en": "He turns into roots and rushes you. R: a wall of roots advances.",
+        "fr": "Il devient une racine et fonce sur toi. R : un mur de racines avance."
+      },
+      "conseil": {
+        "en": "Targeted root, then a wave of roots.",
+        "fr": "Root ciblé, vague de root."
+      }
     },
     "profil": {
       "role": "tank",
@@ -2750,16 +3863,24 @@
           "sort": "W",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
     "id": "MasterYi",
     "key": 11,
     "nom": "Master Yi",
+    "nomFr": "Maître Yi",
     "surnoms": [
       "yi",
       "maitreyi"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 4,
@@ -2772,8 +3893,14 @@
       "forme": "cible",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "He vanishes and strikes several targets.",
-      "conseil": "Untargetable during his Q."
+      "visuel": {
+        "en": "He vanishes and strikes several targets.",
+        "fr": "Il disparaît et frappe plusieurs cibles."
+      },
+      "conseil": {
+        "en": "Untargetable during his Q.",
+        "fr": "Intouchable pendant son Q."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -2785,7 +3912,11 @@
           "sort": "Q",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": false
+      }
     }
   },
   {
@@ -2793,6 +3924,10 @@
     "key": 800,
     "nom": "Mel",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "adc"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -2807,8 +3942,14 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A golden orb moving forward with an area around it.",
-      "conseil": "Root. Her W reflects projectiles."
+      "visuel": {
+        "en": "A golden orb moving forward with an area around it.",
+        "fr": "Un orbe doré qui avance avec une zone autour."
+      },
+      "conseil": {
+        "en": "Root. Her W reflects projectiles.",
+        "fr": "Root. Son W renvoie les projectiles."
+      }
     },
     "profil": {
       "role": "mage",
@@ -2821,7 +3962,11 @@
           "type": "parade",
           "contre": "projectiles"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -2829,6 +3974,9 @@
     "key": 902,
     "nom": "Milio",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 3,
@@ -2844,8 +3992,14 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A bouncing fireball.",
-      "conseil": "Pushes you back. His R removes CC."
+      "visuel": {
+        "en": "A bouncing fireball.",
+        "fr": "Une balle de feu qui rebondit."
+      },
+      "conseil": {
+        "en": "Pushes you back. His R removes CC.",
+        "fr": "Te repousse. Son R retire les CC."
+      }
     },
     "profil": {
       "role": "support",
@@ -2857,7 +4011,11 @@
           "sort": "R",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -2866,6 +4024,9 @@
     "nom": "Miss Fortune",
     "surnoms": [
       "mf"
+    ],
+    "postes": [
+      "adc"
     ],
     "degats": "AD",
     "focus": 5,
@@ -2879,11 +4040,17 @@
       "couleur": "rouge",
       "effets": [],
       "projectile": true,
-      "visuel": "She stands still and sprays a wide cone.",
-      "conseil": "She channels in place: interrupt her or leave the cone.",
       "action": {
         "defaut": "Leave the cone",
         "plongeur": "Jump on them"
+      },
+      "visuel": {
+        "en": "She stands still and sprays a wide cone.",
+        "fr": "Elle reste sur place et arrose en grand cône."
+      },
+      "conseil": {
+        "en": "She channels in place: interrupt her or leave the cone.",
+        "fr": "Canalise sur place : interromps-la ou sors du cône."
       }
     },
     "profil": {
@@ -2891,7 +4058,11 @@
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -2900,6 +4071,9 @@
     "nom": "Mordekaiser",
     "surnoms": [
       "morde"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AP",
     "focus": 1,
@@ -2912,10 +4086,16 @@
       "forme": "cible",
       "couleur": "vert",
       "effets": [],
-      "visuel": "The world turns dark: it's just the two of you.",
-      "conseil": "Isolates you in a 1v1 and steals your stats.",
       "action": {
         "defaut": "Avoid the 1v1"
+      },
+      "visuel": {
+        "en": "The world turns dark: it's just the two of you.",
+        "fr": "Le décor devient sombre : vous êtes seuls tous les deux."
+      },
+      "conseil": {
+        "en": "Isolates you in a 1v1 and steals your stats.",
+        "fr": "T'isole en 1v1 et vole tes stats."
       }
     },
     "profil": {
@@ -2923,7 +4103,11 @@
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -2933,6 +4117,9 @@
     "surnoms": [
       "morg"
     ],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -2941,7 +4128,10 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "ligne",
       "couleur": "violet",
       "effets": [
@@ -2949,8 +4139,14 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A slow, dark ball. R: chains link you to her.",
-      "conseil": "Long root, then a stun if you stay close."
+      "visuel": {
+        "en": "A slow, dark ball. R: chains link you to her.",
+        "fr": "Une boule sombre et lente. R : des chaînes te relient à elle."
+      },
+      "conseil": {
+        "en": "Long root, then a stun if you stay close.",
+        "fr": "Long root, puis stun si tu restes près."
+      }
     },
     "profil": {
       "role": "mage",
@@ -2962,7 +4158,11 @@
           "sort": "E",
           "type": "bouclier"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -2970,6 +4170,9 @@
     "key": 950,
     "nom": "Naafiri",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -2981,8 +4184,14 @@
       "forme": "saut",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "A pack of hounds rushes at you.",
-      "conseil": "Rushes you with her pack. Her W makes her untargetable."
+      "visuel": {
+        "en": "A pack of hounds rushes at you.",
+        "fr": "Une meute de chiens fonce vers toi."
+      },
+      "conseil": {
+        "en": "Rushes you with her pack. Her W makes her untargetable.",
+        "fr": "Fonce sur toi avec sa meute. Son W la rend intouchable."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -2994,7 +4203,11 @@
           "sort": "W",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -3002,6 +4215,9 @@
     "key": 267,
     "nom": "Nami",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 3,
@@ -3011,7 +4227,10 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "zone",
       "couleur": "bleu",
       "effets": [
@@ -3019,15 +4238,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A bubble drops on you. R: a huge wave.",
-      "conseil": "A stunning bubble, then a wave."
+      "visuel": {
+        "en": "A bubble drops on you. R: a huge wave.",
+        "fr": "Une bulle tombe en cloche. R : une énorme vague."
+      },
+      "conseil": {
+        "en": "A stunning bubble, then a wave.",
+        "fr": "Bulle qui stun, vague."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3035,6 +4264,9 @@
     "key": 75,
     "nom": "Nasus",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -3048,9 +4280,15 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "You wither on screen and walk in slow motion.",
-      "conseil": "Huge slow, and slower auto attacks.",
-      "antiAutos": 1
+      "antiAutos": 1,
+      "visuel": {
+        "en": "You wither on screen and walk in slow motion.",
+        "fr": "Tu vieillis à l'écran et tu marches au ralenti."
+      },
+      "conseil": {
+        "en": "Huge slow, and slower auto attacks.",
+        "fr": "Énorme slow et autos ralenties."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -3058,7 +4296,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -3067,6 +4308,9 @@
     "nom": "Nautilus",
     "surnoms": [
       "naut"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "engage",
@@ -3077,7 +4321,10 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
@@ -3086,15 +4333,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "An anchor on a chain. R: explosions in the ground follow you.",
-      "conseil": "Hook, targeted R, and his first auto roots."
+      "visuel": {
+        "en": "An anchor on a chain. R: explosions in the ground follow you.",
+        "fr": "Une ancre au bout d'une chaîne. R : des explosions au sol te suivent."
+      },
+      "conseil": {
+        "en": "Hook, targeted R, and his first auto roots.",
+        "fr": "Grappin, R ciblé, root sur auto."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3102,6 +4359,9 @@
     "key": 518,
     "nom": "Neeko",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 4,
@@ -3111,7 +4371,10 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "ligne",
       "couleur": "rose",
       "effets": [
@@ -3120,15 +4383,25 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A spiral in a line. R: a circle on the ground, then she jumps.",
-      "conseil": "Root, then an area stun."
+      "visuel": {
+        "en": "A spiral in a line. R: a circle on the ground, then she jumps.",
+        "fr": "Une spirale en ligne. R : un cercle au sol, puis elle saute."
+      },
+      "conseil": {
+        "en": "Root, then an area stun.",
+        "fr": "Root, puis stun de zone."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3136,6 +4409,9 @@
     "key": 76,
     "nom": "Nidalee",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -3148,8 +4424,14 @@
       "couleur": "jaune",
       "effets": [],
       "projectile": true,
-      "visuel": "A thin spear thrown from far away.",
-      "conseil": "The farther her spear flies, the more it hurts."
+      "visuel": {
+        "en": "A thin spear thrown from far away.",
+        "fr": "Une lance fine tirée de loin."
+      },
+      "conseil": {
+        "en": "The farther her spear flies, the more it hurts.",
+        "fr": "Lance qui fait mal de loin."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -3161,7 +4443,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -3169,6 +4455,9 @@
     "key": 895,
     "nom": "Nilah",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -3180,13 +4469,19 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "A veil of water surrounds her.",
-      "conseil": "Dodges every auto attack: wait it out.",
       "action": {
         "defaut": "Wait it out",
         "autos": "Stop attacking"
       },
-      "antiAutos": 2
+      "antiAutos": 2,
+      "visuel": {
+        "en": "A veil of water surrounds her.",
+        "fr": "Un voile d'eau l'entoure."
+      },
+      "conseil": {
+        "en": "Dodges every auto attack: wait it out.",
+        "fr": "Esquive toutes les autos : attends la fin."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -3199,7 +4494,11 @@
           "type": "parade",
           "contre": "autos"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": false
+      }
     }
   },
   {
@@ -3208,6 +4507,9 @@
     "nom": "Nocturne",
     "surnoms": [
       "noc"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 3,
@@ -3222,11 +4524,18 @@
       "effets": [
         "peur"
       ],
-      "visuel": "A dark tether links you: move away.",
-      "conseil": "Fears you if you stay tethered.",
       "action": {
         "defaut": "Break the tether"
-      }
+      },
+      "visuel": {
+        "en": "A dark tether links you: move away.",
+        "fr": "Un lien sombre vous relie : éloigne-toi."
+      },
+      "conseil": {
+        "en": "Fears you if you stay tethered.",
+        "fr": "Peur si tu restes attaché."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -3238,15 +4547,23 @@
           "sort": "W",
           "type": "bouclier"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
     "id": "Nunu",
     "key": 20,
     "nom": "Nunu & Willump",
+    "nomFr": "Nunu et Willump",
     "surnoms": [
       "nunuwillump"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AP",
     "style": "engage",
@@ -3263,15 +4580,25 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A snowball that grows as it rolls.",
-      "conseil": "His snowball knocks you up."
+      "visuel": {
+        "en": "A snowball that grows as it rolls.",
+        "fr": "Une boule de neige qui grossit en roulant."
+      },
+      "conseil": {
+        "en": "His snowball knocks you up.",
+        "fr": "Boule de neige qui te projette."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -3279,6 +4606,9 @@
     "key": 2,
     "nom": "Olaf",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -3290,10 +4620,16 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "He turns red and runs straight at you.",
-      "conseil": "Ignores all CC while he keeps attacking: keep your distance.",
       "action": {
         "defaut": "Back off"
+      },
+      "visuel": {
+        "en": "He turns red and runs straight at you.",
+        "fr": "Il devient rouge et court droit sur toi."
+      },
+      "conseil": {
+        "en": "Ignores all CC while he keeps attacking: keep your distance.",
+        "fr": "Ignore tous les CC tant qu'il attaque : garde tes distances."
       }
     },
     "profil": {
@@ -3307,7 +4643,10 @@
           "type": "immunite"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3316,6 +4655,9 @@
     "nom": "Orianna",
     "surnoms": [
       "ori"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 5,
@@ -3330,10 +4672,16 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "Her metal ball pulls in everything around it.",
-      "conseil": "Pulls you onto the ball.",
       "action": {
         "defaut": "Avoid her ball"
+      },
+      "visuel": {
+        "en": "Her metal ball pulls in everything around it.",
+        "fr": "Sa boule de métal aspire tout autour d'elle."
+      },
+      "conseil": {
+        "en": "Pulls you onto the ball.",
+        "fr": "T'attire sur la boule."
       }
     },
     "profil": {
@@ -3341,7 +4689,11 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -3349,6 +4701,9 @@
     "key": 516,
     "nom": "Ornn",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -3358,15 +4713,24 @@
         "R",
         "E"
       ],
-      "libelle": "R & E",
+      "libelle": {
+        "en": "R & E",
+        "fr": "R et E"
+      },
       "forme": "ligne",
       "couleur": "orange",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "A giant fire ram is coming: he headbutts it back at you.",
-      "conseil": "Knocks you up twice."
+      "visuel": {
+        "en": "A giant fire ram is coming: he headbutts it back at you.",
+        "fr": "Un bélier de feu géant arrive : il le renvoie d'un coup de tête."
+      },
+      "conseil": {
+        "en": "Knocks you up twice.",
+        "fr": "Te projette deux fois."
+      }
     },
     "profil": {
       "role": "tank",
@@ -3378,7 +4742,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3387,6 +4755,10 @@
     "nom": "Pantheon",
     "surnoms": [
       "panth"
+    ],
+    "postes": [
+      "top",
+      "support"
     ],
     "degats": "AD",
     "focus": 2,
@@ -3401,8 +4773,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "He leaps at you, shield first.",
-      "conseil": "Targeted stun. His E blocks everything from the front."
+      "visuel": {
+        "en": "He leaps at you, shield first.",
+        "fr": "Il saute sur toi, bouclier en avant."
+      },
+      "conseil": {
+        "en": "Targeted stun. His E blocks everything from the front.",
+        "fr": "Stun ciblé. Son E bloque de face."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -3415,7 +4793,11 @@
           "type": "parade",
           "contre": "degats"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3423,6 +4805,10 @@
     "key": 78,
     "nom": "Poppy",
     "surnoms": [],
+    "postes": [
+      "support",
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -3437,10 +4823,16 @@
         "projection",
         "stun"
       ],
-      "visuel": "She pushes you with her hammer.",
-      "conseil": "Stuns you against a wall: stay away from walls.",
       "action": {
         "defaut": "Avoid walls"
+      },
+      "visuel": {
+        "en": "She pushes you with her hammer.",
+        "fr": "Elle te pousse avec son marteau."
+      },
+      "conseil": {
+        "en": "Stuns you against a wall: stay away from walls.",
+        "fr": "Stun contre un mur : reste loin des murs."
       }
     },
     "profil": {
@@ -3448,7 +4840,11 @@
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -3456,6 +4852,9 @@
     "key": 555,
     "nom": "Pyke",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 3,
@@ -3470,8 +4869,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "He slides and leaves a ghost that comes back to him.",
-      "conseil": "Stuns when the ghost returns."
+      "visuel": {
+        "en": "He slides and leaves a ghost that comes back to him.",
+        "fr": "Il glisse et laisse un fantôme, qui revient vers lui."
+      },
+      "conseil": {
+        "en": "Stuns when the ghost returns.",
+        "fr": "Stun au retour du fantôme."
+      }
     },
     "profil": {
       "role": "support",
@@ -3483,7 +4888,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -3491,6 +4900,10 @@
     "key": 246,
     "nom": "Qiyana",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "mid"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -3505,8 +4918,14 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A wave pushed at a wall, exploding along it.",
-      "conseil": "Stuns near walls and the river."
+      "visuel": {
+        "en": "A wave pushed at a wall, exploding along it.",
+        "fr": "Une onde poussée vers un mur, qui explose le long du mur."
+      },
+      "conseil": {
+        "en": "Stuns near walls and the river.",
+        "fr": "Stun près des murs et de la rivière."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -3518,7 +4937,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3526,6 +4949,10 @@
     "key": 133,
     "nom": "Quinn",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -3539,15 +4966,25 @@
       "effets": [
         "projection"
       ],
-      "visuel": "She jumps on you, then bounces back.",
-      "conseil": "Interrupts and slows you, then leaps away. Her Q cuts your vision."
+      "visuel": {
+        "en": "She jumps on you, then bounces back.",
+        "fr": "Elle saute sur toi, puis rebondit en arrière."
+      },
+      "conseil": {
+        "en": "Interrupts and slows you, then leaps away. Her Q cuts your vision.",
+        "fr": "T'interrompt, te ralentit et rebondit loin. Son Q réduit ta vision."
+      }
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": false
+      }
     }
   },
   {
@@ -3555,6 +4992,9 @@
     "key": 497,
     "nom": "Rakan",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 2,
@@ -3564,15 +5004,24 @@
         "W",
         "R"
       ],
-      "libelle": "W & R",
+      "libelle": {
+        "en": "W & R",
+        "fr": "W et R"
+      },
       "forme": "saut",
       "couleur": "jaune",
       "effets": [
         "projection",
         "charme"
       ],
-      "visuel": "He dives and lifts you. R: he runs while glowing.",
-      "conseil": "Knocks you up, then charms you."
+      "visuel": {
+        "en": "He dives and lifts you. R: he runs while glowing.",
+        "fr": "Il plonge et te soulève. R : il court en brillant."
+      },
+      "conseil": {
+        "en": "Knocks you up, then charms you.",
+        "fr": "Te projette, puis charme."
+      }
     },
     "profil": {
       "role": "support",
@@ -3584,7 +5033,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3592,6 +5045,9 @@
     "key": 33,
     "nom": "Rammus",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -3606,15 +5062,25 @@
       "effets": [
         "provocation"
       ],
-      "visuel": "You walk toward him on your own. W: he curls into a defensive ball.",
-      "conseil": "Targeted taunt, and his W returns damage to attackers."
+      "visuel": {
+        "en": "You walk toward him on your own. W: he curls into a defensive ball.",
+        "fr": "Tu marches vers lui tout seul. W : il se met en boule de défense."
+      },
+      "conseil": {
+        "en": "Targeted taunt, and his W returns damage to attackers.",
+        "fr": "Provocation ciblée, et son W renvoie les coups."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3623,6 +5089,9 @@
     "nom": "Rek'Sai",
     "surnoms": [
       "rek"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 1,
@@ -3637,8 +5106,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "She burrows, then bursts out under your feet.",
-      "conseil": "Knocks you up when she surfaces."
+      "visuel": {
+        "en": "She burrows, then bursts out under your feet.",
+        "fr": "Sous terre, puis elle jaillit sous tes pieds."
+      },
+      "conseil": {
+        "en": "Knocks you up when she surfaces.",
+        "fr": "Te projette en sortant de terre."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -3651,7 +5126,10 @@
           "type": "intouchable"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3659,6 +5137,9 @@
     "key": 526,
     "nom": "Rell",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -3668,14 +5149,23 @@
         "W",
         "R"
       ],
-      "libelle": "W & R",
+      "libelle": {
+        "en": "W & R",
+        "fr": "W et R"
+      },
       "forme": "saut",
       "couleur": "jaune",
       "effets": [
         "projection"
       ],
-      "visuel": "She leaps off her mount in armour. R: she pulls in everyone around her.",
-      "conseil": "Knocks you up, then pulls you in."
+      "visuel": {
+        "en": "She leaps off her mount in armour. R: she pulls in everyone around her.",
+        "fr": "Elle saute de sa monture en armure. R : elle attire tout autour d'elle."
+      },
+      "conseil": {
+        "en": "Knocks you up, then pulls you in.",
+        "fr": "Te projette, puis attire."
+      }
     },
     "profil": {
       "role": "tank",
@@ -3687,7 +5177,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3695,6 +5189,9 @@
     "key": 888,
     "nom": "Renata Glasc",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 2,
@@ -3710,15 +5207,25 @@
         "folie"
       ],
       "projectile": true,
-      "visuel": "A wide pink cloud moving slowly.",
-      "conseil": "Makes you attack your allies."
+      "visuel": {
+        "en": "A wide pink cloud moving slowly.",
+        "fr": "Un large nuage rose qui avance lentement."
+      },
+      "conseil": {
+        "en": "Makes you attack your allies.",
+        "fr": "Te fait taper tes alliés."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3726,6 +5233,9 @@
     "key": 58,
     "nom": "Renekton",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -3740,8 +5250,14 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "He hits you two or three times in a row with his blade.",
-      "conseil": "Targeted stun."
+      "visuel": {
+        "en": "He hits you two or three times in a row with his blade.",
+        "fr": "Il te frappe deux ou trois fois d'affilée avec sa lame."
+      },
+      "conseil": {
+        "en": "Targeted stun.",
+        "fr": "Stun ciblé."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -3753,7 +5269,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3761,6 +5281,9 @@
     "key": 107,
     "nom": "Rengar",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -3775,8 +5298,15 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Bolas thrown in a straight line.",
-      "conseil": "Roots you when empowered."
+      "visuel": {
+        "en": "Bolas thrown in a straight line.",
+        "fr": "Des bolas lancées tout droit."
+      },
+      "conseil": {
+        "en": "Roots you when empowered.",
+        "fr": "Root en version renforcée."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -3788,7 +5318,11 @@
           "sort": "W",
           "type": "immunite"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3796,6 +5330,9 @@
     "key": 92,
     "nom": "Riven",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -3809,8 +5346,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A small green burst around her.",
-      "conseil": "Short stun around her."
+      "visuel": {
+        "en": "A small green burst around her.",
+        "fr": "Un petit éclat vert autour d'elle."
+      },
+      "conseil": {
+        "en": "Short stun around her.",
+        "fr": "Stun court autour d'elle."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -3822,7 +5365,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -3830,6 +5377,9 @@
     "key": 68,
     "nom": "Rumble",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "focus": 2,
     "menace": {
@@ -3843,15 +5393,25 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "A line of missiles that sets the ground on fire.",
-      "conseil": "Fire trail on the ground: get out of it."
+      "visuel": {
+        "en": "A line of missiles that sets the ground on fire.",
+        "fr": "Une ligne de missiles qui laisse le sol en feu."
+      },
+      "conseil": {
+        "en": "Fire trail on the ground: get out of it.",
+        "fr": "Traînée au sol : sors-en."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -3859,6 +5419,10 @@
     "key": 13,
     "nom": "Ryze",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -3872,15 +5436,26 @@
       "effets": [
         "root"
       ],
-      "visuel": "A cage of blue runes around you.",
-      "conseil": "Roots you if his E hit first."
+      "visuel": {
+        "en": "A cage of blue runes around you.",
+        "fr": "Une cage de runes bleues autour de toi."
+      },
+      "conseil": {
+        "en": "Roots you if his E hit first.",
+        "fr": "Root si E avant."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3888,6 +5463,9 @@
     "key": 360,
     "nom": "Samira",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -3899,10 +5477,16 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "She spins, shooting in every direction.",
-      "conseil": "Whirlwind of bullets: stun her or back off.",
       "action": {
         "defaut": "Back off"
+      },
+      "visuel": {
+        "en": "She spins, shooting in every direction.",
+        "fr": "Elle tourne en tirant dans tous les sens."
+      },
+      "conseil": {
+        "en": "Whirlwind of bullets: stun her or back off.",
+        "fr": "Tourbillon : stun-la ou recule."
       }
     },
     "profil": {
@@ -3916,7 +5500,11 @@
           "type": "parade",
           "contre": "projectiles"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": false
+      }
     }
   },
   {
@@ -3926,6 +5514,9 @@
     "surnoms": [
       "sej",
       "seju"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AP",
     "style": "engage",
@@ -3942,8 +5533,14 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "An ice weapon thrown in a line.",
-      "conseil": "Long-range stun. Her E stuns up close."
+      "visuel": {
+        "en": "An ice weapon thrown in a line.",
+        "fr": "Une arme de glace lancée en ligne."
+      },
+      "conseil": {
+        "en": "Long-range stun. Her E stuns up close.",
+        "fr": "Stun de loin. E stun au contact."
+      }
     },
     "profil": {
       "role": "tank",
@@ -3955,7 +5552,11 @@
           "sort": "Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -3963,6 +5564,9 @@
     "key": 235,
     "nom": "Senna",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -3977,23 +5581,37 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A dark mass in a line that spreads after a delay.",
-      "conseil": "Delayed root."
+      "visuel": {
+        "en": "A dark mass in a line that spreads after a delay.",
+        "fr": "Une masse sombre en ligne, qui s'étend après un délai."
+      },
+      "conseil": {
+        "en": "Delayed root.",
+        "fr": "Root à retardement."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
     "id": "Seraphine",
     "key": 147,
     "nom": "Seraphine",
+    "nomFr": "Séraphine",
     "surnoms": [
       "sera"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "protection",
@@ -4010,15 +5628,25 @@
         "charme"
       ],
       "projectile": true,
-      "visuel": "A wide wave of music in a line.",
-      "conseil": "Charms everyone in a line."
+      "visuel": {
+        "en": "A wide wave of music in a line.",
+        "fr": "Une large vague de musique en ligne."
+      },
+      "conseil": {
+        "en": "Charms everyone in a line.",
+        "fr": "Charme en ligne."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -4026,6 +5654,9 @@
     "key": 875,
     "nom": "Sett",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -4039,8 +5670,14 @@
       "effets": [
         "stun"
       ],
-      "visuel": "He grabs both sides and slams you together. W: a huge punch.",
-      "conseil": "Stun. Avoid the centre of his W."
+      "visuel": {
+        "en": "He grabs both sides and slams you together. W: a huge punch.",
+        "fr": "Il tire des deux côtés et te cogne contre l'autre. W : gros coup de poing."
+      },
+      "conseil": {
+        "en": "Stun. Avoid the centre of his W.",
+        "fr": "Stun. Évite le centre de son W."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -4048,7 +5685,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4056,6 +5696,10 @@
     "key": 35,
     "nom": "Shaco",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "support"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -4069,8 +5713,14 @@
       "effets": [
         "peur"
       ],
-      "visuel": "A jack-in-the-box pops up.",
-      "conseil": "Boxes that fear you. His R makes a clone."
+      "visuel": {
+        "en": "A jack-in-the-box pops up.",
+        "fr": "Une boîte à surprise qui surgit."
+      },
+      "conseil": {
+        "en": "Boxes that fear you. His R makes a clone.",
+        "fr": "Boîtes qui font peur. R crée un clone."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -4082,7 +5732,11 @@
           "sort": "Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": false
+      }
     }
   },
   {
@@ -4090,6 +5744,9 @@
     "key": 98,
     "nom": "Shen",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -4102,12 +5759,18 @@
       "forme": "zone",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "A dome around his spirit sword. E: he slides at you.",
-      "conseil": "Blocks auto attacks inside the dome. His E taunts.",
       "action": {
         "defaut": "Leave the dome"
       },
       "antiAutos": 2,
+      "visuel": {
+        "en": "A dome around his spirit sword. E: he slides at you.",
+        "fr": "Un dôme autour de son épée fantôme. E : il glisse vers toi."
+      },
+      "conseil": {
+        "en": "Blocks auto attacks inside the dome. His E taunts.",
+        "fr": "Bloque les autos dans sa zone. Son E provoque."
+      },
       "sansAutos": {
         "niveau": 3,
         "sorts": [
@@ -4119,8 +5782,14 @@
         "effets": [
           "provocation"
         ],
-        "visuel": "He slides toward you, leaving a trail.",
-        "conseil": "Taunt: he forces you to attack him."
+        "visuel": {
+          "en": "He slides toward you, leaving a trail.",
+          "fr": "Il glisse vers toi, traînée derrière lui."
+        },
+        "conseil": {
+          "en": "Taunt: he forces you to attack him.",
+          "fr": "Provocation : il te force à le taper."
+        }
       }
     },
     "profil": {
@@ -4138,7 +5807,11 @@
           "type": "parade",
           "contre": "autos"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4147,6 +5820,9 @@
     "nom": "Shyvana",
     "surnoms": [
       "shyv"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 2,
@@ -4161,8 +5837,14 @@
       "effets": [
         "peur"
       ],
-      "visuel": "She turns into a dragon and leaps in a line.",
-      "conseil": "Transforms and fears everyone in her path."
+      "visuel": {
+        "en": "She turns into a dragon and leaps in a line.",
+        "fr": "Elle devient un dragon et bondit en ligne."
+      },
+      "conseil": {
+        "en": "Transforms and fears everyone in her path.",
+        "fr": "Se transforme et fait peur sur son passage."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -4174,7 +5856,11 @@
           "sort": "R",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4182,6 +5868,9 @@
     "key": 27,
     "nom": "Singed",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "focus": 1,
     "menace": {
@@ -4195,15 +5884,25 @@
       "effets": [
         "projection"
       ],
-      "visuel": "He flings you over his shoulder.",
-      "conseil": "Throws you behind him: don't chase him."
+      "visuel": {
+        "en": "He flings you over his shoulder.",
+        "fr": "Il te jette par-dessus son épaule."
+      },
+      "conseil": {
+        "en": "Throws you behind him: don't chase him.",
+        "fr": "Te jette derrière lui : ne le poursuis pas."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -4211,6 +5910,10 @@
     "key": 14,
     "nom": "Sion",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "top"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 0,
@@ -4220,22 +5923,35 @@
         "Q",
         "R"
       ],
-      "libelle": "Q & R",
+      "libelle": {
+        "en": "Q & R",
+        "fr": "Q et R"
+      },
       "forme": "zone",
       "couleur": "rouge",
       "effets": [
         "projection",
         "stun"
       ],
-      "visuel": "He raises his axe and charges an area in front of him.",
-      "conseil": "A charged stun, and a long-range charge."
+      "visuel": {
+        "en": "He raises his axe and charges an area in front of him.",
+        "fr": "Il lève sa hache et charge une zone devant lui."
+      },
+      "conseil": {
+        "en": "A charged stun, and a long-range charge.",
+        "fr": "Stun chargé, charge de loin."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4243,6 +5959,9 @@
     "key": 15,
     "nom": "Sivir",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -4254,8 +5973,14 @@
       "forme": "autour",
       "couleur": "bleu",
       "effets": [],
-      "visuel": "A bright shield surrounds her for a moment.",
-      "conseil": "Her shield blocks one spell."
+      "visuel": {
+        "en": "A bright shield surrounds her for a moment.",
+        "fr": "Un bouclier brillant l'entoure un instant."
+      },
+      "conseil": {
+        "en": "Her shield blocks one spell.",
+        "fr": "Bouclier contre un sort."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -4267,7 +5992,11 @@
           "sort": "E",
           "type": "bouclier"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4275,6 +6004,9 @@
     "key": 72,
     "nom": "Skarner",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 0,
@@ -4289,15 +6021,25 @@
       "effets": [
         "suppression"
       ],
-      "visuel": "Three tails strike in front of him, then he drags you.",
-      "conseil": "Grabs you and carries you away."
+      "visuel": {
+        "en": "Three tails strike in front of him, then he drags you.",
+        "fr": "Trois queues frappent devant lui, puis il te traîne."
+      },
+      "conseil": {
+        "en": "Grabs you and carries you away.",
+        "fr": "T'attrape et t'emporte."
+      }
     },
     "profil": {
       "role": "tank",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4305,6 +6047,9 @@
     "key": 901,
     "nom": "Smolder",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -4316,10 +6061,16 @@
       "forme": "saut",
       "couleur": "orange",
       "effets": [],
-      "visuel": "The little dragon takes off.",
-      "conseil": "Flies over walls.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "The little dragon takes off.",
+        "fr": "Le petit dragon s'envole."
+      },
+      "conseil": {
+        "en": "Flies over walls.",
+        "fr": "S'envole au-dessus des murs."
       }
     },
     "profil": {
@@ -4332,7 +6083,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": false
+      }
     }
   },
   {
@@ -4340,6 +6095,9 @@
     "key": 37,
     "nom": "Sona",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 4,
@@ -4355,15 +6113,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A wide golden wave: you start dancing.",
-      "conseil": "Area stun."
+      "visuel": {
+        "en": "A wide golden wave: you start dancing.",
+        "fr": "Une large onde dorée : tu te mets à danser."
+      },
+      "conseil": {
+        "en": "Area stun.",
+        "fr": "Stun de zone."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -4371,6 +6139,9 @@
     "key": 16,
     "nom": "Soraka",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 4,
@@ -4386,15 +6157,25 @@
         "root",
         "silence"
       ],
-      "visuel": "A starry circle on the ground.",
-      "conseil": "Silence area, and a root if you stay."
+      "visuel": {
+        "en": "A starry circle on the ground.",
+        "fr": "Un cercle étoilé au sol."
+      },
+      "conseil": {
+        "en": "Silence area, and a root if you stay.",
+        "fr": "Zone de silence, root si tu restes."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -4402,6 +6183,10 @@
     "key": 50,
     "nom": "Swain",
     "surnoms": [],
+    "postes": [
+      "support",
+      "adc"
+    ],
     "degats": "AP",
     "focus": 2,
     "menace": {
@@ -4416,15 +6201,25 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A dark hand goes out in a line, then returns.",
-      "conseil": "Roots you on the way back."
+      "visuel": {
+        "en": "A dark hand goes out in a line, then returns.",
+        "fr": "Une main sombre part en ligne, puis revient."
+      },
+      "conseil": {
+        "en": "Roots you on the way back.",
+        "fr": "Root au retour."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4432,6 +6227,10 @@
     "key": 517,
     "nom": "Sylas",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 3,
     "menace": {
@@ -4447,8 +6246,15 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "He throws his chains and pulls himself to you.",
-      "conseil": "Chain, then knock-up. Steals an ultimate."
+      "visuel": {
+        "en": "He throws his chains and pulls himself to you.",
+        "fr": "Il lance ses chaînes et se tire vers toi."
+      },
+      "conseil": {
+        "en": "Chain, then knock-up. Steals an ultimate.",
+        "fr": "Chaîne puis projection. Vole un ult."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
@@ -4460,7 +6266,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -4468,6 +6278,9 @@
     "key": 134,
     "nom": "Syndra",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -4483,15 +6296,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "She pushes her dark spheres in a fan.",
-      "conseil": "Pushes you back, and her spheres stun."
+      "visuel": {
+        "en": "She pushes her dark spheres in a fan.",
+        "fr": "Elle pousse ses boules sombres en éventail."
+      },
+      "conseil": {
+        "en": "Pushes you back, and her spheres stun.",
+        "fr": "Te repousse et stun avec ses boules."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4501,6 +6324,10 @@
     "surnoms": [
       "tk",
       "tahm"
+    ],
+    "postes": [
+      "support",
+      "top"
     ],
     "degats": "AP",
     "focus": 0,
@@ -4516,8 +6343,14 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "His tongue shoots straight out.",
-      "conseil": "Stuns at 3 stacks. Can swallow you."
+      "visuel": {
+        "en": "His tongue shoots straight out.",
+        "fr": "Sa langue part tout droit."
+      },
+      "conseil": {
+        "en": "Stuns at 3 stacks. Can swallow you.",
+        "fr": "Stun à 3 marques. Peut t'avaler."
+      }
     },
     "profil": {
       "role": "tank",
@@ -4529,7 +6362,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4537,6 +6374,10 @@
     "key": 163,
     "nom": "Taliyah",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "mid"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -4550,15 +6391,25 @@
       "effets": [
         "projection"
       ],
-      "visuel": "The ground rises and shoves you.",
-      "conseil": "Throws you. Don't dash through her E."
+      "visuel": {
+        "en": "The ground rises and shoves you.",
+        "fr": "Le sol se soulève et te pousse."
+      },
+      "conseil": {
+        "en": "Throws you. Don't dash through her E.",
+        "fr": "Te projette. Évite de dash dans son E."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4566,6 +6417,10 @@
     "key": 91,
     "nom": "Talon",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "mid"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -4577,15 +6432,26 @@
       "forme": "autour",
       "couleur": "gris",
       "effets": [],
-      "visuel": "A ring of blades, then he disappears.",
-      "conseil": "Invisible for a moment."
+      "visuel": {
+        "en": "A ring of blades, then he disappears.",
+        "fr": "Un cercle de lames, puis il disparaît."
+      },
+      "conseil": {
+        "en": "Invisible for a moment.",
+        "fr": "Invisible un instant."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "assassin",
       "portee": "melee",
       "attaque": "sorts",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": false
+      }
     }
   },
   {
@@ -4593,6 +6459,9 @@
     "key": 44,
     "nom": "Taric",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 0,
@@ -4602,14 +6471,23 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "ligne",
       "couleur": "bleu",
       "effets": [
         "stun"
       ],
-      "visuel": "A beam of light that builds up before it explodes.",
-      "conseil": "Stun, then his team becomes invulnerable."
+      "visuel": {
+        "en": "A beam of light that builds up before it explodes.",
+        "fr": "Un trait de lumière qui grandit avant d'exploser."
+      },
+      "conseil": {
+        "en": "Stun, then his team becomes invulnerable.",
+        "fr": "Stun, puis équipe invincible."
+      }
     },
     "profil": {
       "role": "support",
@@ -4622,7 +6500,11 @@
           "type": "intouchable",
           "contre": "degats"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4630,6 +6512,9 @@
     "key": 17,
     "nom": "Teemo",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AP",
     "focus": 4,
     "menace": {
@@ -4644,13 +6529,19 @@
         "aveuglement"
       ],
       "projectile": true,
-      "visuel": "A dart hits you and your screen darkens.",
-      "conseil": "Blind: your auto attacks miss, so wait it out. Spells still land.",
       "action": {
         "defaut": "Stay away",
         "autos": "Wait it out"
       },
-      "antiAutos": 3
+      "antiAutos": 3,
+      "visuel": {
+        "en": "A dart hits you and your screen darkens.",
+        "fr": "Une fléchette te touche : écran assombri."
+      },
+      "conseil": {
+        "en": "Blind: your auto attacks miss, so wait it out. Spells still land.",
+        "fr": "Aveuglé : tes autos ratent, attends la fin. Les sorts passent."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -4658,7 +6549,10 @@
       "attaque": "autos",
       "degats": "AP",
       "esquives": [],
-      "bottes": "Sorcerer's"
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": false
+      }
     }
   },
   {
@@ -4666,6 +6560,9 @@
     "key": 412,
     "nom": "Thresh",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 1,
@@ -4675,7 +6572,10 @@
         "Q",
         "E"
       ],
-      "libelle": "Q & E",
+      "libelle": {
+        "en": "Q & E",
+        "fr": "Q et E"
+      },
       "forme": "ligne",
       "couleur": "vert",
       "effets": [
@@ -4683,15 +6583,26 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "He swings his scythe, then throws a hook.",
-      "conseil": "Hook, then he flings you."
+      "visuel": {
+        "en": "He swings his scythe, then throws a hook.",
+        "fr": "Il fait tourner sa faux, puis lance un crochet."
+      },
+      "conseil": {
+        "en": "Hook, then he flings you.",
+        "fr": "Grappin, puis te repousse."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -4700,6 +6611,9 @@
     "nom": "Tristana",
     "surnoms": [
       "trist"
+    ],
+    "postes": [
+      "adc"
     ],
     "degats": "AD",
     "focus": 5,
@@ -4715,8 +6629,14 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A big cannonball knocks you back.",
-      "conseil": "Knocks you far away."
+      "visuel": {
+        "en": "A big cannonball knocks you back.",
+        "fr": "Un gros boulet de canon te repousse."
+      },
+      "conseil": {
+        "en": "Knocks you far away.",
+        "fr": "Te repousse loin."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -4728,7 +6648,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4736,6 +6660,10 @@
     "key": 48,
     "nom": "Trundle",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -4749,10 +6677,16 @@
       "effets": [
         "ralentissement"
       ],
-      "visuel": "A pillar of ice rises from the ground.",
-      "conseil": "The pillar blocks your path. He steals stats from tanks.",
       "action": {
         "defaut": "Go around it"
+      },
+      "visuel": {
+        "en": "A pillar of ice rises from the ground.",
+        "fr": "Un pilier de glace sort du sol."
+      },
+      "conseil": {
+        "en": "The pillar blocks your path. He steals stats from tanks.",
+        "fr": "Pilier qui bloque. Vole tes stats aux tanks."
       }
     },
     "profil": {
@@ -4761,7 +6695,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4770,6 +6707,9 @@
     "nom": "Tryndamere",
     "surnoms": [
       "trynda"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AD",
     "focus": 2,
@@ -4782,10 +6722,16 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "He roars and turns red, and his health stops dropping.",
-      "conseil": "Can't die for 5 s: switch target.",
       "action": {
         "defaut": "Switch target"
+      },
+      "visuel": {
+        "en": "He roars and turns red, and his health stops dropping.",
+        "fr": "Il rugit et devient rouge, sa vie ne descend plus."
+      },
+      "conseil": {
+        "en": "Can't die for 5 s: switch target.",
+        "fr": "Immortel 5 s : change de cible."
       }
     },
     "profil": {
@@ -4798,7 +6744,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4807,6 +6757,9 @@
     "nom": "Twisted Fate",
     "surnoms": [
       "tf"
+    ],
+    "postes": [
+      "mid"
     ],
     "degats": "AP",
     "focus": 5,
@@ -4823,15 +6776,26 @@
       ],
       "projectile": true,
       "parAuto": true,
-      "visuel": "A card spins above his head: yellow means stun.",
-      "conseil": "Yellow card: targeted stun."
+      "visuel": {
+        "en": "A card spins above his head: yellow means stun.",
+        "fr": "Une carte tourne au-dessus de sa tête : jaune = stun."
+      },
+      "conseil": {
+        "en": "Yellow card: targeted stun.",
+        "fr": "Carte jaune, stun ciblé."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": true
+      }
     }
   },
   {
@@ -4839,6 +6803,9 @@
     "key": 29,
     "nom": "Twitch",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -4850,15 +6817,26 @@
       "forme": "autour",
       "couleur": "vert",
       "effets": [],
-      "visuel": "He vanishes, then shoots from very far when he returns.",
-      "conseil": "Invisible. Very fragile."
+      "visuel": {
+        "en": "He vanishes, then shoots from very far when he returns.",
+        "fr": "Il disparaît, puis tire de très loin à son retour."
+      },
+      "conseil": {
+        "en": "Invisible. Very fragile.",
+        "fr": "Invisible. Très fragile."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -4866,6 +6844,10 @@
     "key": 77,
     "nom": "Udyr",
     "surnoms": [],
+    "postes": [
+      "jungle",
+      "top"
+    ],
     "degats": "AP",
     "focus": 1,
     "menace": {
@@ -4880,10 +6862,16 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "He runs faster, then hits you.",
-      "conseil": "His first auto stuns. Recast, he ignores CC.",
       "action": {
         "defaut": "Back off"
+      },
+      "visuel": {
+        "en": "He runs faster, then hits you.",
+        "fr": "Il court plus vite, puis te donne un coup."
+      },
+      "conseil": {
+        "en": "His first auto stuns. Recast, he ignores CC.",
+        "fr": "Stun à sa première auto. Relancé, il ignore les CC."
       }
     },
     "profil": {
@@ -4897,7 +6885,10 @@
           "type": "immunite"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "Swiftness",
+        "ferme": false
+      }
     }
   },
   {
@@ -4905,6 +6896,9 @@
     "key": 6,
     "nom": "Urgot",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -4913,14 +6907,23 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "saut",
       "couleur": "vert",
       "effets": [
         "projection"
       ],
-      "visuel": "He charges and flips you behind him. R: a drill in a line.",
-      "conseil": "Flips you, then executes you."
+      "visuel": {
+        "en": "He charges and flips you behind him. R: a drill in a line.",
+        "fr": "Il fonce et te retourne derrière lui. R : une foreuse part en ligne."
+      },
+      "conseil": {
+        "en": "Flips you, then executes you.",
+        "fr": "Te retourne, puis exécute."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -4933,7 +6936,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -4941,6 +6947,9 @@
     "key": 110,
     "nom": "Varus",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -4955,15 +6964,26 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "A red tendril in a line that jumps to people nearby.",
-      "conseil": "A root that spreads."
+      "visuel": {
+        "en": "A red tendril in a line that jumps to people nearby.",
+        "fr": "Une vrille rouge en ligne, qui saute sur les voisins."
+      },
+      "conseil": {
+        "en": "A root that spreads.",
+        "fr": "Root qui se propage."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "tireur",
       "portee": "distance",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": false
+      }
     }
   },
   {
@@ -4971,6 +6991,10 @@
     "key": 67,
     "nom": "Vayne",
     "surnoms": [],
+    "postes": [
+      "adc",
+      "top"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -4986,10 +7010,16 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A big bolt knocks you backwards.",
-      "conseil": "Knocks you back, and stuns you against a wall.",
       "action": {
         "defaut": "Avoid walls"
+      },
+      "visuel": {
+        "en": "A big bolt knocks you backwards.",
+        "fr": "Un gros carreau te repousse en arrière."
+      },
+      "conseil": {
+        "en": "Knocks you back, and stuns you against a wall.",
+        "fr": "Te repousse, stun contre un mur."
       }
     },
     "profil": {
@@ -5002,7 +7032,11 @@
           "sort": "Q",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5010,6 +7044,10 @@
     "key": 45,
     "nom": "Veigar",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "adc"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5023,10 +7061,16 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A ring of purple pillars: the edge stuns.",
-      "conseil": "Cage: don't touch the edges.",
       "action": {
         "defaut": "Avoid the edge"
+      },
+      "visuel": {
+        "en": "A ring of purple pillars: the edge stuns.",
+        "fr": "Un cercle de piliers violets : le bord stun."
+      },
+      "conseil": {
+        "en": "Cage: don't touch the edges.",
+        "fr": "Cage : ne touche pas les bords."
       }
     },
     "profil": {
@@ -5034,7 +7078,11 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5042,6 +7090,10 @@
     "key": 161,
     "nom": "Vel'Koz",
     "surnoms": [],
+    "postes": [
+      "support",
+      "mid"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5056,39 +7108,13 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A small area on the ground that explodes after a delay.",
-      "conseil": "Knocks you up."
-    },
-    "profil": {
-      "role": "mage",
-      "portee": "distance",
-      "attaque": "sorts",
-      "degats": "AP",
-      "esquives": []
-    }
-  },
-  {
-    "id": "Vex",
-    "key": 711,
-    "nom": "Vex",
-    "surnoms": [],
-    "degats": "AP",
-    "focus": 4,
-    "menace": {
-      "niveau": 4,
-      "sorts": [
-        "P"
-      ],
-      "libelle": "Passive",
-      "forme": "autour",
-      "couleur": "gris",
-      "effets": [
-        "peur"
-      ],
-      "visuel": "A shadow grows around her when the fear is ready.",
-      "conseil": "Her next spell fears you.",
-      "action": {
-        "defaut": "Bait her fear"
+      "visuel": {
+        "en": "A small area on the ground that explodes after a delay.",
+        "fr": "Une petite zone au sol qui explose après un délai."
+      },
+      "conseil": {
+        "en": "Knocks you up.",
+        "fr": "Te projette."
       }
     },
     "profil": {
@@ -5096,7 +7122,59 @@
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
+    }
+  },
+  {
+    "id": "Vex",
+    "key": 711,
+    "nom": "Vex",
+    "surnoms": [],
+    "postes": [
+      "mid"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "P"
+      ],
+      "libelle": {
+        "en": "Passive",
+        "fr": "Passif"
+      },
+      "forme": "autour",
+      "couleur": "gris",
+      "effets": [
+        "peur"
+      ],
+      "action": {
+        "defaut": "Bait her fear"
+      },
+      "visuel": {
+        "en": "A shadow grows around her when the fear is ready.",
+        "fr": "Une ombre grandit autour d'elle quand la peur est prête."
+      },
+      "conseil": {
+        "en": "Her next spell fears you.",
+        "fr": "Peur sur son prochain sort."
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5104,6 +7182,9 @@
     "key": 254,
     "nom": "Vi",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 2,
@@ -5118,8 +7199,14 @@
       "effets": [
         "projection"
       ],
-      "visuel": "She charges at you and lifts you, and nothing stops her.",
-      "conseil": "Targeted: a dash is not enough to avoid it."
+      "visuel": {
+        "en": "She charges at you and lifts you, and nothing stops her.",
+        "fr": "Elle fonce sur toi et te soulève, rien ne l'arrête."
+      },
+      "conseil": {
+        "en": "Targeted: a dash is not enough to avoid it.",
+        "fr": "Ciblé : un dash ne suffit pas à l'éviter."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5132,7 +7219,10 @@
           "type": "dash"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5140,6 +7230,9 @@
     "key": 234,
     "nom": "Viego",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 3,
     "menace": {
@@ -5154,8 +7247,14 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "He charges up, then leaps while throwing mist.",
-      "conseil": "Charged stun."
+      "visuel": {
+        "en": "He charges up, then leaps while throwing mist.",
+        "fr": "Il charge, puis bondit en envoyant de la brume."
+      },
+      "conseil": {
+        "en": "Charged stun.",
+        "fr": "Stun chargé."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5167,7 +7266,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5175,6 +7278,9 @@
     "key": 112,
     "nom": "Viktor",
     "surnoms": [],
+    "postes": [
+      "mid"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5188,15 +7294,25 @@
       "effets": [
         "stun"
       ],
-      "visuel": "A round area on the ground that slows you more and more.",
-      "conseil": "The area stuns you if you stay."
+      "visuel": {
+        "en": "A round area on the ground that slows you more and more.",
+        "fr": "Une zone ronde au sol qui te ralentit de plus en plus."
+      },
+      "conseil": {
+        "en": "The area stuns you if you stay.",
+        "fr": "Zone qui stun si tu restes."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": false
+      }
     }
   },
   {
@@ -5205,6 +7321,10 @@
     "nom": "Vladimir",
     "surnoms": [
       "vlad"
+    ],
+    "postes": [
+      "mid",
+      "top"
     ],
     "degats": "AP",
     "focus": 4,
@@ -5217,8 +7337,14 @@
       "forme": "autour",
       "couleur": "rouge",
       "effets": [],
-      "visuel": "He turns into a pool of blood.",
-      "conseil": "Untargetable for 2 s: keep your big spells for after."
+      "visuel": {
+        "en": "He turns into a pool of blood.",
+        "fr": "Il devient une flaque de sang."
+      },
+      "conseil": {
+        "en": "Untargetable for 2 s: keep your big spells for after.",
+        "fr": "Intouchable 2 s : garde tes gros sorts pour après."
+      }
     },
     "profil": {
       "role": "mage",
@@ -5230,7 +7356,11 @@
           "sort": "W",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5239,6 +7369,9 @@
     "nom": "Volibear",
     "surnoms": [
       "voli"
+    ],
+    "postes": [
+      "top"
     ],
     "degats": "AP",
     "focus": 1,
@@ -5254,8 +7387,14 @@
         "stun"
       ],
       "parAuto": true,
-      "visuel": "He runs on all fours, then pounces on you.",
-      "conseil": "Targeted stun at close range."
+      "visuel": {
+        "en": "He runs on all fours, then pounces on you.",
+        "fr": "Il court à quatre pattes, puis te saute dessus."
+      },
+      "conseil": {
+        "en": "Targeted stun at close range.",
+        "fr": "Stun ciblé au contact."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5263,7 +7402,10 @@
       "attaque": "autos",
       "degats": "AP",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5273,6 +7415,10 @@
     "surnoms": [
       "ww"
     ],
+    "postes": [
+      "jungle",
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -5281,15 +7427,25 @@
         "R",
         "E"
       ],
-      "libelle": "R & E",
+      "libelle": {
+        "en": "R & E",
+        "fr": "R et E"
+      },
       "forme": "saut",
       "couleur": "rouge",
       "effets": [
         "peur",
         "suppression"
       ],
-      "visuel": "A long leap straight at you. E: he howls.",
-      "conseil": "Suppression, then fear."
+      "visuel": {
+        "en": "A long leap straight at you. E: he howls.",
+        "fr": "Un long bond droit sur toi. E : il hurle."
+      },
+      "conseil": {
+        "en": "Suppression, then fear.",
+        "fr": "Suppression, puis peur."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "combattant",
@@ -5297,7 +7453,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5305,6 +7464,9 @@
     "key": 62,
     "nom": "Wukong",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AD",
     "style": "engage",
     "focus": 2,
@@ -5319,10 +7481,16 @@
       "effets": [
         "projection"
       ],
-      "visuel": "He spins with his staff.",
-      "conseil": "Knocks you up twice.",
       "action": {
         "defaut": "Back off"
+      },
+      "visuel": {
+        "en": "He spins with his staff.",
+        "fr": "Il tourne sur lui-même avec son bâton."
+      },
+      "conseil": {
+        "en": "Knocks you up twice.",
+        "fr": "Te projette deux fois."
       }
     },
     "profil": {
@@ -5335,7 +7503,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5343,6 +7515,9 @@
     "key": 498,
     "nom": "Xayah",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -5351,15 +7526,24 @@
         "R",
         "E"
       ],
-      "libelle": "R & E",
+      "libelle": {
+        "en": "R & E",
+        "fr": "R et E"
+      },
       "forme": "autour",
       "couleur": "rose",
       "effets": [
         "root"
       ],
       "projectile": true,
-      "visuel": "She jumps into the air. E: her feathers fly back to her.",
-      "conseil": "Untargetable, then her feathers root you."
+      "visuel": {
+        "en": "She jumps into the air. E: her feathers fly back to her.",
+        "fr": "Elle saute en l'air. E : ses plumes au sol reviennent vers elle."
+      },
+      "conseil": {
+        "en": "Untargetable, then her feathers root you.",
+        "fr": "Intouchable, puis root des plumes."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -5371,7 +7555,11 @@
           "sort": "R",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5379,6 +7567,10 @@
     "key": 101,
     "nom": "Xerath",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "support"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5393,15 +7585,25 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A blue ball of energy in a line.",
-      "conseil": "Stun, longer from far away."
+      "visuel": {
+        "en": "A blue ball of energy in a line.",
+        "fr": "Une boule d'énergie bleue en ligne."
+      },
+      "conseil": {
+        "en": "Stun, longer from far away.",
+        "fr": "Stun, plus long de loin."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5410,6 +7612,9 @@
     "nom": "Xin Zhao",
     "surnoms": [
       "xin"
+    ],
+    "postes": [
+      "jungle"
     ],
     "degats": "AD",
     "focus": 2,
@@ -5425,8 +7630,14 @@
         "projection"
       ],
       "parAuto": true,
-      "visuel": "Three quick spear hits, and the 3rd lifts you.",
-      "conseil": "Knocks you up on the 3rd hit."
+      "visuel": {
+        "en": "Three quick spear hits, and the 3rd lifts you.",
+        "fr": "Trois coups de lance rapides, le 3e te soulève."
+      },
+      "conseil": {
+        "en": "Knocks you up on the 3rd hit.",
+        "fr": "Te projette au 3e coup."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5440,7 +7651,10 @@
           "contre": "degats"
         }
       ],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5448,6 +7662,10 @@
     "key": 157,
     "nom": "Yasuo",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -5456,15 +7674,24 @@
         "Q",
         "R"
       ],
-      "libelle": "Q3 & R",
+      "libelle": {
+        "en": "Q3 & R",
+        "fr": "Q3 et R"
+      },
       "forme": "ligne",
       "couleur": "blanc",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "A tornado in a line. A swirl around him means it's ready.",
-      "conseil": "Tornado, then R."
+      "visuel": {
+        "en": "A tornado in a line. A swirl around him means it's ready.",
+        "fr": "Une tornade en ligne. Un tourbillon autour de lui = elle est prête."
+      },
+      "conseil": {
+        "en": "Tornado, then R.",
+        "fr": "Tornade puis R."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5477,7 +7704,11 @@
           "type": "parade",
           "contre": "projectiles"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5485,6 +7716,10 @@
     "key": 777,
     "nom": "Yone",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "top"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -5493,22 +7728,35 @@
         "Q",
         "R"
       ],
-      "libelle": "Q3 & R",
+      "libelle": {
+        "en": "Q3 & R",
+        "fr": "Q3 et R"
+      },
       "forme": "ligne",
       "couleur": "rouge",
       "effets": [
         "projection"
       ],
       "projectile": true,
-      "visuel": "He dashes with a gust. R: a long line, then he is behind you.",
-      "conseil": "Knocks you up, then R in a line."
+      "visuel": {
+        "en": "He dashes with a gust. R: a long line, then he is behind you.",
+        "fr": "Il fonce avec une bourrasque. R : une longue ligne, puis il est derrière toi."
+      },
+      "conseil": {
+        "en": "Knocks you up, then R in a line.",
+        "fr": "Te projette, puis R en ligne."
+      }
     },
     "profil": {
       "role": "combattant",
       "portee": "melee",
       "attaque": "autos",
       "degats": "AD",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Berserker's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5516,6 +7764,9 @@
     "key": 83,
     "nom": "Yorick",
     "surnoms": [],
+    "postes": [
+      "top"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -5527,11 +7778,18 @@
       "forme": "zone",
       "couleur": "vert",
       "effets": [],
-      "visuel": "A ring of walls around you.",
-      "conseil": "Traps you in a wall: break it.",
       "action": {
         "defaut": "Break the wall"
-      }
+      },
+      "visuel": {
+        "en": "A ring of walls around you.",
+        "fr": "Un cercle de murs autour de toi."
+      },
+      "conseil": {
+        "en": "Traps you in a wall: break it.",
+        "fr": "T'enferme dans un mur : casse-le."
+      },
+      "format": "mp4"
     },
     "profil": {
       "role": "combattant",
@@ -5539,7 +7797,10 @@
       "attaque": "autos",
       "degats": "AD",
       "esquives": [],
-      "bottes": "defense"
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5547,6 +7808,9 @@
     "key": 804,
     "nom": "Yunara",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -5558,8 +7822,14 @@
       "forme": "autour",
       "couleur": "rose",
       "effets": [],
-      "visuel": "She transforms and her shots get bigger.",
-      "conseil": "Much stronger during her R."
+      "visuel": {
+        "en": "She transforms and her shots get bigger.",
+        "fr": "Elle se transforme et ses tirs grossissent."
+      },
+      "conseil": {
+        "en": "Much stronger during her R.",
+        "fr": "Beaucoup plus forte pendant son R."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -5571,7 +7841,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": true
+      }
     }
   },
   {
@@ -5579,6 +7853,9 @@
     "key": 350,
     "nom": "Yuumi",
     "surnoms": [],
+    "postes": [
+      "support"
+    ],
     "degats": "AP",
     "style": "protection",
     "focus": 0,
@@ -5587,14 +7864,23 @@
       "sorts": [
         "W"
       ],
-      "libelle": "W (attached)",
+      "libelle": {
+        "en": "W (attached)",
+        "fr": "W (attachée)"
+      },
       "forme": "autour",
       "couleur": "jaune",
       "effets": [],
-      "visuel": "The cat is sitting on an ally.",
-      "conseil": "Untargetable on an ally: kill the ally.",
       "action": {
         "defaut": "Kill her host"
+      },
+      "visuel": {
+        "en": "The cat is sitting on an ally.",
+        "fr": "Le chat est posé sur un allié."
+      },
+      "conseil": {
+        "en": "Untargetable on an ally: kill the ally.",
+        "fr": "Intouchable sur un allié : tue l'allié."
       }
     },
     "profil": {
@@ -5607,7 +7893,11 @@
           "sort": "W",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -5615,6 +7905,10 @@
     "key": 904,
     "nom": "Zaahen",
     "surnoms": [],
+    "postes": [
+      "top",
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 1,
     "menace": {
@@ -5628,8 +7922,14 @@
       "effets": [
         "attraction"
       ],
-      "visuel": "He thrusts his spear forward and pulls you in.",
-      "conseil": "Pulls you in, then his Q knocks you up. Can revive."
+      "visuel": {
+        "en": "He thrusts his spear forward and pulls you in.",
+        "fr": "Il pique devant lui avec sa lance et te tire vers lui."
+      },
+      "conseil": {
+        "en": "Pulls you in, then his Q knocks you up. Can revive.",
+        "fr": "T'attire, puis Q te projette. Peut ressusciter."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -5641,7 +7941,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "defense",
+        "ferme": false
+      }
     }
   },
   {
@@ -5649,6 +7953,9 @@
     "key": 154,
     "nom": "Zac",
     "surnoms": [],
+    "postes": [
+      "jungle"
+    ],
     "degats": "AP",
     "style": "engage",
     "focus": 0,
@@ -5658,14 +7965,23 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "saut",
       "couleur": "vert",
       "effets": [
         "projection"
       ],
-      "visuel": "He stretches in place, then flies toward a circle.",
-      "conseil": "Leaps from far away and knocks you up."
+      "visuel": {
+        "en": "He stretches in place, then flies toward a circle.",
+        "fr": "Il s'étire sur place, puis s'envole vers un cercle."
+      },
+      "conseil": {
+        "en": "Leaps from far away and knocks you up.",
+        "fr": "Saute de loin et te projette."
+      }
     },
     "profil": {
       "role": "tank",
@@ -5677,7 +7993,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": false
+      }
     }
   },
   {
@@ -5685,6 +8005,10 @@
     "key": 238,
     "nom": "Zed",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "jungle"
+    ],
     "degats": "AD",
     "focus": 4,
     "menace": {
@@ -5696,8 +8020,14 @@
       "forme": "cible",
       "couleur": "gris",
       "effets": [],
-      "visuel": "He turns into a shadow and appears behind you, with a mark.",
-      "conseil": "Untargetable, then reappears on you."
+      "visuel": {
+        "en": "He turns into a shadow and appears behind you, with a mark.",
+        "fr": "Il devient une ombre et apparaît derrière toi, avec une marque."
+      },
+      "conseil": {
+        "en": "Untargetable, then reappears on you.",
+        "fr": "Intouchable, puis réapparaît sur toi."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -5709,7 +8039,11 @@
           "sort": "R",
           "type": "intouchable"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
@@ -5717,6 +8051,9 @@
     "key": 221,
     "nom": "Zeri",
     "surnoms": [],
+    "postes": [
+      "adc"
+    ],
     "degats": "AD",
     "focus": 5,
     "menace": {
@@ -5728,10 +8065,16 @@
       "forme": "saut",
       "couleur": "vert",
       "effets": [],
-      "visuel": "She glides through walls with sparks.",
-      "conseil": "Escapes over walls.",
       "action": {
         "defaut": "Bait the escape"
+      },
+      "visuel": {
+        "en": "She glides through walls with sparks.",
+        "fr": "Elle glisse à travers les murs avec des étincelles."
+      },
+      "conseil": {
+        "en": "Escapes over walls.",
+        "fr": "S'échappe par les murs."
       }
     },
     "profil": {
@@ -5744,7 +8087,11 @@
           "sort": "E",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Gluttonous",
+        "ferme": true
+      }
     }
   },
   {
@@ -5752,6 +8099,10 @@
     "key": 115,
     "nom": "Ziggs",
     "surnoms": [],
+    "postes": [
+      "adc",
+      "mid"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5766,8 +8117,14 @@
         "projection"
       ],
       "projectile": true,
-      "visuel": "A pack of explosives on the ground, then it blows.",
-      "conseil": "Knocks you back."
+      "visuel": {
+        "en": "A pack of explosives on the ground, then it blows.",
+        "fr": "Un paquet d'explosifs posé au sol, puis il saute."
+      },
+      "conseil": {
+        "en": "Knocks you back.",
+        "fr": "Te repousse."
+      }
     },
     "profil": {
       "role": "mage",
@@ -5779,7 +8136,11 @@
           "sort": "W",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5788,6 +8149,9 @@
     "nom": "Zilean",
     "surnoms": [
       "zil"
+    ],
+    "postes": [
+      "support"
     ],
     "degats": "AP",
     "style": "protection",
@@ -5804,22 +8168,37 @@
         "stun"
       ],
       "projectile": true,
-      "visuel": "A clock bomb stuck to the ground or to someone. Two means a stun.",
-      "conseil": "A double bomb stuns. His R revives."
+      "visuel": {
+        "en": "A clock bomb stuck to the ground or to someone. Two means a stun.",
+        "fr": "Une bombe-horloge collée au sol ou à quelqu'un. Deux = stun."
+      },
+      "conseil": {
+        "en": "A double bomb stuns. His R revives.",
+        "fr": "Double bombe qui stun. R ressuscite."
+      }
     },
     "profil": {
       "role": "support",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Ionian",
+        "ferme": true
+      }
     }
   },
   {
     "id": "Zoe",
     "key": 142,
     "nom": "Zoe",
+    "nomFr": "Zoé",
     "surnoms": [],
+    "postes": [
+      "mid",
+      "support"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5834,8 +8213,14 @@
         "sommeil"
       ],
       "projectile": true,
-      "visuel": "A bubble in a line that stays on the ground if it misses.",
-      "conseil": "The bubble puts you to sleep."
+      "visuel": {
+        "en": "A bubble in a line that stays on the ground if it misses.",
+        "fr": "Une bulle en ligne, qui reste au sol si elle rate."
+      },
+      "conseil": {
+        "en": "The bubble puts you to sleep.",
+        "fr": "Bulle qui endort."
+      }
     },
     "profil": {
       "role": "mage",
@@ -5847,7 +8232,11 @@
           "sort": "R",
           "type": "dash"
         }
-      ]
+      ],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   },
   {
@@ -5855,6 +8244,10 @@
     "key": 143,
     "nom": "Zyra",
     "surnoms": [],
+    "postes": [
+      "support",
+      "jungle"
+    ],
     "degats": "AP",
     "focus": 5,
     "menace": {
@@ -5863,7 +8256,10 @@
         "E",
         "R"
       ],
-      "libelle": "E & R",
+      "libelle": {
+        "en": "E & R",
+        "fr": "E et R"
+      },
       "forme": "ligne",
       "couleur": "vert",
       "effets": [
@@ -5871,15 +8267,25 @@
         "root"
       ],
       "projectile": true,
-      "visuel": "Roots in a line. R: thorns in a circle, then they lift you.",
-      "conseil": "Root, then knock-up."
+      "visuel": {
+        "en": "Roots in a line. R: thorns in a circle, then they lift you.",
+        "fr": "Des racines en ligne. R : des ronces en cercle, puis elles te soulèvent."
+      },
+      "conseil": {
+        "en": "Root, then knock-up.",
+        "fr": "Root, puis projection."
+      }
     },
     "profil": {
       "role": "mage",
       "portee": "distance",
       "attaque": "sorts",
       "degats": "AP",
-      "esquives": []
+      "esquives": [],
+      "bottes": {
+        "nom": "Sorcerer's",
+        "ferme": true
+      }
     }
   }
 ]
