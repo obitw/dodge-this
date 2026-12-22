@@ -1,0 +1,48 @@
+name: Veille hebdomadaire
+
+on:
+  schedule:
+    - cron: '17 6 * * 1' # chaque lundi matin
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Comparer la base et tester les vidéos
+        id: tests
+        run: |
+          # Code 2 : il y a des écarts. Tout autre code : le script a planté.
+          ecart=non
+          {
+            echo '## Champions et sorts'
+            node scripts/check-data.mjs || { [ $? = 2 ] && ecart=oui || exit 1; }
+            echo
+            echo '## Vidéos'
+            node scripts/check-videos.mjs > videos.txt || { [ $? = 2 ] && ecart=oui || exit 1; }
+            sed -n '/^Sorts affichés/,$p' videos.txt
+          } > rapport.md
+          cat rapport.md | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "ecart=$ecart" >> "$GITHUB_OUTPUT"
+      - name: Ouvrir, mettre à jour ou fermer l'issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ECART: ${{ steps.tests.outputs.ecart }}
+        run: |
+          titre='Base à relire après un patch'
+          numero=$(gh issue list --state open --search "in:title \"$titre\"" --json number -q '.[0].number // empty')
+          if [ "$ECART" = oui ]; then
+            if [ -n "$numero" ]; then gh issue edit "$numero" --body-file rapport.md
+            else gh issue create --title "$titre" --body-file rapport.md; fi
+          elif [ -n "$numero" ]; then
+            gh issue close "$numero" --comment 'Tout est à jour.'
+          fi
