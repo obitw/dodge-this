@@ -6,7 +6,8 @@ import {
 import { schema } from './schema.js';
 import { traducteur } from './i18n.js';
 
-const EXEMPLE = 'Leona, Jinx, Twisted Fate, Jax, Amumu';
+// Première visite : une game classique, un champion par poste.
+const EXEMPLE = { moi: 'Jinx', foe: ['Darius', 'LeeSin', 'Ahri', 'Ezreal', 'Thresh'] };
 const $ = (id) => document.getElementById(id);
 const champMoi = $('moi');
 const champFoe = $('foe');
@@ -26,6 +27,7 @@ let i18n = traducteur(memoire.lire('langue'));
 let ennemis = [];
 let laneChoisie; // undefined : on devine ; null : aucune ; sinon un champion
 let exemple = true;
+let moiExemple = false; // vrai tant que « Mon champion » est celui de l'exemple
 
 function el(balise, props = {}, ...enfants) {
   const e = Object.assign(document.createElement(balise), props);
@@ -216,6 +218,7 @@ function cacherSuggestions() {
 function choisirMoi(champion) {
   if (champion !== moi) laneChoisie = undefined;
   moi = champion;
+  moiExemple = false;
   champMoi.value = i18n.nom(champion);
   memoire.ecrire('champion', champion.id);
   afficherFond();
@@ -236,7 +239,10 @@ function surEntree(e, valider) {
   valider(Boolean(premier));
 }
 
-champMoi.addEventListener('focus', () => champMoi.select());
+champMoi.addEventListener('focus', () => {
+  if (moiExemple) champMoi.value = '';
+  else champMoi.select();
+});
 champMoi.addEventListener('input', () => suggestions(champMoi));
 champMoi.addEventListener('blur', () => { validerMoi(); cacherSuggestions(); });
 champMoi.addEventListener('keydown', (e) => surEntree(e, () => champFoe.focus()));
@@ -246,6 +252,12 @@ champFoe.addEventListener('focus', () => {
   if (!exemple) return;
   exemple = false;
   champFoe.value = '';
+  if (moiExemple) { // ne pas donner les conseils de Jinx à quelqu'un d'autre
+    moiExemple = false;
+    moi = undefined;
+    champMoi.value = '';
+    afficherFond();
+  }
   afficherMaintenant();
 });
 champFoe.addEventListener('input', () => { suggestions(champFoe); afficherBientot(); });
@@ -260,7 +272,11 @@ champFoe.addEventListener('keydown', (e) => surEntree(e, (choisi) => {
 const partages = (new URLSearchParams(location.search).get('vs') ?? '')
   .split(',').map(parId).filter(Boolean).slice(0, 5);
 if (partages.length) exemple = false;
-champFoe.value = partages.length ? partages.map(i18n.nom).join(', ') : EXEMPLE;
+else if (!moi) {
+  moi = parId(EXEMPLE.moi);
+  moiExemple = true;
+}
+champFoe.value = (partages.length ? partages : EXEMPLE.foe.map(parId)).map(i18n.nom).join(', ');
 appliquerLangue();
 afficherFond();
 afficher();
