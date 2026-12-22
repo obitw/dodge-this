@@ -36,6 +36,14 @@ for (const o of officiels) {
   if (!c) { ecarts.push(`**${o.name}** manque dans la base (id \`${o.id}\`, key ${o.key}).`); continue; }
   if (c.key !== Number(o.key)) ecarts.push(`**${o.name}** : key ${c.key} dans la base, ${o.key} chez Riot.`);
   if (c.nom !== o.name) ecarts.push(`**${c.nom}** s'appelle maintenant « ${o.name} ».`);
+  for (const m of [c.menace, c.menace.sansAutos]) {
+    if (!m?.recharge) continue;
+    const durees = o.spells['QWER'.indexOf(m.sorts[0])].cooldown;
+    const [debut, fin = debut] = m.recharge;
+    if (debut !== durees[0] || fin !== durees.at(-1)) {
+      ecarts.push(`**${o.name}** : recharge du ${m.sorts[0]} ${m.recharge.join(' → ')} s dans la base, ${durees.join('/')} s chez Riot.`);
+    }
+  }
   // Seuls les sorts cités par la base nous intéressent.
   const cites = new Set([c.menace, c.menace.sansAutos].filter(Boolean).flatMap((m) => m.sorts)
     .concat(c.profil.esquives.flatMap((e) => e.sort.split('+'))));

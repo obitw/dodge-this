@@ -30,14 +30,14 @@ Tout est dans [`data/champions.json`](data/champions.json), un objet par champio
 - `surnoms` : les noms acceptés dans la recherche ;
 - `postes` : ses postes habituels, le principal en premier ;
 - `degats`, `style` (`engage` ou `protection`), `focus` (0 à 5) : ce qu'il est quand il est **en face** ;
-- `menace` : son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`). `niveau` va de 0 à 4, `sorts` commence par la touche montrée en vidéo, `forme` vaut `ligne`, `zone`, `cible`, `saut` ou `autour`, et `action` remplace l'action automatique. `effet` (ou `raison`, un texte libre) dit ce que le sort te fait ;
+- `menace` : son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`). `niveau` va de 0 à 4, `sorts` commence par la touche montrée en vidéo, `forme` vaut `ligne`, `zone`, `cible`, `saut` ou `autour`, et `raison` dit ce que le sort te fait, `recharge` donne ses secondes au premier et au dernier niveau (absent pour les sorts à charges). `action` précise l'action : `defaut` la remplace toujours, `sinon` seulement si le champion joué n'a pas de sort pour l'éviter ;
 - `profil` : ce qu'il est quand c'est **toi** qui le joues (rôle, portée, autos ou sorts, AD ou AP, sorts d'esquive, bottes habituelles).
 
 Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js).
 
 ## Après un patch
 
-Chaque lundi, GitHub Actions compare la base à Data Dragon et teste les vidéos. S'il y a un nouveau champion, un sort modifié ou une vidéo manquante, une issue s'ouvre. Relis les champions cités, corrige la base, puis lance `node scripts/check-data.mjs --maj` pour noter les sorts comme relus.
+Chaque lundi, GitHub Actions compare la base à Data Dragon et teste les vidéos. S'il y a un nouveau champion, un sort modifié, une recharge changée ou une vidéo manquante, une issue s'ouvre. Relis les champions cités, corrige la base, puis lance `node scripts/check-data.mjs --maj` pour noter les sorts comme relus.
 
 Les postes et les bottes habituelles ont été relevés sur [op.gg](https://op.gg) au patch 16.24 ; ils ne se mettent pas à jour tout seuls.
 
