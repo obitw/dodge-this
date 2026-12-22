@@ -1,16 +1,59 @@
+<div align="center">
+
+<img src="icons/icon.svg" alt="" width="110">
+
 # Dodge This
 
-Pendant l'écran de chargement de League of Legends, tape ton champion et les 5 d'en face. En moins de 5 secondes, tu sais quels sorts surveiller, qui viser, quelles bottes prendre et si la partie s'annonce difficile pour toi. Le site est en anglais, avec un bouton pour passer en français.
+**Pendant l'écran de chargement de League of Legends, vois en 5 secondes quels sorts éviter et comment.**
 
-**Le site : https://obitw.github.io/dodge-this/**
+[![Tests et déploiement](https://img.shields.io/github/actions/workflow/status/obitw/dodge-this/site.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/obitw/dodge-this/actions/workflows/site.yml)
+[![Veille hebdomadaire](https://img.shields.io/github/actions/workflow/status/obitw/dodge-this/veille.yml?branch=main&label=veille&logo=githubactions&logoColor=white)](https://github.com/obitw/dodge-this/actions/workflows/veille.yml)
+[![Patch](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fobitw%2Fdodge-this%2Fmain%2Fdata%2Fempreintes.json&query=%24.version&label=patch&color=C89B3C&logo=leagueoflegends&logoColor=white)](data/empreintes.json)
+[![Licence : MIT](https://img.shields.io/badge/licence-MIT-3DA639?logo=opensourceinitiative&logoColor=white)](LICENSE)
+![JavaScript](https://img.shields.io/badge/JavaScript-sans%20framework-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+![Node 22](https://img.shields.io/badge/tests-Node%2022-5FA04E?logo=nodedotjs&logoColor=white)
+![Data Dragon](https://img.shields.io/badge/Riot-Data%20Dragon-D32936?logo=riotgames&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white)
+![Langues : FR · EN](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN-informational)
+[![Dernier commit](https://img.shields.io/github/last-commit/obitw/dodge-this?label=dernier%20commit)](https://github.com/obitw/dodge-this/commits/main)
 
-![Trois cartes avec le sort à surveiller et l'action à faire, puis le focus, les bottes et la difficulté](docs/capture.png)
+[![Ouvrir le site](https://img.shields.io/badge/⚔️%20Ouvrir%20le%20site-FF5D43?style=for-the-badge)](https://obitw.github.io/dodge-this/)
 
-Sur le site, chaque carte montre la vidéo du sort en boucle. La capture montre le schéma affiché quand une vidéo manque : ce dépôt n'héberge aucune image ni vidéo de Riot, seulement des liens.
+[Aperçu](#aperçu) · [Ce que ça fait](#ce-que-ça-fait) · [Lancer en local](#lancer-en-local) · [Corriger un champion](#corriger-un-champion) · [Après un patch](#après-un-patch)
 
-La difficulté (de 1 à 5) est une estimation : le danger des sorts d'en face pour ton champion, plus les gros sorts que son kit ne peut pas éviter. Ton adversaire de lane compte double : le site le devine, et tu peux en choisir un autre. Ce n'est pas un taux de victoire.
+</div>
 
-« Copy link » copie un lien avec l'équipe d'en face déjà remplie, à envoyer à tes potes. Le site s'installe aussi comme une app depuis le menu du navigateur.
+Tape ton champion et les 5 d'en face. Le site te montre les trois sorts les plus dangereux **pour toi**, quoi faire contre chacun et pourquoi. Il fonctionne avec tous les champions, en anglais ou en français, sur ordinateur et sur téléphone.
+
+## Aperçu
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/capture.png" alt="Jinx contre Darius, Lee Sin, Ahri, Ezreal et Thresh : trois cartes avec le sort, l'action et la raison, puis le focus, les bottes et la difficulté" width="640"><br>Sur ordinateur</td>
+    <td align="center"><img src="docs/capture-mobile.png" alt="La même partie sur téléphone, les cartes l'une sous l'autre" width="190"><br>Sur téléphone</td>
+  </tr>
+</table>
+
+<sub>Sur le site, chaque carte montre <b>la vidéo du sort en boucle</b> à la place du schéma. Ce dépôt n'héberge aucune image ni vidéo de Riot, seulement des liens.</sub>
+
+## Ce que ça fait
+
+| | |
+| --- | --- |
+| 🎬 **Trois sorts à surveiller** | En vidéo, le plus dangereux en rouge à gauche |
+| 🏃 **Quoi faire** | Une action en 2 à 4 mots : « Derrière tes sbires », « Garde ton Q » |
+| 💡 **Pourquoi** | Ce que le sort te fait, et ce que ton champion peut y faire |
+| ⏱️ **Recharge** | Combien de temps tu es tranquille une fois le sort parti |
+| 🎯 **Focus** | Qui viser, qui engager ou qui protéger, selon ton rôle |
+| 👢 **Bottes** | Celles de ton champion, sauf si l'équipe d'en face impose autre chose |
+| 📈 **Difficulté** | De « Très facile » à « Très difficile », avec ton adversaire de lane compté double |
+| 🔗 **Lien à partager** | L'équipe d'en face déjà remplie, chacun met son champion |
+| 📱 **Installable** | Comme une app, depuis le menu du navigateur |
+
+> [!NOTE]
+> Le danger et la difficulté sont des estimations à partir des sorts, pas des taux de victoire.
 
 ## Lancer en local
 
@@ -27,11 +70,27 @@ node scripts/check-data.mjs   # compare la base à la dernière version de Data 
 
 Tout est dans [`data/champions.json`](data/champions.json), un objet par champion :
 
-- `surnoms` : les noms acceptés dans la recherche ;
-- `postes` : ses postes habituels, le principal en premier ;
-- `degats`, `style` (`engage` ou `protection`), `focus` (0 à 5) : ce qu'il est quand il est **en face** ;
-- `menace` : son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`). `niveau` va de 0 à 4, `sorts` commence par la touche montrée en vidéo, `forme` vaut `ligne`, `zone`, `cible`, `saut` ou `autour`, et `raison` dit ce que le sort te fait, `recharge` donne ses secondes au premier et au dernier niveau (absent pour les sorts à charges). `action` précise l'action : `defaut` la remplace toujours, `sinon` seulement si le champion joué n'a pas de sort pour l'éviter ;
-- `profil` : ce qu'il est quand c'est **toi** qui le joues (rôle, portée, autos ou sorts, AD ou AP, sorts d'esquive, bottes habituelles).
+| Champ | Ce qu'il contient |
+| --- | --- |
+| `surnoms` | Les noms acceptés dans la recherche |
+| `postes` | Ses postes habituels, le principal en premier |
+| `degats`, `style`, `focus` | Ce qu'il est quand il est **en face** : AD, AP ou mixte, `engage` ou `protection`, intérêt à le viser de 0 à 5 |
+| `menace` | Son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`) |
+| `profil` | Ce qu'il est quand c'est **toi** qui le joues : rôle, portée, autos ou sorts, sorts d'esquive, bottes habituelles |
+
+<details>
+<summary>Le détail de <code>menace</code></summary>
+
+| Champ | Ce qu'il contient |
+| --- | --- |
+| `niveau` | Le danger, de 0 à 4 |
+| `sorts` | Les touches, en commençant par celle montrée en vidéo |
+| `forme` | `ligne`, `zone`, `cible`, `saut` ou `autour` |
+| `raison` | Ce que le sort te fait |
+| `recharge` | Ses secondes au premier et au dernier niveau (absent pour les passifs et les sorts à charges) |
+| `action` | `defaut` remplace toujours l'action automatique, `sinon` seulement si le champion joué n'a pas de sort pour l'éviter |
+
+</details>
 
 Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js).
 
@@ -45,4 +104,7 @@ Les postes et les bottes habituelles ont été relevés sur [op.gg](https://op.g
 
 Code sous licence [MIT](LICENSE).
 
-Dodge This was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+## Mentions légales
+
+> [!NOTE]
+> Dodge This was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
