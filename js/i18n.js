@@ -22,7 +22,7 @@ const BOTTES_FR = {
 const TEXTES = {
   en: {
     moi: 'My champion', foe: 'Enemy team', bottes: 'Boots', difficulte: 'Difficulty',
-    lane: 'Your lane', copier: 'Copy link', copie: 'Copied!',
+    lane: 'Your lane opponent:', laneAide: '(click to change)', copier: 'Copy link', copie: 'Copied!',
     langue: 'Français', passif: 'Passive', voir: 'See the spell',
     choisir: 'Pick yours',
     aideMoi: 'Pick your champion to get tips made for you.',
@@ -57,7 +57,7 @@ const TEXTES = {
   },
   fr: {
     moi: 'Mon champion', foe: 'En face', bottes: 'Bottes', difficulte: 'Difficulté',
-    lane: 'Ta lane', copier: 'Copier le lien', copie: 'Copié !',
+    lane: 'Ton adversaire de lane :', laneAide: '(clique pour changer)', copier: 'Copier le lien', copie: 'Copié !',
     langue: 'English', passif: 'Passif', voir: 'Voir le sort',
     choisir: 'Choisis le tien',
     aideMoi: 'Choisis ton champion pour des conseils adaptés.',
