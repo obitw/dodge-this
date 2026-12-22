@@ -1,6 +1,8 @@
 import { creerRecherche } from './search.js';
 import { briefing } from './rules.js';
-import { sourcesVideo, pageChampion } from './videos.js';
+import {
+  sourcesVideo, pageChampion, imageFond, imagePortrait, imageBottes,
+} from './videos.js';
 import { schema } from './schema.js';
 
 const CLE = 'dodge-this:champion';
@@ -36,7 +38,7 @@ function creerCarte(champion, sort) {
   const touche = sort.sorts[0];
   const media = el('div', { className: 'm' });
   media.innerHTML = schema(sort);
-  const page = lien(pageChampion(champion), 'Voir le sort');
+  const page = lien(pageChampion(champion), 'See the spell');
   page.hidden = true;
 
   const video = el('video', { autoplay: true, muted: true, loop: true, playsInline: true, preload: 'auto' });
@@ -46,7 +48,7 @@ function creerCarte(champion, sort) {
   sources.at(-1).addEventListener('error', () => { video.remove(); page.hidden = false; });
   video.append(...sources);
 
-  media.append(video, el('i', { textContent: touche === 'P' ? 'Passif' : touche }), page);
+  media.append(video, el('i', { textContent: touche === 'P' ? 'Passive' : touche }), page);
   const action = el('b');
   const carte = el('section', { className: 't' }, media,
     el('div', { className: 'x' }, el('span', { textContent: champion.nom }), action));
@@ -73,13 +75,38 @@ function afficherCartes(liste) {
   }
 }
 
+/** Change une image seulement si besoin, et la cache si elle ne charge pas. */
+function image(img, src) {
+  if (img.getAttribute('src') === src) return;
+  img.hidden = false;
+  img.src = src;
+}
+for (const id of ['focus-img', 'bottes-img']) {
+  $(id).addEventListener('error', () => { $(id).hidden = true; });
+}
+function afficherFond() {
+  $('fond').style.backgroundImage = moi ? `url("${imageFond(moi)}")` : '';
+}
+
+const enListe = new Intl.ListFormat('en');
+function raison({ difficulte, menaces }) {
+  const dangers = enListe.format(menaces.slice(0, 3).map((m) => m.champion.nom));
+  const sorts = difficulte.sansReponse.map((c) => {
+    const { sort } = menaces.find((m) => m.champion === c);
+    return `${c.nom} ${sort.sorts[0] === 'P' ? 'passive' : sort.sorts[0]}`;
+  });
+  return `Main dangers for ${moi.nom}: ${dangers}. ${sorts.length
+    ? `Nothing in your kit reliably avoids ${enListe.format(sorts)}. ` : ''
+  }This is an estimate based on champion kits, not on win rates.`;
+}
+
 function afficher() {
   const { trouves, inconnus } = recherche.analyser(champFoe.value);
   const aides = [];
-  if (!moi) aides.push('Choisis ton champion pour des conseils adaptés.');
-  if (exemple) aides.push("Exemple : clique dans « En face » pour mettre ta game.");
-  else if (inconnus.length) aides.push(`Pas reconnu : ${inconnus.join(', ')}`);
-  else if (trouves.length && trouves.length < 5) aides.push(`${trouves.length} sur 5`);
+  if (!moi) aides.push('Pick your champion to get tips made for you.');
+  if (exemple) aides.push('This is an example: click “Enemy team” to enter your game.');
+  else if (inconnus.length) aides.push(`Not recognized: ${inconnus.join(', ')}`);
+  else if (trouves.length && trouves.length < 5) aides.push(`${trouves.length} of 5`);
   $('msg').textContent = aides.join(' ');
 
   const b = briefing(trouves, moi);
@@ -89,11 +116,17 @@ function afficher() {
   $('focus-titre').textContent = b.focus.titre;
   $('focus').textContent = b.focus.texte;
   $('bottes').textContent = b.bottes.nom;
+  image($('focus-img'), imagePortrait(b.focus.cible));
+  image($('bottes-img'), imageBottes(b.bottes.nom));
+  $('difficulte').textContent = b.difficulte?.nom ?? 'Pick yours';
+  $('jauge').dataset.niveau = b.difficulte?.niveau ?? 0;
   $('details').replaceChildren(
     ...b.menaces.map(({ champion, sort, action }) => el('p', {},
-      el('strong', { textContent: `${champion.nom}, ${sort.libelle} : ${action}.` }),
-      ` ${sort.visuel} ${sort.conseil} `, lien(pageChampion(champion), 'Ses sorts'))),
-    el('p', {}, el('strong', { textContent: `${b.bottes.nom}.` }), ` ${b.bottes.raison}`),
+      el('strong', { textContent: `${champion.nom}, ${sort.libelle}: ${action}.` }),
+      ` ${sort.visuel} ${sort.conseil} `, lien(pageChampion(champion), 'All spells'))),
+    el('p', {}, el('strong', { textContent: `Boots: ${b.bottes.nom}.` }), ` ${b.bottes.raison}`),
+    ...(b.difficulte ? [el('p', {},
+      el('strong', { textContent: `Difficulty: ${b.difficulte.nom}.` }), ` ${raison(b)}`)] : []),
   );
 }
 
@@ -137,6 +170,7 @@ function choisirMoi(champion) {
   moi = champion;
   champMoi.value = champion.nom;
   memoire.ecrire(champion.id);
+  afficherFond();
   afficherMaintenant();
 }
 /** Lit « Mon champion » ; si la saisie est illisible, revient au précédent. */
@@ -180,4 +214,5 @@ champFoe.addEventListener('keydown', (e) => surEntree(e, (choisi) => {
 
 champMoi.value = moi?.nom ?? '';
 champFoe.value = EXEMPLE;
+afficherFond();
 afficher();

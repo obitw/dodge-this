@@ -1,41 +1,44 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dodge This</title>
-<meta name="description" content="Pendant l'écran de chargement de League of Legends : les 3 sorts à surveiller en face, qui viser et quelles bottes prendre.">
+<meta name="description" content="For the League of Legends loading screen: the 3 enemy spells to watch, who to focus, which boots to buy and how hard the game looks.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23ff6a4d'/%3E%3Cpath d='M4 12L11 5M6 4h6v6' stroke='%231f0a05' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://lol.dyn.riotcdn.net">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
+<link rel="preconnect" href="https://ddragon.leagueoflegends.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Barlow:wght@400;600&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
+<div id="fond" aria-hidden="true"></div>
 <main>
-  <h1 class="sr">Dodge This</h1>
-  <div class="bar">
-    <label class="moi">Mon champion
+  <header>
+    <h1>Dodge <em>This</em></h1>
+    <label class="moi">My champion
       <input id="moi" placeholder="yi, jinx, ahri…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next">
     </label>
-    <label class="foe">En face
+    <label class="foe">Enemy team
       <input id="foe" placeholder="leona jinx tf jax amumu" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
     </label>
-  </div>
+  </header>
   <div class="aide">
     <p id="msg" role="status"></p>
     <div id="sug" hidden></div>
   </div>
   <div id="sortie" hidden>
     <div id="cartes" aria-live="polite"></div>
-    <div class="two">
-      <div><span id="focus-titre">Focus</span> <b id="focus"></b></div>
-      <div>Bottes <b id="bottes"></b></div>
+    <div class="ligne">
+      <div class="tuile focus"><span id="focus-titre">Focus</span><b id="focus"></b><img id="focus-img" alt=""></div>
+      <div class="tuile bottes"><span>Boots</span><b id="bottes"></b><img id="bottes-img" alt=""></div>
+      <div class="tuile diff"><span>Difficulty</span><b id="difficulte"></b><div id="jauge" data-niveau="0" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
     </div>
-    <details><summary>Plus de détails</summary><div id="details"></div></details>
+    <details><summary>More details</summary><div id="details"></div></details>
   </div>
-  <noscript><p>Ce site a besoin de JavaScript.</p></noscript>
+  <noscript><p>This site needs JavaScript.</p></noscript>
 </main>
-<footer lang="en">Dodge This was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</footer>
+<footer>Dodge This was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</footer>
 </body>
 </html>
