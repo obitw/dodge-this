@@ -31,12 +31,12 @@ Tape ton champion et les 5 d'en face. Le site te montre les trois sorts les plus
 
 <table>
   <tr>
-    <td align="center"><img src="docs/capture.png" alt="Jinx contre Darius, Lee Sin, Ahri, Ezreal et Thresh : trois cartes avec le sort, l'action et la raison, puis le focus, les bottes et la difficulté" width="640"><br>Sur ordinateur</td>
-    <td align="center"><img src="docs/capture-mobile.png" alt="La même partie sur téléphone, les cartes l'une sous l'autre" width="190"><br>Sur téléphone</td>
+    <td align="center"><img src="docs/capture.jpg" alt="Jinx contre Darius, Lee Sin, Ahri, Ezreal et Thresh : trois cartes avec le sort, l'action et la raison, puis le focus, les bottes et la difficulté" width="640"><br>Sur ordinateur</td>
+    <td align="center"><img src="docs/capture-mobile.jpg" alt="La même partie sur téléphone, les cartes l'une sous l'autre" width="190"><br>Sur téléphone</td>
   </tr>
 </table>
 
-<sub>Sur le site, chaque carte montre <b>la vidéo du sort en boucle</b> à la place du schéma. Ce dépôt n'héberge aucune image ni vidéo de Riot, seulement des liens.</sub>
+<sub>Sur le site, la vidéo de chaque sort tourne en boucle. À part ces deux captures, ce dépôt n'héberge aucune image ni vidéo de Riot, seulement des liens.</sub>
 
 ## Ce que ça fait
 
