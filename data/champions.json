@@ -1,0 +1,5866 @@
+[
+  {
+    "id": "Aatrox",
+    "key": 266,
+    "nom": "Aatrox",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "attraction"
+      ],
+      "projectile": true,
+      "visuel": "Chaîne rouge qui sort du sol et t'accroche au centre d'un cercle.",
+      "conseil": "Te ramène au centre : sors vite de la zone."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Ahri",
+    "key": 103,
+    "nom": "Ahri",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "charme"
+      ],
+      "projectile": true,
+      "visuel": "Un cœur rose qui vole droit vers toi.",
+      "conseil": "Charme : esquive-le ou attends qu'il parte."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Akali",
+    "key": 84,
+    "nom": "Akali",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "gris",
+      "effets": [],
+      "visuel": "Un grand anneau de fumée autour d'elle.",
+      "conseil": "Invisible dans sa fumée : attends la fin."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Akshan",
+    "key": 166,
+    "nom": "Akshan",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "orange",
+      "effets": [],
+      "visuel": "Il tire un crochet dans un mur et se balance.",
+      "conseil": "S'échappe au grappin."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Alistar",
+    "key": 12,
+    "nom": "Alistar",
+    "surnoms": [
+      "ali"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "W"
+      ],
+      "libelle": "Q et W",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il frappe le sol des poings, puis fonce tête baissée.",
+      "conseil": "Te projette puis te repousse."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Ambessa",
+    "key": 799,
+    "nom": "Ambessa",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "stun",
+        "suppression"
+      ],
+      "visuel": "Longue ligne devant elle, puis elle apparaît sur toi.",
+      "conseil": "T'attrape et te stun."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "P",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Amumu",
+    "key": 32,
+    "nom": "Amumu",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "ligne",
+      "couleur": "gris",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une bande de momie lancée tout droit. R : bandelettes partout autour de lui.",
+      "conseil": "Deux Q qui stun, puis R de zone."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Anivia",
+    "key": 34,
+    "nom": "Anivia",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une grosse boule de glace lente.",
+      "conseil": "Stun. Elle renaît en œuf : finis l'œuf."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Annie",
+    "key": 1,
+    "nom": "Annie",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "P"
+      ],
+      "libelle": "Stun passif",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un tourbillon blanc autour d'elle = stun prêt. R : un ours en feu tombe.",
+      "conseil": "Après 4 sorts, le suivant stun : souvent son R."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Aphelios",
+    "key": 523,
+    "nom": "Aphelios",
+    "surnoms": [
+      "aphe"
+    ],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [],
+      "projectile": true,
+      "visuel": "Une lune lancée devant lui qui explose.",
+      "conseil": "Gros dégâts de zone, effet selon son arme (avec la violette : gros slow, puis root possible)."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Ashe",
+    "key": 22,
+    "nom": "Ashe",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une énorme flèche de glace qui traverse la map.",
+      "conseil": "Flèche qui stun de loin."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "AurelionSol",
+    "key": 136,
+    "nom": "Aurelion Sol",
+    "surnoms": [
+      "asol"
+    ],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un grand cercle au sol, puis une étoile tombe.",
+      "conseil": "Stun ou projection de zone."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Aurora",
+    "key": 893,
+    "nom": "Aurora",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "ralentissement"
+      ],
+      "visuel": "Un grand dôme s'ouvre autour d'elle.",
+      "conseil": "Zone qui te ralentit : elle se téléporte d'un bord à l'autre."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Azir",
+    "key": 268,
+    "nom": "Azir",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Un mur de soldats dorés qui avance vers toi.",
+      "conseil": "Mur qui te repousse."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Bard",
+    "key": 432,
+    "nom": "Bard",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "stun",
+        "stase"
+      ],
+      "projectile": true,
+      "visuel": "Un trait doré. R : un cercle, puis tout devient une statue d'or.",
+      "conseil": "Stun contre un mur, stase de zone."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Belveth",
+    "key": 200,
+    "nom": "Bel'Veth",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Sa queue claque au sol en ligne devant elle.",
+      "conseil": "Te projette."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Blitzcrank",
+    "key": 53,
+    "nom": "Blitzcrank",
+    "surnoms": [
+      "blitz"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "attraction"
+      ],
+      "projectile": true,
+      "visuel": "Son poing part tout droit au bout d'un bras.",
+      "conseil": "Grappin : reste derrière les sbires."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Brand",
+    "key": 63,
+    "nom": "Brand",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une boule de feu en ligne. Dangereux si tu es en flammes.",
+      "conseil": "Stun si tu brûles déjà."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Braum",
+    "key": 201,
+    "nom": "Braum",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "P",
+        "R"
+      ],
+      "libelle": "Passif et R",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "parAuto": true,
+      "visuel": "Des marques de glace sur toi : à 4, tu es stun.",
+      "conseil": "Stun au 4e coup, R de zone.",
+      "action": {
+        "defaut": "Évite ses coups"
+      }
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "parade",
+          "contre": "projectiles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Briar",
+    "key": 233,
+    "nom": "Briar",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "cible",
+      "couleur": "rouge",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Elle bondit sur toi avec un éclat rouge.",
+      "conseil": "Stun ciblé. Fonce sans pouvoir s'arrêter."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Caitlyn",
+    "key": 51,
+    "nom": "Caitlyn",
+    "surnoms": [
+      "cait"
+    ],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "jaune",
+      "effets": [
+        "root"
+      ],
+      "visuel": "Un piège à mâchoires posé au sol.",
+      "conseil": "Pièges qui root."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Camille",
+    "key": 164,
+    "nom": "Camille",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "bleu",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "visuel": "Elle s'accroche à un mur, puis fonce sur toi. R : une cage hexagonale.",
+      "conseil": "Te projette et te stun en sortant du mur. Son R t'enferme."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Cassiopeia",
+    "key": 69,
+    "nom": "Cassiopeia",
+    "surnoms": [
+      "cass"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "vert",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Elle se dresse et ses yeux envoient un cône vert.",
+      "conseil": "Stun si tu la regardes : tourne-toi.",
+      "action": {
+        "defaut": "Tourne le dos"
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Chogath",
+    "key": 31,
+    "nom": "Cho'Gath",
+    "surnoms": [
+      "cho"
+    ],
+    "degats": "AP",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "W"
+      ],
+      "libelle": "Q et W",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "projection",
+        "silence"
+      ],
+      "visuel": "Le sol se fissure en cercle, puis des pics sortent.",
+      "conseil": "Te projette, puis silence."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Corki",
+    "key": 42,
+    "nom": "Corki",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "saut",
+      "couleur": "jaune",
+      "effets": [],
+      "visuel": "Son engin file tout droit en laissant du feu.",
+      "conseil": "S'échappe."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Darius",
+    "key": 122,
+    "nom": "Darius",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "attraction"
+      ],
+      "visuel": "Il tire sa hache vers lui en cône.",
+      "conseil": "T'attire. Fuis les longs combats."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Diana",
+    "key": 131,
+    "nom": "Diana",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "attraction"
+      ],
+      "visuel": "Un cercle de lune autour d'elle attire tout le monde.",
+      "conseil": "Attire tout le monde sur elle."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "DrMundo",
+    "key": 36,
+    "nom": "Dr. Mundo",
+    "surnoms": [
+      "mundo"
+    ],
+    "degats": "AD",
+    "focus": 0,
+    "menace": {
+      "niveau": 0,
+      "sorts": [
+        "P"
+      ],
+      "libelle": "Passif",
+      "forme": "autour",
+      "couleur": "violet",
+      "effets": [],
+      "visuel": "Une bonbonne violette tombe quand il bloque un CC.",
+      "conseil": "Ignore le premier CC, très tanky : garde-le pour la fin.",
+      "action": {
+        "defaut": "Tape-le en dernier"
+      }
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "P",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Draven",
+    "key": 119,
+    "nom": "Draven",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Deux haches côte à côte lancées en ligne large.",
+      "conseil": "Te pousse et interrompt."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Ekko",
+    "key": 245,
+    "nom": "Ekko",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Une grande sphère bleutée apparaît au sol.",
+      "conseil": "Zone qui stun : sors-en. Son R le soigne."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Elise",
+    "key": 60,
+    "nom": "Elise",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "blanc",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une boule de toile blanche en ligne, en forme humaine seulement.",
+      "conseil": "Cocon qui stun."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Evelynn",
+    "key": 28,
+    "nom": "Evelynn",
+    "surnoms": [
+      "eve"
+    ],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "rose",
+      "effets": [
+        "charme"
+      ],
+      "visuel": "Un cœur au-dessus de ta tête : il se remplit, puis charme.",
+      "conseil": "Charme après la marque : éloigne-toi.",
+      "action": {
+        "defaut": "Éloigne-toi vite"
+      }
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Ezreal",
+    "key": 81,
+    "nom": "Ezreal",
+    "surnoms": [
+      "ez"
+    ],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "jaune",
+      "effets": [],
+      "projectile": true,
+      "visuel": "Flash doré : il se téléporte tout près.",
+      "conseil": "Se téléporte tout près : attends-le avant d'aller sur lui."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Fiddlesticks",
+    "key": 9,
+    "nom": "Fiddlesticks",
+    "surnoms": [
+      "fiddle"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [
+        "peur"
+      ],
+      "projectile": true,
+      "visuel": "Tu fuis tout seul. R : des corbeaux tournent autour de lui.",
+      "conseil": "Peur ciblée, R en sortant de l'ombre."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Fiora",
+    "key": 114,
+    "nom": "Fiora",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "autour",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Elle se fige lame levée, puis pique devant elle.",
+      "conseil": "Pare tout un court instant, sorts compris. Si elle pare un CC, elle te stun.",
+      "action": {
+        "defaut": "Attends sa parade",
+        "autos": "Arrête de taper"
+      },
+      "antiAutos": 1
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "tout"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Fizz",
+    "key": 105,
+    "nom": "Fizz",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "bleu",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il saute sur son trident. R : un poisson au sol, puis un requin.",
+      "conseil": "Intouchable. Son R te projette."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Galio",
+    "key": 3,
+    "nom": "Galio",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 1,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W",
+        "R"
+      ],
+      "libelle": "W et R",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [
+        "projection",
+        "provocation"
+      ],
+      "visuel": "Il croise les bras avec un bouclier. R : un cercle annonce où il tombe.",
+      "conseil": "Provocation, puis projection."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Gangplank",
+    "key": 41,
+    "nom": "Gangplank",
+    "surnoms": [
+      "gp"
+    ],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "ralentissement"
+      ],
+      "visuel": "Des barils de poudre reliés entre eux au sol.",
+      "conseil": "Barils : ne reste pas à côté."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Garen",
+    "key": 86,
+    "nom": "Garen",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "autour",
+      "couleur": "jaune",
+      "effets": [
+        "silence"
+      ],
+      "parAuto": true,
+      "visuel": "Son épée brille et il court vers toi.",
+      "conseil": "Silence : tu ne peux plus lancer de sorts. Son R exécute."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Gnar",
+    "key": 150,
+    "nom": "Gnar",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Il est devenu un gros monstre : il te jette vers le mur.",
+      "conseil": "En Mega, stun contre un mur.",
+      "action": {
+        "defaut": "Loin des murs"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Gragas",
+    "key": 79,
+    "nom": "Gragas",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "saut",
+      "couleur": "orange",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "visuel": "Il charge ventre en avant. R : un gros baril est lancé.",
+      "conseil": "Stun, puis te repousse."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Graves",
+    "key": 104,
+    "nom": "Graves",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "gris",
+      "effets": [
+        "ralentissement"
+      ],
+      "projectile": true,
+      "visuel": "Un nuage de fumée noire.",
+      "conseil": "Fumée qui coupe la vision."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Gwen",
+    "key": 887,
+    "nom": "Gwen",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "blanc",
+      "effets": [],
+      "visuel": "Un cercle de brume claire autour d'elle.",
+      "conseil": "Intouchable de l'extérieur : entre dans la brume.",
+      "action": {
+        "defaut": "Attends la fin",
+        "melee": "Entre dedans"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Hecarim",
+    "key": 120,
+    "nom": "Hecarim",
+    "surnoms": [
+      "hec"
+    ],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "vert",
+      "effets": [
+        "peur"
+      ],
+      "visuel": "Une charge de cavaliers fantômes verts.",
+      "conseil": "Charge avec peur."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Heimerdinger",
+    "key": 74,
+    "nom": "Heimerdinger",
+    "surnoms": [
+      "heimer"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une grenade ronde lancée en cloche.",
+      "conseil": "Grenade qui stun."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Hwei",
+    "key": 910,
+    "nom": "Hwei",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "root",
+        "peur"
+      ],
+      "projectile": true,
+      "visuel": "Il peint dans l'air, puis un trait ou un œil arrive sur toi.",
+      "conseil": "Peur, root ou attraction."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Illaoi",
+    "key": 420,
+    "nom": "Illaoi",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Elle plante son idole et des tentacules sortent.",
+      "conseil": "Sors de sa zone, ne te bats pas dedans."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Irelia",
+    "key": 39,
+    "nom": "Irelia",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Deux lames posées au sol qui se rejoignent.",
+      "conseil": "Stun entre les deux lames."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Ivern",
+    "key": 427,
+    "nom": "Ivern",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "vert",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une racine lancée tout droit.",
+      "conseil": "Root."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Janna",
+    "key": 40,
+    "nom": "Janna",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Une tornade qui grossit. R : un grand souffle autour d'elle.",
+      "conseil": "Te projette, te repousse."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "JarvanIV",
+    "key": 59,
+    "nom": "Jarvan IV",
+    "surnoms": [
+      "j4",
+      "jarvan"
+    ],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E",
+        "Q"
+      ],
+      "libelle": "E+Q",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Un drapeau planté, puis il fonce dessus. R : un cercle de roche.",
+      "conseil": "Te projette. Son R t'enferme."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E+Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Jax",
+    "key": 24,
+    "nom": "Jax",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "autour",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Il fait tournoyer son arme au-dessus de sa tête.",
+      "conseil": "Esquive toutes les autos, puis stun autour de lui : recule.",
+      "action": {
+        "defaut": "Reste loin",
+        "autos": "Recule vite"
+      },
+      "antiAutos": 1.5
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        },
+        {
+          "sort": "E",
+          "type": "parade",
+          "contre": "autos"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Jayce",
+    "key": 126,
+    "nom": "Jayce",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il a son marteau en main et te frappe d'un grand coup.",
+      "conseil": "Coup de marteau qui te repousse."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Jhin",
+    "key": 202,
+    "nom": "Jhin",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Un long rayon fin tiré de loin.",
+      "conseil": "Root si tu es déjà marqué."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "Swiftness"
+    }
+  },
+  {
+    "id": "Jinx",
+    "key": 222,
+    "nom": "Jinx",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "rouge",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Trois mâchoires rouges posées au sol.",
+      "conseil": "Pièges qui root."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "KSante",
+    "key": 897,
+    "nom": "K'Santé",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Ses armes se brisent et il te plaque à travers le mur.",
+      "conseil": "T'emporte hors du fight."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Kaisa",
+    "key": 145,
+    "nom": "Kai'Sa",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "saut",
+      "couleur": "violet",
+      "effets": [],
+      "visuel": "Elle vole d'un coup près d'une cible marquée.",
+      "conseil": "Se repositionne avec un bouclier."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Kalista",
+    "key": 429,
+    "nom": "Kalista",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Son allié disparaît près d'elle, puis fonce en ligne.",
+      "conseil": "Lance son support, qui te projette."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "P",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Karma",
+    "key": 43,
+    "nom": "Karma",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [
+        "root"
+      ],
+      "visuel": "Un lien entre elle et toi : casse-le en t'éloignant.",
+      "conseil": "Root si tu restes près d'elle.",
+      "action": {
+        "defaut": "Casse le lien"
+      }
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Karthus",
+    "key": 30,
+    "nom": "Karthus",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "P"
+      ],
+      "libelle": "Passif",
+      "forme": "autour",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Mort, il flotte encore sur place et lance des sorts.",
+      "conseil": "Fait des dégâts même mort : éloigne-toi.",
+      "action": {
+        "defaut": "Éloigne-toi vite"
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Kassadin",
+    "key": 38,
+    "nom": "Kassadin",
+    "surnoms": [
+      "kass"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "saut",
+      "couleur": "violet",
+      "effets": [],
+      "visuel": "Il disparaît et réapparaît dans un éclat violet.",
+      "conseil": "Blinks répétés."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Katarina",
+    "key": 55,
+    "nom": "Katarina",
+    "surnoms": [
+      "kata"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Elle tourne sur place en lançant plein de dagues.",
+      "conseil": "Canalise : tape-la à ce moment.",
+      "action": {
+        "defaut": "Reste loin",
+        "plongeur": "Interromps-la vite"
+      }
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Kayle",
+    "key": 10,
+    "nom": "Kayle",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "jaune",
+      "effets": [],
+      "visuel": "Une lumière dorée entoure la cible, avec des épées autour.",
+      "conseil": "Invincible : change de cible puis reviens.",
+      "action": {
+        "defaut": "Change de cible"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable",
+          "contre": "degats"
+        }
+      ],
+      "bottes": "Swiftness"
+    }
+  },
+  {
+    "id": "Kayn",
+    "key": 141,
+    "nom": "Kayn",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Il entre dans ton corps, puis en ressort.",
+      "conseil": "Intouchable dans ton corps. En forme rouge (Rhaast), son W te projette."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Kennen",
+    "key": 85,
+    "nom": "Kennen",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un orage tourne autour de lui.",
+      "conseil": "Stun de zone : ne reste pas dedans."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Khazix",
+    "key": 121,
+    "nom": "Kha'Zix",
+    "surnoms": [
+      "kha",
+      "k6"
+    ],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "violet",
+      "effets": [],
+      "visuel": "Il devient transparent. Une marque sur toi = tu es isolé.",
+      "conseil": "Invisible. Ne reste pas isolé."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Kindred",
+    "key": 203,
+    "nom": "Kindred",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Un grand cercle au sol, tout le monde y survit.",
+      "conseil": "Personne ne meurt dans la zone.",
+      "action": {
+        "defaut": "Attends la fin"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Kled",
+    "key": 240,
+    "nom": "Kled",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "attraction"
+      ],
+      "projectile": true,
+      "visuel": "Un piège à ours au bout d'une corde.",
+      "conseil": "T'attire. Charge en R."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "KogMaw",
+    "key": 96,
+    "nom": "Kog'Maw",
+    "surnoms": [
+      "kog"
+    ],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "ralentissement"
+      ],
+      "projectile": true,
+      "visuel": "Une traînée de bave violette au sol.",
+      "conseil": "Ralentit. Aucune fuite : vas-y si tu peux le rejoindre.",
+      "action": {
+        "defaut": "Évite la traînée",
+        "plongeur": "Saute dessus"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Leblanc",
+    "key": 7,
+    "nom": "LeBlanc",
+    "surnoms": [
+      "lb"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une chaîne dorée qui s'accroche à toi.",
+      "conseil": "Chaîne qui root : casse la distance.",
+      "action": {
+        "defaut": "Casse le lien"
+      }
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "LeeSin",
+    "key": 64,
+    "nom": "Lee Sin",
+    "surnoms": [
+      "lee"
+    ],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il se colle à toi et donne un grand coup de pied.",
+      "conseil": "Coup de pied qui te sort du fight."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Leona",
+    "key": 89,
+    "nom": "Leona",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E",
+        "Q",
+        "R"
+      ],
+      "libelle": "E puis Q, R",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "stun",
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une épée de lumière la tire vers toi. R : un rayon de soleil tombe.",
+      "conseil": "Root, stun, puis stun de zone."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Lillia",
+    "key": 876,
+    "nom": "Lillia",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rose",
+      "effets": [
+        "sommeil"
+      ],
+      "projectile": true,
+      "visuel": "Tu deviens somnolent, puis tu dors.",
+      "conseil": "T'endort si elle t'a touché avant."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Lissandra",
+    "key": 127,
+    "nom": "Lissandra",
+    "surnoms": [
+      "liss"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W",
+        "R"
+      ],
+      "libelle": "W et R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "stun",
+        "root"
+      ],
+      "visuel": "Un anneau de glace autour d'elle. R : un bloc de glace sur toi.",
+      "conseil": "Root, puis stun ciblé."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Locke",
+    "key": 805,
+    "nom": "Locke",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Il se téléporte tout près, puis bondit sur sa cible.",
+      "conseil": "Se téléporte puis fonce. Son R exécute : n'entre pas avec peu de vie."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Lucian",
+    "key": 236,
+    "nom": "Lucian",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "blanc",
+      "effets": [],
+      "visuel": "Petite glissade rapide.",
+      "conseil": "Dash court."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Lulu",
+    "key": 117,
+    "nom": "Lulu",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "rose",
+      "effets": [
+        "polymorphe"
+      ],
+      "projectile": true,
+      "visuel": "Tu deviens une petite bête inoffensive.",
+      "conseil": "Polymorph ciblé : attends-le absolument."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Lux",
+    "key": 99,
+    "nom": "Lux",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une boule de lumière tout droit : elle attache deux cibles.",
+      "conseil": "Root."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Malphite",
+    "key": 54,
+    "nom": "Malphite",
+    "surnoms": [
+      "malph"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "saut",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Un rocher fonce à toute vitesse sur une zone.",
+      "conseil": "Te projette. Son E ralentit la vitesse des autos."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Malzahar",
+    "key": 90,
+    "nom": "Malzahar",
+    "surnoms": [
+      "malz"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "violet",
+      "effets": [
+        "suppression"
+      ],
+      "visuel": "Un rayon violet te relie à lui, avec une zone au sol.",
+      "conseil": "Suppression : attends qu'il le mette sur un autre."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "P",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Maokai",
+    "key": 57,
+    "nom": "Maokai",
+    "surnoms": [
+      "mao"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W",
+        "R"
+      ],
+      "libelle": "W et R",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [
+        "root"
+      ],
+      "visuel": "Il devient une racine et fonce sur toi. R : un mur de racines avance.",
+      "conseil": "Root ciblé, vague de root."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MasterYi",
+    "key": 11,
+    "nom": "Maître Yi",
+    "surnoms": [
+      "yi"
+    ],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [],
+      "visuel": "Il disparaît et frappe plusieurs cibles.",
+      "conseil": "Intouchable pendant son Q."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Mel",
+    "key": 800,
+    "nom": "Mel",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "jaune",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Un orbe doré qui avance avec une zone autour.",
+      "conseil": "Root. Son W renvoie les projectiles."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "projectiles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Milio",
+    "key": 902,
+    "nom": "Milio",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Une balle de feu qui rebondit.",
+      "conseil": "Te repousse. Son R retire les CC."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MissFortune",
+    "key": 21,
+    "nom": "Miss Fortune",
+    "surnoms": [
+      "mf"
+    ],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "rouge",
+      "effets": [],
+      "projectile": true,
+      "visuel": "Elle reste sur place et arrose en grand cône.",
+      "conseil": "Canalise sur place : interromps-la ou sors du cône.",
+      "action": {
+        "defaut": "Sors du cône",
+        "plongeur": "Saute dessus"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Mordekaiser",
+    "key": 82,
+    "nom": "Mordekaiser",
+    "surnoms": [
+      "morde"
+    ],
+    "degats": "AP",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Le décor devient sombre : vous êtes seuls tous les deux.",
+      "conseil": "T'isole en 1v1 et vole tes stats.",
+      "action": {
+        "defaut": "Évite le 1v1"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Morgana",
+    "key": 25,
+    "nom": "Morgana",
+    "surnoms": [
+      "morg"
+    ],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "stun",
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une boule sombre et lente. R : des chaînes te relient à elle.",
+      "conseil": "Long root, puis stun si tu restes près."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "bouclier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Naafiri",
+    "key": 950,
+    "nom": "Naafiri",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "saut",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Une meute de chiens fonce vers toi.",
+      "conseil": "Fonce sur toi avec sa meute. Son W la rend intouchable."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Nami",
+    "key": 267,
+    "nom": "Nami",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une bulle tombe en cloche. R : une énorme vague.",
+      "conseil": "Bulle qui stun, vague."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Nasus",
+    "key": 75,
+    "nom": "Nasus",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "violet",
+      "effets": [
+        "ralentissement"
+      ],
+      "visuel": "Tu vieillis à l'écran et tu marches au ralenti.",
+      "conseil": "Énorme slow et autos ralenties.",
+      "antiAutos": 1
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Nautilus",
+    "key": 111,
+    "nom": "Nautilus",
+    "surnoms": [
+      "naut"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "attraction",
+        "projection",
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une ancre au bout d'une chaîne. R : des explosions au sol te suivent.",
+      "conseil": "Grappin, R ciblé, root sur auto."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Neeko",
+    "key": 518,
+    "nom": "Neeko",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "projection",
+        "stun",
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une spirale en ligne. R : un cercle au sol, puis elle saute.",
+      "conseil": "Root, puis stun de zone."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Nidalee",
+    "key": 76,
+    "nom": "Nidalee",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [],
+      "projectile": true,
+      "visuel": "Une lance fine tirée de loin.",
+      "conseil": "Lance qui fait mal de loin."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Nilah",
+    "key": 895,
+    "nom": "Nilah",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "autour",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Un voile d'eau l'entoure.",
+      "conseil": "Esquive toutes les autos : attends la fin.",
+      "action": {
+        "defaut": "Attends la fin",
+        "autos": "Arrête de taper"
+      },
+      "antiAutos": 2
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "autos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Nocturne",
+    "key": 56,
+    "nom": "Nocturne",
+    "surnoms": [
+      "noc"
+    ],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "violet",
+      "effets": [
+        "peur"
+      ],
+      "visuel": "Un lien sombre vous relie : éloigne-toi.",
+      "conseil": "Peur si tu restes attaché.",
+      "action": {
+        "defaut": "Casse le lien"
+      }
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "bouclier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Nunu",
+    "key": 20,
+    "nom": "Nunu et Willump",
+    "surnoms": [
+      "nunuwillump"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "saut",
+      "couleur": "blanc",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Une boule de neige qui grossit en roulant.",
+      "conseil": "Boule de neige qui te projette."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Olaf",
+    "key": 2,
+    "nom": "Olaf",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Il devient rouge et court droit sur toi.",
+      "conseil": "Ignore tous les CC tant qu'il attaque : garde tes distances.",
+      "action": {
+        "defaut": "Recule vite"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "immunite"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Orianna",
+    "key": 61,
+    "nom": "Orianna",
+    "surnoms": [
+      "ori"
+    ],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "attraction"
+      ],
+      "visuel": "Sa boule de métal aspire tout autour d'elle.",
+      "conseil": "T'attire sur la boule.",
+      "action": {
+        "defaut": "Évite sa boule"
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Ornn",
+    "key": 516,
+    "nom": "Ornn",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R",
+        "E"
+      ],
+      "libelle": "R et E",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Un bélier de feu géant arrive : il le renvoie d'un coup de tête.",
+      "conseil": "Te projette deux fois."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Pantheon",
+    "key": 80,
+    "nom": "Pantheon",
+    "surnoms": [
+      "panth"
+    ],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Il saute sur toi, bouclier en avant.",
+      "conseil": "Stun ciblé. Son E bloque de face."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "parade",
+          "contre": "degats"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Poppy",
+    "key": 78,
+    "nom": "Poppy",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "visuel": "Elle te pousse avec son marteau.",
+      "conseil": "Stun contre un mur : reste loin des murs.",
+      "action": {
+        "defaut": "Loin des murs"
+      }
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Pyke",
+    "key": 555,
+    "nom": "Pyke",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "vert",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Il glisse et laisse un fantôme, qui revient vers lui.",
+      "conseil": "Stun au retour du fantôme."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Qiyana",
+    "key": 246,
+    "nom": "Qiyana",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une onde poussée vers un mur, qui explose le long du mur.",
+      "conseil": "Stun près des murs et de la rivière."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Quinn",
+    "key": 133,
+    "nom": "Quinn",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Elle saute sur toi, puis rebondit en arrière.",
+      "conseil": "T'interrompt, te ralentit et rebondit loin. Son Q réduit ta vision."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Rakan",
+    "key": 497,
+    "nom": "Rakan",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W",
+        "R"
+      ],
+      "libelle": "W et R",
+      "forme": "saut",
+      "couleur": "jaune",
+      "effets": [
+        "projection",
+        "charme"
+      ],
+      "visuel": "Il plonge et te soulève. R : il court en brillant.",
+      "conseil": "Te projette, puis charme."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Rammus",
+    "key": 33,
+    "nom": "Rammus",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [
+        "provocation"
+      ],
+      "visuel": "Tu marches vers lui tout seul. W : il se met en boule de défense.",
+      "conseil": "Provocation ciblée, et son W renvoie les coups."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "RekSai",
+    "key": 421,
+    "nom": "Rek'Sai",
+    "surnoms": [
+      "rek"
+    ],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "saut",
+      "couleur": "violet",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Sous terre, puis elle jaillit sous tes pieds.",
+      "conseil": "Te projette en sortant de terre."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Rell",
+    "key": 526,
+    "nom": "Rell",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W",
+        "R"
+      ],
+      "libelle": "W et R",
+      "forme": "saut",
+      "couleur": "jaune",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Elle saute de sa monture en armure. R : elle attire tout autour d'elle.",
+      "conseil": "Te projette, puis attire."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Renata",
+    "key": 888,
+    "nom": "Renata Glasc",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "folie"
+      ],
+      "projectile": true,
+      "visuel": "Un large nuage rose qui avance lentement.",
+      "conseil": "Te fait taper tes alliés."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Renekton",
+    "key": 58,
+    "nom": "Renekton",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "rouge",
+      "effets": [
+        "stun"
+      ],
+      "parAuto": true,
+      "visuel": "Il te frappe deux ou trois fois d'affilée avec sa lame.",
+      "conseil": "Stun ciblé."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Rengar",
+    "key": 107,
+    "nom": "Rengar",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Des bolas lancées tout droit.",
+      "conseil": "Root en version renforcée."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "immunite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Riven",
+    "key": 92,
+    "nom": "Riven",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "vert",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un petit éclat vert autour d'elle.",
+      "conseil": "Stun court autour d'elle."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Rumble",
+    "key": 68,
+    "nom": "Rumble",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 2,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "orange",
+      "effets": [
+        "ralentissement"
+      ],
+      "visuel": "Une ligne de missiles qui laisse le sol en feu.",
+      "conseil": "Traînée au sol : sors-en."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Ryze",
+    "key": 13,
+    "nom": "Ryze",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "root"
+      ],
+      "visuel": "Une cage de runes bleues autour de toi.",
+      "conseil": "Root si E avant."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Samira",
+    "key": 360,
+    "nom": "Samira",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Elle tourne en tirant dans tous les sens.",
+      "conseil": "Tourbillon : stun-la ou recule.",
+      "action": {
+        "defaut": "Recule vite"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "projectiles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Sejuani",
+    "key": 113,
+    "nom": "Sejuani",
+    "surnoms": [
+      "sej",
+      "seju"
+    ],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une arme de glace lancée en ligne.",
+      "conseil": "Stun de loin. E stun au contact."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Senna",
+    "key": 235,
+    "nom": "Senna",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "gris",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une masse sombre en ligne, qui s'étend après un délai.",
+      "conseil": "Root à retardement."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Seraphine",
+    "key": 147,
+    "nom": "Séraphine",
+    "surnoms": [
+      "sera"
+    ],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "charme"
+      ],
+      "projectile": true,
+      "visuel": "Une large vague de musique en ligne.",
+      "conseil": "Charme en ligne."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Sett",
+    "key": 875,
+    "nom": "Sett",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Il tire des deux côtés et te cogne contre l'autre. W : gros coup de poing.",
+      "conseil": "Stun. Évite le centre de son W."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Shaco",
+    "key": 35,
+    "nom": "Shaco",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "rouge",
+      "effets": [
+        "peur"
+      ],
+      "visuel": "Une boîte à surprise qui surgit.",
+      "conseil": "Boîtes qui font peur. R crée un clone."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Shen",
+    "key": 98,
+    "nom": "Shen",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Un dôme autour de son épée fantôme. E : il glisse vers toi.",
+      "conseil": "Bloque les autos dans sa zone. Son E provoque.",
+      "action": {
+        "defaut": "Sors du dôme"
+      },
+      "antiAutos": 2,
+      "sansAutos": {
+        "niveau": 3,
+        "sorts": [
+          "E"
+        ],
+        "libelle": "E",
+        "forme": "saut",
+        "couleur": "bleu",
+        "effets": [
+          "provocation"
+        ],
+        "visuel": "Il glisse vers toi, traînée derrière lui.",
+        "conseil": "Provocation : il te force à le taper."
+      }
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        },
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "autos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Shyvana",
+    "key": 102,
+    "nom": "Shyvana",
+    "surnoms": [
+      "shyv"
+    ],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "saut",
+      "couleur": "orange",
+      "effets": [
+        "peur"
+      ],
+      "visuel": "Elle devient un dragon et bondit en ligne.",
+      "conseil": "Se transforme et fait peur sur son passage."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Singed",
+    "key": 27,
+    "nom": "Singed",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il te jette par-dessus son épaule.",
+      "conseil": "Te jette derrière lui : ne le poursuis pas."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Sion",
+    "key": 14,
+    "nom": "Sion",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q et R",
+      "forme": "zone",
+      "couleur": "rouge",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "visuel": "Il lève sa hache et charge une zone devant lui.",
+      "conseil": "Stun chargé, charge de loin."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Sivir",
+    "key": 15,
+    "nom": "Sivir",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "autour",
+      "couleur": "bleu",
+      "effets": [],
+      "visuel": "Un bouclier brillant l'entoure un instant.",
+      "conseil": "Bouclier contre un sort."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "bouclier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Skarner",
+    "key": 72,
+    "nom": "Skarner",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "suppression"
+      ],
+      "visuel": "Trois queues frappent devant lui, puis il te traîne.",
+      "conseil": "T'attrape et t'emporte."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Smolder",
+    "key": 901,
+    "nom": "Smolder",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "orange",
+      "effets": [],
+      "visuel": "Le petit dragon s'envole.",
+      "conseil": "S'envole au-dessus des murs."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Sona",
+    "key": 37,
+    "nom": "Sona",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une large onde dorée : tu te mets à danser.",
+      "conseil": "Stun de zone."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Soraka",
+    "key": 16,
+    "nom": "Soraka",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "root",
+        "silence"
+      ],
+      "visuel": "Un cercle étoilé au sol.",
+      "conseil": "Zone de silence, root si tu restes."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Swain",
+    "key": 50,
+    "nom": "Swain",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une main sombre part en ligne, puis revient.",
+      "conseil": "Root au retour."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Sylas",
+    "key": 517,
+    "nom": "Sylas",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Il lance ses chaînes et se tire vers toi.",
+      "conseil": "Chaîne puis projection. Vole un ult."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Syndra",
+    "key": 134,
+    "nom": "Syndra",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "violet",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Elle pousse ses boules sombres en éventail.",
+      "conseil": "Te repousse et stun avec ses boules."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "TahmKench",
+    "key": 223,
+    "nom": "Tahm Kench",
+    "surnoms": [
+      "tk",
+      "tahm"
+    ],
+    "degats": "AP",
+    "focus": 0,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Sa langue part tout droit.",
+      "conseil": "Stun à 3 marques. Peut t'avaler."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Taliyah",
+    "key": 163,
+    "nom": "Taliyah",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Le sol se soulève et te pousse.",
+      "conseil": "Te projette. Évite de dash dans son E."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Talon",
+    "key": 91,
+    "nom": "Talon",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "gris",
+      "effets": [],
+      "visuel": "Un cercle de lames, puis il disparaît.",
+      "conseil": "Invisible un instant."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Taric",
+    "key": 44,
+    "nom": "Taric",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un trait de lumière qui grandit avant d'exploser.",
+      "conseil": "Stun, puis équipe invincible."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable",
+          "contre": "degats"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Teemo",
+    "key": 17,
+    "nom": "Teemo",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "cible",
+      "couleur": "vert",
+      "effets": [
+        "aveuglement"
+      ],
+      "projectile": true,
+      "visuel": "Une fléchette te touche : écran assombri.",
+      "conseil": "Aveuglé : tes autos ratent, attends la fin. Les sorts passent.",
+      "action": {
+        "defaut": "Reste loin",
+        "autos": "Attends la fin"
+      },
+      "antiAutos": 3
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AP",
+      "esquives": [],
+      "bottes": "Sorcerer's"
+    }
+  },
+  {
+    "id": "Thresh",
+    "key": 412,
+    "nom": "Thresh",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 1,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q",
+        "E"
+      ],
+      "libelle": "Q et E",
+      "forme": "ligne",
+      "couleur": "vert",
+      "effets": [
+        "attraction",
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Il fait tourner sa faux, puis lance un crochet.",
+      "conseil": "Grappin, puis te repousse."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Tristana",
+    "key": 18,
+    "nom": "Tristana",
+    "surnoms": [
+      "trist"
+    ],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Un gros boulet de canon te repousse.",
+      "conseil": "Te repousse loin."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Trundle",
+    "key": 48,
+    "nom": "Trundle",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "bleu",
+      "effets": [
+        "ralentissement"
+      ],
+      "visuel": "Un pilier de glace sort du sol.",
+      "conseil": "Pilier qui bloque. Vole tes stats aux tanks.",
+      "action": {
+        "defaut": "Contourne le pilier"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Tryndamere",
+    "key": 23,
+    "nom": "Tryndamere",
+    "surnoms": [
+      "trynda"
+    ],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Il rugit et devient rouge, sa vie ne descend plus.",
+      "conseil": "Immortel 5 s : change de cible.",
+      "action": {
+        "defaut": "Change de cible"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TwistedFate",
+    "key": 4,
+    "nom": "Twisted Fate",
+    "surnoms": [
+      "tf"
+    ],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "parAuto": true,
+      "visuel": "Une carte tourne au-dessus de sa tête : jaune = stun.",
+      "conseil": "Carte jaune, stun ciblé."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Twitch",
+    "key": 29,
+    "nom": "Twitch",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "autour",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Il disparaît, puis tire de très loin à son retour.",
+      "conseil": "Invisible. Très fragile."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Udyr",
+    "key": 77,
+    "nom": "Udyr",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "autour",
+      "couleur": "orange",
+      "effets": [
+        "stun"
+      ],
+      "parAuto": true,
+      "visuel": "Il court plus vite, puis te donne un coup.",
+      "conseil": "Stun à sa première auto. Relancé, il ignore les CC.",
+      "action": {
+        "defaut": "Recule vite"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "immunite"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Urgot",
+    "key": 6,
+    "nom": "Urgot",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "saut",
+      "couleur": "vert",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il fonce et te retourne derrière lui. R : une foreuse part en ligne.",
+      "conseil": "Te retourne, puis exécute."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Varus",
+    "key": 110,
+    "nom": "Varus",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Une vrille rouge en ligne, qui saute sur les voisins.",
+      "conseil": "Root qui se propage."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Vayne",
+    "key": 67,
+    "nom": "Vayne",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "cible",
+      "couleur": "blanc",
+      "effets": [
+        "projection",
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Un gros carreau te repousse en arrière.",
+      "conseil": "Te repousse, stun contre un mur.",
+      "action": {
+        "defaut": "Loin des murs"
+      }
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Veigar",
+    "key": 45,
+    "nom": "Veigar",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Un cercle de piliers violets : le bord stun.",
+      "conseil": "Cage : ne touche pas les bords.",
+      "action": {
+        "defaut": "Évite le bord"
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Velkoz",
+    "key": 161,
+    "nom": "Vel'Koz",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Une petite zone au sol qui explose après un délai.",
+      "conseil": "Te projette."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Vex",
+    "key": 711,
+    "nom": "Vex",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "P"
+      ],
+      "libelle": "Passif",
+      "forme": "autour",
+      "couleur": "gris",
+      "effets": [
+        "peur"
+      ],
+      "visuel": "Une ombre grandit autour d'elle quand la peur est prête.",
+      "conseil": "Peur sur son prochain sort.",
+      "action": {
+        "defaut": "Attends sa peur"
+      }
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Vi",
+    "key": 254,
+    "nom": "Vi",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "rose",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Elle fonce sur toi et te soulève, rien ne l'arrête.",
+      "conseil": "Ciblé : un dash ne suffit pas à l'éviter."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "Q",
+          "type": "dash"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Viego",
+    "key": 234,
+    "nom": "Viego",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 3,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "vert",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Il charge, puis bondit en envoyant de la brume.",
+      "conseil": "Stun chargé."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Viktor",
+    "key": 112,
+    "nom": "Viktor",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "violet",
+      "effets": [
+        "stun"
+      ],
+      "visuel": "Une zone ronde au sol qui te ralentit de plus en plus.",
+      "conseil": "Zone qui stun si tu restes."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Vladimir",
+    "key": 8,
+    "nom": "Vladimir",
+    "surnoms": [
+      "vlad"
+    ],
+    "degats": "AP",
+    "focus": 4,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "autour",
+      "couleur": "rouge",
+      "effets": [],
+      "visuel": "Il devient une flaque de sang.",
+      "conseil": "Intouchable 2 s : garde tes gros sorts pour après."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Volibear",
+    "key": 106,
+    "nom": "Volibear",
+    "surnoms": [
+      "voli"
+    ],
+    "degats": "AP",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "cible",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "parAuto": true,
+      "visuel": "Il court à quatre pattes, puis te saute dessus.",
+      "conseil": "Stun ciblé au contact."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AP",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Warwick",
+    "key": 19,
+    "nom": "Warwick",
+    "surnoms": [
+      "ww"
+    ],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R",
+        "E"
+      ],
+      "libelle": "R et E",
+      "forme": "saut",
+      "couleur": "rouge",
+      "effets": [
+        "peur",
+        "suppression"
+      ],
+      "visuel": "Un long bond droit sur toi. E : il hurle.",
+      "conseil": "Suppression, puis peur."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "MonkeyKing",
+    "key": 62,
+    "nom": "Wukong",
+    "surnoms": [],
+    "degats": "AD",
+    "style": "engage",
+    "focus": 2,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "jaune",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il tourne sur lui-même avec son bâton.",
+      "conseil": "Te projette deux fois.",
+      "action": {
+        "defaut": "Recule vite"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Xayah",
+    "key": 498,
+    "nom": "Xayah",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "R",
+        "E"
+      ],
+      "libelle": "R et E",
+      "forme": "autour",
+      "couleur": "rose",
+      "effets": [
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Elle saute en l'air. E : ses plumes au sol reviennent vers elle.",
+      "conseil": "Intouchable, puis root des plumes."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Xerath",
+    "key": 101,
+    "nom": "Xerath",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "bleu",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une boule d'énergie bleue en ligne.",
+      "conseil": "Stun, plus long de loin."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "XinZhao",
+    "key": 5,
+    "nom": "Xin Zhao",
+    "surnoms": [
+      "xin"
+    ],
+    "degats": "AD",
+    "focus": 2,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "cible",
+      "couleur": "jaune",
+      "effets": [
+        "projection"
+      ],
+      "parAuto": true,
+      "visuel": "Trois coups de lance rapides, le 3e te soulève.",
+      "conseil": "Te projette au 3e coup."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "parade",
+          "contre": "degats"
+        }
+      ],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Yasuo",
+    "key": 157,
+    "nom": "Yasuo",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q3 et R",
+      "forme": "ligne",
+      "couleur": "blanc",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Une tornade en ligne. Un tourbillon autour de lui = elle est prête.",
+      "conseil": "Tornade puis R."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "parade",
+          "contre": "projectiles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Yone",
+    "key": 777,
+    "nom": "Yone",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "Q",
+        "R"
+      ],
+      "libelle": "Q3 et R",
+      "forme": "ligne",
+      "couleur": "rouge",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Il fonce avec une bourrasque. R : une longue ligne, puis il est derrière toi.",
+      "conseil": "Te projette, puis R en ligne."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Yorick",
+    "key": 83,
+    "nom": "Yorick",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Un cercle de murs autour de toi.",
+      "conseil": "T'enferme dans un mur : casse-le.",
+      "action": {
+        "defaut": "Casse le mur"
+      }
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [],
+      "bottes": "defense"
+    }
+  },
+  {
+    "id": "Yunara",
+    "key": 804,
+    "nom": "Yunara",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "autour",
+      "couleur": "rose",
+      "effets": [],
+      "visuel": "Elle se transforme et ses tirs grossissent.",
+      "conseil": "Beaucoup plus forte pendant son R."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Yuumi",
+    "key": 350,
+    "nom": "Yuumi",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 0,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W (attachée)",
+      "forme": "autour",
+      "couleur": "jaune",
+      "effets": [],
+      "visuel": "Le chat est posé sur un allié.",
+      "conseil": "Intouchable sur un allié : tue l'allié.",
+      "action": {
+        "defaut": "Tue son allié"
+      }
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zaahen",
+    "key": 904,
+    "nom": "Zaahen",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 1,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "ligne",
+      "couleur": "jaune",
+      "effets": [
+        "attraction"
+      ],
+      "visuel": "Il pique devant lui avec sa lance et te tire vers lui.",
+      "conseil": "T'attire, puis Q te projette. Peut ressusciter."
+    },
+    "profil": {
+      "role": "combattant",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zac",
+    "key": 154,
+    "nom": "Zac",
+    "surnoms": [],
+    "degats": "AP",
+    "style": "engage",
+    "focus": 0,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "saut",
+      "couleur": "vert",
+      "effets": [
+        "projection"
+      ],
+      "visuel": "Il s'étire sur place, puis s'envole vers un cercle.",
+      "conseil": "Saute de loin et te projette."
+    },
+    "profil": {
+      "role": "tank",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zed",
+    "key": 238,
+    "nom": "Zed",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 4,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "R"
+      ],
+      "libelle": "R",
+      "forme": "cible",
+      "couleur": "gris",
+      "effets": [],
+      "visuel": "Il devient une ombre et apparaît derrière toi, avec une marque.",
+      "conseil": "Intouchable, puis réapparaît sur toi."
+    },
+    "profil": {
+      "role": "assassin",
+      "portee": "melee",
+      "attaque": "sorts",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "intouchable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zeri",
+    "key": 221,
+    "nom": "Zeri",
+    "surnoms": [],
+    "degats": "AD",
+    "focus": 5,
+    "menace": {
+      "niveau": 1,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "saut",
+      "couleur": "vert",
+      "effets": [],
+      "visuel": "Elle glisse à travers les murs avec des étincelles.",
+      "conseil": "S'échappe par les murs."
+    },
+    "profil": {
+      "role": "tireur",
+      "portee": "distance",
+      "attaque": "autos",
+      "degats": "AD",
+      "esquives": [
+        {
+          "sort": "E",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Ziggs",
+    "key": 115,
+    "nom": "Ziggs",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 2,
+      "sorts": [
+        "W"
+      ],
+      "libelle": "W",
+      "forme": "zone",
+      "couleur": "orange",
+      "effets": [
+        "projection"
+      ],
+      "projectile": true,
+      "visuel": "Un paquet d'explosifs posé au sol, puis il saute.",
+      "conseil": "Te repousse."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "W",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zilean",
+    "key": 26,
+    "nom": "Zilean",
+    "surnoms": [
+      "zil"
+    ],
+    "degats": "AP",
+    "style": "protection",
+    "focus": 3,
+    "menace": {
+      "niveau": 4,
+      "sorts": [
+        "Q"
+      ],
+      "libelle": "Q",
+      "forme": "zone",
+      "couleur": "jaune",
+      "effets": [
+        "stun"
+      ],
+      "projectile": true,
+      "visuel": "Une bombe-horloge collée au sol ou à quelqu'un. Deux = stun.",
+      "conseil": "Double bombe qui stun. R ressuscite."
+    },
+    "profil": {
+      "role": "support",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  },
+  {
+    "id": "Zoe",
+    "key": 142,
+    "nom": "Zoé",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E"
+      ],
+      "libelle": "E",
+      "forme": "ligne",
+      "couleur": "rose",
+      "effets": [
+        "sommeil"
+      ],
+      "projectile": true,
+      "visuel": "Une bulle en ligne, qui reste au sol si elle rate.",
+      "conseil": "Bulle qui endort."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": [
+        {
+          "sort": "R",
+          "type": "dash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Zyra",
+    "key": 143,
+    "nom": "Zyra",
+    "surnoms": [],
+    "degats": "AP",
+    "focus": 5,
+    "menace": {
+      "niveau": 3,
+      "sorts": [
+        "E",
+        "R"
+      ],
+      "libelle": "E et R",
+      "forme": "ligne",
+      "couleur": "vert",
+      "effets": [
+        "projection",
+        "root"
+      ],
+      "projectile": true,
+      "visuel": "Des racines en ligne. R : des ronces en cercle, puis elles te soulèvent.",
+      "conseil": "Root, puis projection."
+    },
+    "profil": {
+      "role": "mage",
+      "portee": "distance",
+      "attaque": "sorts",
+      "degats": "AP",
+      "esquives": []
+    }
+  }
+]
