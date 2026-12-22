@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour, devinerLane } from '../js/rules.js';
+import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour, devinerLane, motifPour } from '../js/rules.js';
 
 const champions = JSON.parse(readFileSync(new URL('../data/champions.json', import.meta.url)));
 const c = (id) => champions.find((x) => x.id === id) ?? assert.fail(id);
@@ -137,4 +137,18 @@ test('les bottes habituelles restent, sauf équipe extrême', () => {
   assert.equal(bottesPour(calme, c('Jhin')).nom, 'Swiftness');
   assert.equal(bottesPour(calme, c('Zed')).nom, 'Ionian');
   assert.equal(bottesPour(equipe('Leona', 'Amumu', 'TwistedFate', 'Malzahar', 'Jinx'), c('Jinx')).nom, "Mercury's");
+});
+
+test('la raison dépend du champion joué', () => {
+  const motif = (ennemi, moi) => motifPour(c(ennemi), c(moi));
+  assert.deepEqual(motif('Jax', 'MasterYi'), { motif: 'autos' });
+  assert.deepEqual(motif('TwistedFate', 'MasterYi'), { motif: 'garder', sort: 'Q' });
+  assert.deepEqual(motif('TwistedFate', 'Ezreal'), { motif: 'dashInutile', sort: 'E' });
+  assert.deepEqual(motif('Vi', 'Jinx'), { motif: 'cible' });
+  assert.deepEqual(motif('Leona', 'Jinx'), { motif: 'sansIssue' });
+  assert.deepEqual(motif('Leona', 'Ezreal'), { motif: 'aussi', sort: 'E' });
+  assert.deepEqual(motif('Leona', 'Malphite'), { motif: 'engage' });
+  assert.deepEqual(motif('Zed', 'Jinx'), { motif: 'fragile' });
+  assert.equal(motif('Zed', 'Malphite'), null);
+  assert.equal(motifPour(c('Zed')), null);
 });

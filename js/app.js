@@ -56,14 +56,15 @@ function creerCarte(champion, sort) {
   const touche = el('i');
   const nom = el('span');
   const action = el('b');
+  const raison = el('p');
   media.append(video, touche, page);
-  const carte = el('section', { className: 't' }, media, el('div', { className: 'x' }, nom, action));
-  return { carte, video, touche, page, nom, action };
+  const carte = el('section', { className: 't' }, media, el('div', { className: 'x' }, nom, action, raison));
+  return { carte, video, touche, page, nom, action, raison };
 }
 
 function afficherCartes(liste) {
   const gardees = new Set();
-  liste.forEach(({ champion, sort, action }, i) => {
+  liste.forEach(({ champion, sort, action, motif }, i) => {
     const cle = `${champion.id}:${sort.sorts[0]}`;
     gardees.add(cle);
     if (!cartes.has(cle)) {
@@ -79,6 +80,7 @@ function afficherCartes(liste) {
     c.page.href = pageChampion(champion, i18n.langue);
     c.nom.textContent = i18n.nom(champion);
     if (c.action.textContent !== i18n.action(action)) c.action.textContent = i18n.action(action);
+    c.raison.textContent = i18n.pourquoi(sort, motif);
   });
   for (const [cle, { carte }] of cartes) {
     if (!gardees.has(cle)) { carte.remove(); cartes.delete(cle); }
@@ -169,9 +171,9 @@ function afficher() {
 
   const ligne = (titre, ...suite) => el('p', {}, el('strong', { textContent: titre }), ' ', ...suite);
   $('details').replaceChildren(
-    ...b.menaces.map(({ champion, sort, action }) => ligne(
+    ...b.menaces.map(({ champion, sort, action, motif }) => ligne(
       `${nom(champion)}, ${texte(sort.libelle)}${t.deuxPoints} ${i18n.action(action)}.`,
-      `${texte(sort.visuel)} ${texte(sort.conseil)} `, lien(champion, t.sorts),
+      `${i18n.pourquoi(sort, motif)} ${texte(sort.visuel)} ${texte(sort.conseil)} `, lien(champion, t.sorts),
     )),
     ligne(`${t.bottes}${t.deuxPoints} ${b.bottes.nom}.`, t.raisonBottes(b.bottes)),
     ...(b.difficulte

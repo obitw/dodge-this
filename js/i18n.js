@@ -33,6 +33,28 @@ const TEXTES = {
     compteDouble: (nom) => `${nom} counts double as your lane opponent.`,
     estimation: 'This is an estimate based on champion kits, not on win rates.',
     deuxPoints: ':',
+    effets: {
+      stun: "Stuns you: you can't do anything.", root: 'Roots you in place.', charme: 'Charms you: you lose control.',
+      projection: 'Knocks you up: you can do nothing.', poussee: 'Throws you out of position.',
+      mur: 'Knocks you back, and stuns you near a wall.', attraction: 'Drags you into their team.',
+      suppression: 'Locks you down completely.', peur: 'Fears you: you lose control.',
+      provocation: 'Forces you to attack them.', silence: "Silences you: you can't cast.",
+      sommeil: 'Puts you to sleep: the next hit hurts more.', polymorphe: 'No attacks and no spells for you.',
+      folie: 'Makes you attack your allies.', aveuglement: 'Your auto attacks miss.',
+      ralentissement: 'Slows you a lot.',
+    },
+    motifs: {
+      autos: () => 'Your damage comes from autos.',
+      fragile: () => 'You are fragile: one combo can kill you.',
+      garder: (s) => `Your ${s} avoids it, so don't waste it.`,
+      aussi: (s) => `Your ${s} avoids it too.`,
+      dashInutile: (s) => `It's targeted: your ${s} won't avoid it.`,
+      cible: () => "It's targeted: your kit can't avoid it.",
+      engage: () => 'It stops your engage.',
+      approche: () => 'You have to walk up, with nothing to dodge it.',
+      contact: () => 'You fight up close, right where it hits.',
+      sansIssue: () => 'If it lands, you have no way out.',
+    },
   },
   fr: {
     moi: 'Mon champion', foe: 'En face', bottes: 'Bottes', difficulte: 'Difficulté',
@@ -53,6 +75,28 @@ const TEXTES = {
     compteDouble: (nom) => `${nom} compte double : c'est ton adversaire de lane.`,
     estimation: "C'est une estimation à partir des kits, pas un taux de victoire.",
     deuxPoints: ' :',
+    effets: {
+      stun: 'Te stun : tu ne peux plus rien faire.', root: "T'immobilise sur place.", charme: 'Te charme : tu perds le contrôle.',
+      projection: 'Te projette : tu ne peux rien faire.', poussee: "T'éjecte loin de ta position.",
+      mur: 'Te repousse, et te stun près d\'un mur.', attraction: "T'attire dans leur équipe.",
+      suppression: 'Te bloque complètement.', peur: 'Te fait fuir : tu perds le contrôle.',
+      provocation: 'Te force à attaquer.', silence: 'Te réduit au silence : plus de sorts.',
+      sommeil: "T'endort : le coup suivant fait plus mal.", polymorphe: 'Plus d\'autos ni de sorts pour toi.',
+      folie: 'Te fait taper tes alliés.', aveuglement: 'Tes autos ratent.',
+      ralentissement: 'Te ralentit beaucoup.',
+    },
+    motifs: {
+      autos: () => 'Tes dégâts viennent des autos.',
+      fragile: () => 'Tu es fragile : un combo peut te tuer.',
+      garder: (s) => `Ton ${s} l'évite : ne le gâche pas.`,
+      aussi: (s) => `Ton ${s} l'évite aussi.`,
+      dashInutile: (s) => `C'est ciblé : ton ${s} ne l'évite pas.`,
+      cible: () => "C'est ciblé : ton kit ne peut pas l'éviter.",
+      engage: () => 'Ça coupe ton engage.',
+      approche: () => "Tu dois t'approcher, sans rien pour l'esquiver.",
+      contact: () => 'Tu te bats au contact, pile dans sa zone.',
+      sansIssue: () => "S'il te touche, tu n'as aucune issue.",
+    },
   },
 };
 
@@ -61,12 +105,19 @@ export const LANGUES = Object.keys(TEXTES);
 export function traducteur(langue) {
   const t = TEXTES[langue] ?? TEXTES.en;
   const fr = t === TEXTES.fr;
+  const texte = (v) => (typeof v === 'string' ? v : v[fr ? 'fr' : 'en']);
   return {
     langue: fr ? 'fr' : 'en',
     t,
     nom: (champion) => (fr && champion.nomFr) || champion.nom,
     /** Texte de la base : une chaîne commune, ou { en, fr }. */
-    texte: (v) => (typeof v === 'string' ? v : v[fr ? 'fr' : 'en']),
+    texte,
+    /** Ce que fait le sort, puis pourquoi c'est grave pour le champion joué. */
+    pourquoi: (sort, motif) => {
+      const effet = sort.raison ? texte(sort.raison) : t.effets[sort.effet];
+      const touche = motif?.sort === 'P' ? t.passif.toLowerCase() : motif?.sort;
+      return motif ? `${effet} ${t.motifs[motif.motif](touche)}` : effet;
+    },
     action: (a) => {
       if (!fr) return a;
       const garde = a.match(/^Save your (.*)$/);

@@ -113,6 +113,35 @@ export function actionPour(ennemi, moi) {
   return ACTIONS[menace.forme];
 }
 
+/**
+ * Pourquoi ce sort est fort contre le champion joué. Renvoie un motif et la touche
+ * concernée ; la phrase est écrite dans i18n.js. `null` : rien de plus à dire.
+ */
+export function motifPour(ennemi, moi) {
+  if (!moi) return null;
+  const p = moi.profil;
+  const menace = menacePour(ennemi, moi);
+  if (menace.antiAutos && p.attaque === 'autos') return { motif: 'autos' };
+
+  const assassin = estFragile(moi) && ennemi.profil.role === 'assassin';
+  if (menace.raison && !menace.antiAutos) return assassin ? { motif: 'fragile' } : null;
+
+  const vise = menace.forme === 'cible';
+  const esquive = esquiveUtile(moi, menace);
+  if (esquive) {
+    const seule = vise || menace.forme === 'saut';
+    return { motif: seule ? 'garder' : 'aussi', sort: esquive.sort };
+  }
+  if (assassin) return { motif: 'fragile' };
+  if (vise) {
+    const dash = p.esquives.find((e) => e.type === 'dash' && e.sort !== 'P');
+    return dash ? { motif: 'dashInutile', sort: dash.sort } : { motif: 'cible' };
+  }
+  if (p.role === 'tank') return { motif: 'engage' };
+  if (p.portee === 'melee') return { motif: ['ligne', 'saut'].includes(menace.forme) ? 'approche' : 'contact' };
+  return { motif: 'sansIssue' };
+}
+
 const meilleur = (liste, note) =>
   liste.reduce((a, b) => (note(b) > note(a) ? b : a));
 
@@ -192,6 +221,7 @@ export function briefing(ennemis, moi, lane) {
     champion,
     sort: menacePour(champion, moi),
     action: actionPour(champion, moi),
+    motif: motifPour(champion, moi),
   }));
   return {
     menaces,

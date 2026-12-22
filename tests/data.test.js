@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { actionPour } from '../js/rules.js';
+import { actionPour, menacePour, motifPour } from '../js/rules.js';
 import { traducteur, LANGUES } from '../js/i18n.js';
 import { sourcesVideo, imageBottes } from '../js/videos.js';
 
@@ -76,4 +76,17 @@ test('vidéos : le format léger en premier, trois sources', () => {
   assert.match(sourcesVideo(leona, 'E')[0].src, /0089\/ability_0089_E1\.webm$/);
   assert.match(sourcesVideo(leona, 'E', 'mp4')[0].src, /\.mp4$/);
   assert.equal(sourcesVideo(leona, 'E').length, 3);
+});
+
+test('chaque duel a une raison courte dans les deux langues', () => {
+  for (const langue of LANGUES) {
+    const { pourquoi } = traducteur(langue);
+    for (const moi of [undefined, ...champions]) {
+      for (const ennemi of champions) {
+        const phrase = pourquoi(menacePour(ennemi, moi), motifPour(ennemi, moi));
+        assert.ok(!/undefined|null/.test(phrase) && phrase.length > 8 && phrase.length <= 105,
+          `${langue}, ${moi?.id} contre ${ennemi.id} : ${phrase}`);
+      }
+    }
+  }
 });

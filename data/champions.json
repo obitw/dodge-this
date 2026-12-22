@@ -28,7 +28,8 @@
       "conseil": {
         "en": "Drags you back to the centre: leave the area fast.",
         "fr": "Te ramène au centre : sors vite de la zone."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "combattant",
@@ -76,7 +77,8 @@
       "conseil": {
         "en": "Charm: sidestep it or wait until it's gone.",
         "fr": "Charme : esquive-le ou attends qu'il parte."
-      }
+      },
+      "effet": "charme"
     },
     "profil": {
       "role": "mage",
@@ -122,6 +124,10 @@
       "conseil": {
         "en": "Invisible inside her smoke: wait for it to end.",
         "fr": "Invisible dans sa fumée : attends la fin."
+      },
+      "raison": {
+        "en": "You can't target her while she sets up her next combo.",
+        "fr": "Impossible à cibler pendant qu'elle prépare son combo."
       }
     },
     "profil": {
@@ -170,6 +176,10 @@
       "conseil": {
         "en": "Escapes with his grappling hook.",
         "fr": "S'échappe au grappin."
+      },
+      "raison": {
+        "en": "He escapes if you go in too early.",
+        "fr": "Il s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -225,7 +235,8 @@
         "en": "Knocks you up, then knocks you away.",
         "fr": "Te projette puis te repousse."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -273,7 +284,8 @@
       "conseil": {
         "en": "Grabs you and stuns you.",
         "fr": "T'attrape et te stun."
-      }
+      },
+      "effet": "suppression"
     },
     "profil": {
       "role": "combattant",
@@ -327,7 +339,8 @@
       "conseil": {
         "en": "Two stunning Qs, then an area R.",
         "fr": "Deux Q qui stun, puis R de zone."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tank",
@@ -371,7 +384,8 @@
       "conseil": {
         "en": "Stun. She revives as an egg: finish the egg.",
         "fr": "Stun. Elle renaît en œuf : finis l'œuf."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -417,7 +431,8 @@
       "conseil": {
         "en": "After 4 spells the next one stuns: often her R.",
         "fr": "Après 4 sorts, le suivant stun : souvent son R."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -460,6 +475,10 @@
       "conseil": {
         "en": "Heavy area damage. The effect depends on his weapon: with the purple one, a 99% slow, then a possible root.",
         "fr": "Gros dégâts de zone. L'effet dépend de son arme : avec la violette, ralentit de 99 %, puis root possible."
+      },
+      "raison": {
+        "en": "One hit deals heavy damage to your whole team.",
+        "fr": "Un seul tir fait très mal à toute ton équipe."
       }
     },
     "profil": {
@@ -504,7 +523,8 @@
       "conseil": {
         "en": "A stunning arrow from very far away.",
         "fr": "Flèche qui stun de loin."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tireur",
@@ -549,7 +569,8 @@
       "conseil": {
         "en": "Area stun or knock-up.",
         "fr": "Stun ou projection de zone."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -597,7 +618,8 @@
       "conseil": {
         "en": "The area slows you while she jumps from edge to edge.",
         "fr": "Zone qui te ralentit : elle se téléporte d'un bord à l'autre."
-      }
+      },
+      "effet": "ralentissement"
     },
     "profil": {
       "role": "mage",
@@ -645,7 +667,8 @@
       "conseil": {
         "en": "The wall pushes you back.",
         "fr": "Mur qui te repousse."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "mage",
@@ -699,7 +722,8 @@
       "conseil": {
         "en": "Stuns you against a wall, and freezes a whole area.",
         "fr": "Stun contre un mur, stase de zone."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -741,7 +765,8 @@
       "conseil": {
         "en": "Knocks you up.",
         "fr": "Te projette."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -792,7 +817,8 @@
       "conseil": {
         "en": "Hook: stay behind minions.",
         "fr": "Grappin : reste derrière les sbires."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "tank",
@@ -835,7 +861,8 @@
       "conseil": {
         "en": "Stuns if you are already on fire.",
         "fr": "Stun si tu brûles déjà."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -887,7 +914,8 @@
       "conseil": {
         "en": "Stun on the 4th hit, then an area R.",
         "fr": "Stun au 4e coup, R de zone."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tank",
@@ -935,7 +963,8 @@
       "conseil": {
         "en": "Targeted stun. Once she charges, she can't stop.",
         "fr": "Stun ciblé. Fonce sans pouvoir s'arrêter."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -979,7 +1008,8 @@
       "conseil": {
         "en": "Her traps root you.",
         "fr": "Pièges qui root."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "tireur",
@@ -1029,7 +1059,8 @@
         "en": "Knocks you up and stuns you off the wall. Her R locks you in.",
         "fr": "Te projette et te stun en sortant du mur. Son R t'enferme."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -1081,7 +1112,8 @@
       "conseil": {
         "en": "Stuns you if you face her: turn around.",
         "fr": "Stun si tu la regardes : tourne-toi."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -1131,7 +1163,8 @@
       "conseil": {
         "en": "Knocks you up, then silences you.",
         "fr": "Te projette, puis silence."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -1174,6 +1207,10 @@
       "conseil": {
         "en": "Escapes.",
         "fr": "S'échappe."
+      },
+      "raison": {
+        "en": "He escapes if you go in too early.",
+        "fr": "Il s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -1221,7 +1258,8 @@
       "conseil": {
         "en": "Pulls you in. Avoid long fights.",
         "fr": "T'attire. Fuis les longs combats."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "combattant",
@@ -1264,7 +1302,8 @@
       "conseil": {
         "en": "Pulls everyone onto her.",
         "fr": "Attire tout le monde sur elle."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "combattant",
@@ -1312,6 +1351,10 @@
       "conseil": {
         "en": "Ignores the first CC and is very tanky: leave him for last.",
         "fr": "Ignore le premier CC, très tanky : garde-le pour la fin."
+      },
+      "raison": {
+        "en": "He ignores your team's first CC and soaks up all your damage.",
+        "fr": "Il ignore le premier CC et encaisse tous tes dégâts."
       }
     },
     "profil": {
@@ -1360,7 +1403,8 @@
       "conseil": {
         "en": "Pushes you aside and interrupts you.",
         "fr": "Te pousse et interrompt."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "tireur",
@@ -1403,7 +1447,8 @@
       "conseil": {
         "en": "The area stuns: get out. His R heals him.",
         "fr": "Zone qui stun : sors-en. Son R le soigne."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "assassin",
@@ -1453,7 +1498,8 @@
         "en": "Her cocoon stuns.",
         "fr": "Cocon qui stun."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "stun"
     },
     "profil": {
       "role": "assassin",
@@ -1505,7 +1551,8 @@
       "conseil": {
         "en": "Charms you after the mark: move away.",
         "fr": "Charme après la marque : éloigne-toi."
-      }
+      },
+      "effet": "charme"
     },
     "profil": {
       "role": "assassin",
@@ -1557,6 +1604,10 @@
       "conseil": {
         "en": "Teleports nearby: wait for it before you go in.",
         "fr": "Se téléporte tout près : attends-le avant d'aller sur lui."
+      },
+      "raison": {
+        "en": "He escapes if you go in too early.",
+        "fr": "Il s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -1612,7 +1663,8 @@
       "conseil": {
         "en": "Targeted fear, and an R out of the shadows.",
         "fr": "Peur ciblée, R en sortant de l'ombre."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "mage",
@@ -1657,6 +1709,10 @@
       "conseil": {
         "en": "Parries everything for a moment, spells included. If she parries a CC, she stuns you.",
         "fr": "Pare tout un court instant, sorts compris. Si elle pare un CC, elle te stun."
+      },
+      "raison": {
+        "en": "Blocks everything, and stuns you if she parries a CC.",
+        "fr": "Bloque tout, et te stun si elle pare un CC."
       }
     },
     "profil": {
@@ -1705,6 +1761,10 @@
       "conseil": {
         "en": "Untargetable. His R knocks you up.",
         "fr": "Intouchable. Son R te projette."
+      },
+      "raison": {
+        "en": "He avoids your key spells, then jumps back on you.",
+        "fr": "Il évite tes gros sorts, puis te retombe dessus."
       }
     },
     "profil": {
@@ -1759,7 +1819,8 @@
       "conseil": {
         "en": "Taunt, then knock-up.",
         "fr": "Provocation, puis projection."
-      }
+      },
+      "effet": "provocation"
     },
     "profil": {
       "role": "tank",
@@ -1808,6 +1869,10 @@
       "conseil": {
         "en": "Kegs: don't stand next to them.",
         "fr": "Barils : ne reste pas à côté."
+      },
+      "raison": {
+        "en": "His chained kegs take a huge part of your health.",
+        "fr": "Ses barils en chaîne t'enlèvent énormément de vie."
       }
     },
     "profil": {
@@ -1856,7 +1921,8 @@
       "conseil": {
         "en": "Silence: you can't cast. His R executes.",
         "fr": "Silence : tu ne peux plus lancer de sorts. Son R exécute."
-      }
+      },
+      "effet": "silence"
     },
     "profil": {
       "role": "combattant",
@@ -1902,7 +1968,8 @@
       "conseil": {
         "en": "In Mega form, he stuns you against a wall.",
         "fr": "En Mega, stun contre un mur."
-      }
+      },
+      "effet": "mur"
     },
     "profil": {
       "role": "combattant",
@@ -1956,7 +2023,8 @@
       "conseil": {
         "en": "Stuns you, then blasts you away.",
         "fr": "Stun, puis te repousse."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tank",
@@ -2004,6 +2072,10 @@
       "conseil": {
         "en": "His smoke cuts your vision.",
         "fr": "Fumée qui coupe la vision."
+      },
+      "raison": {
+        "en": "You lose your vision while he keeps shooting.",
+        "fr": "Tu ne vois plus rien pendant qu'il tire."
       }
     },
     "profil": {
@@ -2054,6 +2126,10 @@
       "conseil": {
         "en": "Untargetable from outside: step into the mist.",
         "fr": "Intouchable de l'extérieur : entre dans la brume."
+      },
+      "raison": {
+        "en": "Nothing hits her from outside the mist.",
+        "fr": "Rien ne la touche depuis l'extérieur de la brume."
       }
     },
     "profil": {
@@ -2104,7 +2180,8 @@
       "conseil": {
         "en": "A charge that fears you.",
         "fr": "Charge avec peur."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "combattant",
@@ -2150,7 +2227,8 @@
         "en": "His grenade stuns.",
         "fr": "Grenade qui stun."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -2195,7 +2273,8 @@
       "conseil": {
         "en": "Fear, root or pull.",
         "fr": "Peur, root ou attraction."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "mage",
@@ -2235,6 +2314,10 @@
       "conseil": {
         "en": "Leave her area, don't fight inside it.",
         "fr": "Sors de sa zone, ne te bats pas dedans."
+      },
+      "raison": {
+        "en": "The more champions she hits, the more tentacles strike you.",
+        "fr": "Plus elle touche de champions, plus les tentacules te frappent."
       }
     },
     "profil": {
@@ -2279,7 +2362,8 @@
       "conseil": {
         "en": "Stuns between the two blades.",
         "fr": "Stun entre les deux lames."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -2329,7 +2413,8 @@
         "en": "Root.",
         "fr": "Root."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "root"
     },
     "profil": {
       "role": "support",
@@ -2377,7 +2462,8 @@
       "conseil": {
         "en": "Knocks you up, then pushes you away.",
         "fr": "Te projette, te repousse."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "support",
@@ -2424,7 +2510,8 @@
       "conseil": {
         "en": "Knocks you up. His R locks you in.",
         "fr": "Te projette. Son R t'enferme."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -2476,6 +2563,10 @@
       "conseil": {
         "en": "Dodges every auto attack, then stuns around him: back off.",
         "fr": "Esquive toutes les autos, puis stun autour de lui : recule."
+      },
+      "raison": {
+        "en": "Dodges every auto attack, then stuns you.",
+        "fr": "Esquive toutes les autos, puis te stun."
       }
     },
     "profil": {
@@ -2529,7 +2620,8 @@
       "conseil": {
         "en": "The hammer blow knocks you back.",
         "fr": "Coup de marteau qui te repousse."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "combattant",
@@ -2572,7 +2664,8 @@
       "conseil": {
         "en": "Roots you if you are already marked.",
         "fr": "Root si tu es déjà marqué."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "tireur",
@@ -2615,7 +2708,8 @@
       "conseil": {
         "en": "Her traps root you.",
         "fr": "Pièges qui root."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "tireur",
@@ -2659,7 +2753,8 @@
       "conseil": {
         "en": "Carries you out of the fight.",
         "fr": "T'emporte hors du fight."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "tank",
@@ -2705,7 +2800,11 @@
         "en": "Repositions with a shield.",
         "fr": "Se repositionne avec un bouclier."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "She lands next to you as soon as you are marked.",
+        "fr": "Elle arrive près de toi dès que tu es marqué."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -2747,7 +2846,8 @@
       "conseil": {
         "en": "Throws her support, who knocks you back.",
         "fr": "Lance son support, qui te projette."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "tireur",
@@ -2798,7 +2898,8 @@
       "conseil": {
         "en": "Roots you if you stay close to her.",
         "fr": "Root si tu restes près d'elle."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "support",
@@ -2845,6 +2946,10 @@
       "conseil": {
         "en": "Still deals damage after death: move away.",
         "fr": "Fait des dégâts même mort : éloigne-toi."
+      },
+      "raison": {
+        "en": "Killing him doesn't stop his damage.",
+        "fr": "Le tuer n'arrête pas ses dégâts."
       }
     },
     "profil": {
@@ -2887,6 +2992,10 @@
       "conseil": {
         "en": "Teleports again and again.",
         "fr": "Blinks répétés."
+      },
+      "raison": {
+        "en": "He sticks to you with one blink after another.",
+        "fr": "Il te colle en se téléportant sans arrêt."
       }
     },
     "profil": {
@@ -2939,7 +3048,11 @@
         "en": "She channels: hit her with a CC then.",
         "fr": "Canalise : tape-la à ce moment."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "Huge damage if nobody interrupts her.",
+        "fr": "Dégâts énormes si personne ne l'interrompt."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -2987,6 +3100,10 @@
       "conseil": {
         "en": "Invulnerable: switch target, then come back.",
         "fr": "Invincible : change de cible puis reviens."
+      },
+      "raison": {
+        "en": "Your burst is wasted on an invulnerable target.",
+        "fr": "Tes gros dégâts sont perdus sur une cible invulnérable."
       }
     },
     "profil": {
@@ -3033,6 +3150,10 @@
       "conseil": {
         "en": "Untargetable inside you. In red form (Rhaast), his W knocks you up.",
         "fr": "Intouchable dans ton corps. En forme rouge (Rhaast), son W te projette."
+      },
+      "raison": {
+        "en": "You can't hit him, and he heals inside you.",
+        "fr": "Tu ne peux pas le toucher, et il se soigne en toi."
       }
     },
     "profil": {
@@ -3081,7 +3202,8 @@
       "conseil": {
         "en": "Area stun: don't stay inside.",
         "fr": "Stun de zone : ne reste pas dedans."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -3125,7 +3247,11 @@
         "en": "Invisible. Don't stay alone.",
         "fr": "Invisible. Ne reste pas isolé."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "He disappears, then hits much harder if you are alone.",
+        "fr": "Il disparaît, puis frappe bien plus fort si tu es seul."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -3173,6 +3299,10 @@
       "conseil": {
         "en": "Nobody dies inside the area.",
         "fr": "Personne ne meurt dans la zone."
+      },
+      "raison": {
+        "en": "Your kill is wasted: nobody can die inside.",
+        "fr": "Ton kill est perdu : personne ne meurt dedans."
       }
     },
     "profil": {
@@ -3223,7 +3353,8 @@
         "en": "Pulls you in. Charges with R.",
         "fr": "T'attire. Charge en R."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "attraction"
     },
     "profil": {
       "role": "combattant",
@@ -3277,7 +3408,8 @@
       "conseil": {
         "en": "Slows. He has no escape: go in if you can reach him.",
         "fr": "Ralentit. Aucune fuite : vas-y si tu peux le rejoindre."
-      }
+      },
+      "effet": "ralentissement"
     },
     "profil": {
       "role": "tireur",
@@ -3325,7 +3457,8 @@
       "conseil": {
         "en": "The chain roots you: get out of range.",
         "fr": "Chaîne qui root : casse la distance."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "assassin",
@@ -3374,7 +3507,8 @@
       "conseil": {
         "en": "His kick throws you out of the fight.",
         "fr": "Coup de pied qui te sort du fight."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "combattant",
@@ -3429,7 +3563,8 @@
       "conseil": {
         "en": "Root, stun, then an area stun.",
         "fr": "Root, stun, puis stun de zone."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "tank",
@@ -3472,7 +3607,8 @@
       "conseil": {
         "en": "Puts you to sleep if she hit you before.",
         "fr": "T'endort si elle t'a touché avant."
-      }
+      },
+      "effet": "sommeil"
     },
     "profil": {
       "role": "combattant",
@@ -3522,7 +3658,8 @@
       "conseil": {
         "en": "Root, then a targeted stun.",
         "fr": "Root, puis stun ciblé."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -3567,6 +3704,10 @@
       "conseil": {
         "en": "Teleports, then dashes. His R executes: don't go in on low health.",
         "fr": "Se téléporte puis fonce. Son R exécute : n'entre pas avec peu de vie."
+      },
+      "raison": {
+        "en": "He is on you at once, and his R finishes low targets.",
+        "fr": "Il est sur toi d'un coup, et son R achève les blessés."
       }
     },
     "profil": {
@@ -3615,6 +3756,10 @@
       "conseil": {
         "en": "Short dash.",
         "fr": "Dash court."
+      },
+      "raison": {
+        "en": "He escapes if you go in too early.",
+        "fr": "Il s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -3664,7 +3809,8 @@
       "conseil": {
         "en": "Targeted polymorph: wait for it before you go in.",
         "fr": "Polymorph ciblé : attends-le absolument."
-      }
+      },
+      "effet": "polymorphe"
     },
     "profil": {
       "role": "support",
@@ -3708,7 +3854,8 @@
       "conseil": {
         "en": "Root.",
         "fr": "Root."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -3753,7 +3900,8 @@
       "conseil": {
         "en": "Knocks you up. His E slows attack speed.",
         "fr": "Te projette. Son E ralentit la vitesse des autos."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -3797,7 +3945,8 @@
       "conseil": {
         "en": "Suppression: wait until he uses it on someone else.",
         "fr": "Suppression : attends qu'il le mette sur un autre."
-      }
+      },
+      "effet": "suppression"
     },
     "profil": {
       "role": "mage",
@@ -3851,7 +4000,8 @@
       "conseil": {
         "en": "Targeted root, then a wave of roots.",
         "fr": "Root ciblé, vague de root."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "tank",
@@ -3900,6 +4050,10 @@
       "conseil": {
         "en": "Untargetable during his Q.",
         "fr": "Intouchable pendant son Q."
+      },
+      "raison": {
+        "en": "He avoids your key spell and hits you at the same time.",
+        "fr": "Il évite ton sort important tout en te frappant."
       }
     },
     "profil": {
@@ -3949,7 +4103,8 @@
       "conseil": {
         "en": "Root. Her W reflects projectiles.",
         "fr": "Root. Son W renvoie les projectiles."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -3999,7 +4154,8 @@
       "conseil": {
         "en": "Pushes you back. His R removes CC.",
         "fr": "Te repousse. Son R retire les CC."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "support",
@@ -4051,6 +4207,10 @@
       "conseil": {
         "en": "She channels in place: interrupt her or leave the cone.",
         "fr": "Canalise sur place : interromps-la ou sors du cône."
+      },
+      "raison": {
+        "en": "Standing in the cone melts your whole team.",
+        "fr": "Rester dans le cône fait fondre toute ton équipe."
       }
     },
     "profil": {
@@ -4096,6 +4256,10 @@
       "conseil": {
         "en": "Isolates you in a 1v1 and steals your stats.",
         "fr": "T'isole en 1v1 et vole tes stats."
+      },
+      "raison": {
+        "en": "Your team can't help you for several seconds.",
+        "fr": "Ton équipe ne peut plus t'aider pendant plusieurs secondes."
       }
     },
     "profil": {
@@ -4146,7 +4310,8 @@
       "conseil": {
         "en": "Long root, then a stun if you stay close.",
         "fr": "Long root, puis stun si tu restes près."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -4191,6 +4356,10 @@
       "conseil": {
         "en": "Rushes you with her pack. Her W makes her untargetable.",
         "fr": "Fonce sur toi avec sa meute. Son W la rend intouchable."
+      },
+      "raison": {
+        "en": "She runs you down with her whole pack.",
+        "fr": "Elle te rattrape avec toute sa meute."
       }
     },
     "profil": {
@@ -4245,7 +4414,8 @@
       "conseil": {
         "en": "A stunning bubble, then a wave.",
         "fr": "Bulle qui stun, vague."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -4288,6 +4458,10 @@
       "conseil": {
         "en": "Huge slow, and slower auto attacks.",
         "fr": "Énorme slow et autos ralenties."
+      },
+      "raison": {
+        "en": "A huge slow: you can't run, and your autos crawl.",
+        "fr": "Te ralentit énormément, tes autos aussi."
       }
     },
     "profil": {
@@ -4340,7 +4514,8 @@
       "conseil": {
         "en": "Hook, targeted R, and his first auto roots.",
         "fr": "Grappin, R ciblé, root sur auto."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "tank",
@@ -4390,7 +4565,8 @@
       "conseil": {
         "en": "Root, then an area stun.",
         "fr": "Root, puis stun de zone."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -4431,6 +4607,10 @@
       "conseil": {
         "en": "The farther her spear flies, the more it hurts.",
         "fr": "Lance qui fait mal de loin."
+      },
+      "raison": {
+        "en": "One spear from afar can take half your health.",
+        "fr": "Une lance de loin peut t'enlever la moitié de ta vie."
       }
     },
     "profil": {
@@ -4481,6 +4661,10 @@
       "conseil": {
         "en": "Dodges every auto attack: wait it out.",
         "fr": "Esquive toutes les autos : attends la fin."
+      },
+      "raison": {
+        "en": "Dodges every auto attack for a moment.",
+        "fr": "Esquive toutes les autos un court instant."
       }
     },
     "profil": {
@@ -4535,7 +4719,8 @@
         "en": "Fears you if you stay tethered.",
         "fr": "Peur si tu restes attaché."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "peur"
     },
     "profil": {
       "role": "assassin",
@@ -4587,7 +4772,8 @@
       "conseil": {
         "en": "His snowball knocks you up.",
         "fr": "Boule de neige qui te projette."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -4630,6 +4816,10 @@
       "conseil": {
         "en": "Ignores all CC while he keeps attacking: keep your distance.",
         "fr": "Ignore tous les CC tant qu'il attaque : garde tes distances."
+      },
+      "raison": {
+        "en": "Your CC does nothing to him.",
+        "fr": "Tes CC ne lui font rien."
       }
     },
     "profil": {
@@ -4682,7 +4872,8 @@
       "conseil": {
         "en": "Pulls you onto the ball.",
         "fr": "T'attire sur la boule."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "mage",
@@ -4730,7 +4921,8 @@
       "conseil": {
         "en": "Knocks you up twice.",
         "fr": "Te projette deux fois."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -4780,7 +4972,8 @@
       "conseil": {
         "en": "Targeted stun. His E blocks everything from the front.",
         "fr": "Stun ciblé. Son E bloque de face."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -4833,7 +5026,8 @@
       "conseil": {
         "en": "Stuns you against a wall: stay away from walls.",
         "fr": "Stun contre un mur : reste loin des murs."
-      }
+      },
+      "effet": "mur"
     },
     "profil": {
       "role": "tank",
@@ -4876,7 +5070,8 @@
       "conseil": {
         "en": "Stuns when the ghost returns.",
         "fr": "Stun au retour du fantôme."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -4925,7 +5120,8 @@
       "conseil": {
         "en": "Stuns near walls and the river.",
         "fr": "Stun près des murs et de la rivière."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "assassin",
@@ -4973,6 +5169,10 @@
       "conseil": {
         "en": "Interrupts and slows you, then leaps away. Her Q cuts your vision.",
         "fr": "T'interrompt, te ralentit et rebondit loin. Son Q réduit ta vision."
+      },
+      "raison": {
+        "en": "Interrupts and slows you, then she is out of reach.",
+        "fr": "T'interrompt, te ralentit, puis elle est hors de portée."
       }
     },
     "profil": {
@@ -5021,7 +5221,8 @@
       "conseil": {
         "en": "Knocks you up, then charms you.",
         "fr": "Te projette, puis charme."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "support",
@@ -5069,7 +5270,8 @@
       "conseil": {
         "en": "Targeted taunt, and his W returns damage to attackers.",
         "fr": "Provocation ciblée, et son W renvoie les coups."
-      }
+      },
+      "effet": "provocation"
     },
     "profil": {
       "role": "tank",
@@ -5113,7 +5315,8 @@
       "conseil": {
         "en": "Knocks you up when she surfaces.",
         "fr": "Te projette en sortant de terre."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -5165,7 +5368,8 @@
       "conseil": {
         "en": "Knocks you up, then pulls you in.",
         "fr": "Te projette, puis attire."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -5214,7 +5418,8 @@
       "conseil": {
         "en": "Makes you attack your allies.",
         "fr": "Te fait taper tes alliés."
-      }
+      },
+      "effet": "folie"
     },
     "profil": {
       "role": "support",
@@ -5257,7 +5462,8 @@
       "conseil": {
         "en": "Targeted stun.",
         "fr": "Stun ciblé."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -5306,7 +5512,8 @@
         "en": "Roots you when empowered.",
         "fr": "Root en version renforcée."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "root"
     },
     "profil": {
       "role": "assassin",
@@ -5353,7 +5560,8 @@
       "conseil": {
         "en": "Short stun around her.",
         "fr": "Stun court autour d'elle."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -5400,7 +5608,8 @@
       "conseil": {
         "en": "Fire trail on the ground: get out of it.",
         "fr": "Traînée au sol : sors-en."
-      }
+      },
+      "effet": "ralentissement"
     },
     "profil": {
       "role": "combattant",
@@ -5444,7 +5653,8 @@
         "en": "Roots you if his E hit first.",
         "fr": "Root si E avant."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -5487,6 +5697,10 @@
       "conseil": {
         "en": "Whirlwind of bullets: stun her or back off.",
         "fr": "Tourbillon : stun-la ou recule."
+      },
+      "raison": {
+        "en": "Everyone around her melts in two seconds.",
+        "fr": "Tout le monde fond autour d'elle en deux secondes."
       }
     },
     "profil": {
@@ -5540,7 +5754,8 @@
       "conseil": {
         "en": "Long-range stun. Her E stuns up close.",
         "fr": "Stun de loin. E stun au contact."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tank",
@@ -5588,7 +5803,8 @@
       "conseil": {
         "en": "Delayed root.",
         "fr": "Root à retardement."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "support",
@@ -5635,7 +5851,8 @@
       "conseil": {
         "en": "Charms everyone in a line.",
         "fr": "Charme en ligne."
-      }
+      },
+      "effet": "charme"
     },
     "profil": {
       "role": "support",
@@ -5677,7 +5894,8 @@
       "conseil": {
         "en": "Stun. Avoid the centre of his W.",
         "fr": "Stun. Évite le centre de son W."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -5720,7 +5938,8 @@
       "conseil": {
         "en": "Boxes that fear you. His R makes a clone.",
         "fr": "Boîtes qui font peur. R crée un clone."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "assassin",
@@ -5789,7 +6008,12 @@
         "conseil": {
           "en": "Taunt: he forces you to attack him.",
           "fr": "Provocation : il te force à le taper."
-        }
+        },
+        "effet": "provocation"
+      },
+      "raison": {
+        "en": "Blocks every auto attack inside the dome.",
+        "fr": "Bloque toutes les autos dans le dôme."
       }
     },
     "profil": {
@@ -5844,7 +6068,8 @@
       "conseil": {
         "en": "Transforms and fears everyone in her path.",
         "fr": "Se transforme et fait peur sur son passage."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "combattant",
@@ -5891,7 +6116,8 @@
       "conseil": {
         "en": "Throws you behind him: don't chase him.",
         "fr": "Te jette derrière lui : ne le poursuis pas."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "tank",
@@ -5940,7 +6166,8 @@
       "conseil": {
         "en": "A charged stun, and a long-range charge.",
         "fr": "Stun chargé, charge de loin."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -5980,6 +6207,10 @@
       "conseil": {
         "en": "Her shield blocks one spell.",
         "fr": "Bouclier contre un sort."
+      },
+      "raison": {
+        "en": "Your key spell is wasted on her shield.",
+        "fr": "Ton sort important est perdu dans son bouclier."
       }
     },
     "profil": {
@@ -6028,7 +6259,8 @@
       "conseil": {
         "en": "Grabs you and carries you away.",
         "fr": "T'attrape et t'emporte."
-      }
+      },
+      "effet": "suppression"
     },
     "profil": {
       "role": "tank",
@@ -6071,6 +6303,10 @@
       "conseil": {
         "en": "Flies over walls.",
         "fr": "S'envole au-dessus des murs."
+      },
+      "raison": {
+        "en": "He escapes if you go in too early.",
+        "fr": "Il s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -6120,7 +6356,8 @@
       "conseil": {
         "en": "Area stun.",
         "fr": "Stun de zone."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -6164,7 +6401,8 @@
       "conseil": {
         "en": "Silence area, and a root if you stay.",
         "fr": "Zone de silence, root si tu restes."
-      }
+      },
+      "effet": "silence"
     },
     "profil": {
       "role": "support",
@@ -6208,7 +6446,8 @@
       "conseil": {
         "en": "Roots you on the way back.",
         "fr": "Root au retour."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
@@ -6254,7 +6493,8 @@
         "en": "Chain, then knock-up. Steals an ultimate.",
         "fr": "Chaîne puis projection. Vole un ult."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "stun"
     },
     "profil": {
       "role": "assassin",
@@ -6303,7 +6543,8 @@
       "conseil": {
         "en": "Pushes you back, and her spheres stun.",
         "fr": "Te repousse et stun avec ses boules."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -6350,7 +6591,8 @@
       "conseil": {
         "en": "Stuns at 3 stacks. Can swallow you.",
         "fr": "Stun à 3 marques. Peut t'avaler."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "tank",
@@ -6398,7 +6640,8 @@
       "conseil": {
         "en": "Throws you. Don't dash through her E.",
         "fr": "Te projette. Évite de dash dans son E."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "mage",
@@ -6440,7 +6683,11 @@
         "en": "Invisible for a moment.",
         "fr": "Invisible un instant."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "You lose sight of him just before the blades return.",
+        "fr": "Tu le perds de vue juste avant le retour des lames."
+      }
     },
     "profil": {
       "role": "assassin",
@@ -6487,7 +6734,8 @@
       "conseil": {
         "en": "Stun, then his team becomes invulnerable.",
         "fr": "Stun, puis équipe invincible."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -6541,7 +6789,8 @@
       "conseil": {
         "en": "Blind: your auto attacks miss, so wait it out. Spells still land.",
         "fr": "Aveuglé : tes autos ratent, attends la fin. Les sorts passent."
-      }
+      },
+      "effet": "aveuglement"
     },
     "profil": {
       "role": "tireur",
@@ -6591,7 +6840,8 @@
         "en": "Hook, then he flings you.",
         "fr": "Grappin, puis te repousse."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "attraction"
     },
     "profil": {
       "role": "support",
@@ -6636,7 +6886,8 @@
       "conseil": {
         "en": "Knocks you far away.",
         "fr": "Te repousse loin."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "tireur",
@@ -6687,6 +6938,10 @@
       "conseil": {
         "en": "The pillar blocks your path. He steals stats from tanks.",
         "fr": "Pilier qui bloque. Vole tes stats aux tanks."
+      },
+      "raison": {
+        "en": "The pillar cuts your path and slows you.",
+        "fr": "Le pilier te coupe la route et te ralentit."
       }
     },
     "profil": {
@@ -6732,6 +6987,10 @@
       "conseil": {
         "en": "Can't die for 5 s: switch target.",
         "fr": "Immortel 5 s : change de cible."
+      },
+      "raison": {
+        "en": "Your damage can't kill him for 5 seconds.",
+        "fr": "Tes dégâts ne peuvent pas le tuer pendant 5 secondes."
       }
     },
     "profil": {
@@ -6784,7 +7043,8 @@
         "en": "Yellow card: targeted stun.",
         "fr": "Carte jaune, stun ciblé."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -6825,7 +7085,11 @@
         "en": "Invisible. Very fragile.",
         "fr": "Invisible. Très fragile."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "You don't see him coming until he shoots.",
+        "fr": "Tu ne le vois pas arriver avant qu'il tire."
+      }
     },
     "profil": {
       "role": "tireur",
@@ -6872,7 +7136,8 @@
       "conseil": {
         "en": "His first auto stuns. Recast, he ignores CC.",
         "fr": "Stun à sa première auto. Relancé, il ignore les CC."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -6923,7 +7188,8 @@
       "conseil": {
         "en": "Flips you, then executes you.",
         "fr": "Te retourne, puis exécute."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "combattant",
@@ -6972,7 +7238,8 @@
         "en": "A root that spreads.",
         "fr": "Root qui se propage."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "root"
     },
     "profil": {
       "role": "tireur",
@@ -7020,7 +7287,8 @@
       "conseil": {
         "en": "Knocks you back, and stuns you against a wall.",
         "fr": "Te repousse, stun contre un mur."
-      }
+      },
+      "effet": "mur"
     },
     "profil": {
       "role": "tireur",
@@ -7071,7 +7339,8 @@
       "conseil": {
         "en": "Cage: don't touch the edges.",
         "fr": "Cage : ne touche pas les bords."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -7115,7 +7384,8 @@
       "conseil": {
         "en": "Knocks you up.",
         "fr": "Te projette."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "mage",
@@ -7163,7 +7433,8 @@
       "conseil": {
         "en": "Her next spell fears you.",
         "fr": "Peur sur son prochain sort."
-      }
+      },
+      "effet": "peur"
     },
     "profil": {
       "role": "mage",
@@ -7206,7 +7477,8 @@
       "conseil": {
         "en": "Targeted: a dash is not enough to avoid it.",
         "fr": "Ciblé : un dash ne suffit pas à l'éviter."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -7254,7 +7526,8 @@
       "conseil": {
         "en": "Charged stun.",
         "fr": "Stun chargé."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -7301,7 +7574,8 @@
       "conseil": {
         "en": "The area stuns you if you stay.",
         "fr": "Zone qui stun si tu restes."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -7344,6 +7618,10 @@
       "conseil": {
         "en": "Untargetable for 2 s: keep your big spells for after.",
         "fr": "Intouchable 2 s : garde tes gros sorts pour après."
+      },
+      "raison": {
+        "en": "Your key spells hit nothing for 2 seconds.",
+        "fr": "Tes gros sorts ne touchent rien pendant 2 secondes."
       }
     },
     "profil": {
@@ -7394,7 +7672,8 @@
       "conseil": {
         "en": "Targeted stun at close range.",
         "fr": "Stun ciblé au contact."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "combattant",
@@ -7445,7 +7724,8 @@
         "en": "Suppression, then fear.",
         "fr": "Suppression, puis peur."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "effet": "suppression"
     },
     "profil": {
       "role": "combattant",
@@ -7491,7 +7771,8 @@
       "conseil": {
         "en": "Knocks you up twice.",
         "fr": "Te projette deux fois."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -7543,6 +7824,10 @@
       "conseil": {
         "en": "Untargetable, then her feathers root you.",
         "fr": "Intouchable, puis root des plumes."
+      },
+      "raison": {
+        "en": "Your engage hits nothing, then her feathers root you.",
+        "fr": "Ton engage ne touche rien, puis ses plumes t'immobilisent."
       }
     },
     "profil": {
@@ -7592,7 +7877,8 @@
       "conseil": {
         "en": "Stun, longer from far away.",
         "fr": "Stun, plus long de loin."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "mage",
@@ -7637,7 +7923,8 @@
       "conseil": {
         "en": "Knocks you up on the 3rd hit.",
         "fr": "Te projette au 3e coup."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -7691,7 +7978,8 @@
       "conseil": {
         "en": "Tornado, then R.",
         "fr": "Tornade puis R."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -7745,7 +8033,8 @@
       "conseil": {
         "en": "Knocks you up, then R in a line.",
         "fr": "Te projette, puis R en ligne."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "combattant",
@@ -7789,7 +8078,11 @@
         "en": "Traps you in a wall: break it.",
         "fr": "T'enferme dans un mur : casse-le."
       },
-      "format": "mp4"
+      "format": "mp4",
+      "raison": {
+        "en": "You are stuck, with his ghouls on top of you.",
+        "fr": "Tu es coincé avec ses goules sur le dos."
+      }
     },
     "profil": {
       "role": "combattant",
@@ -7829,6 +8122,10 @@
       "conseil": {
         "en": "Much stronger during her R.",
         "fr": "Beaucoup plus forte pendant son R."
+      },
+      "raison": {
+        "en": "Her attacks and spells all get much stronger.",
+        "fr": "Ses autos et ses sorts deviennent bien plus forts."
       }
     },
     "profil": {
@@ -7881,6 +8178,10 @@
       "conseil": {
         "en": "Untargetable on an ally: kill the ally.",
         "fr": "Intouchable sur un allié : tue l'allié."
+      },
+      "raison": {
+        "en": "You can't hit her while she heals her ally.",
+        "fr": "Tu ne peux pas la toucher pendant qu'elle soigne."
       }
     },
     "profil": {
@@ -7929,7 +8230,8 @@
       "conseil": {
         "en": "Pulls you in, then his Q knocks you up. Can revive.",
         "fr": "T'attire, puis Q te projette. Peut ressusciter."
-      }
+      },
+      "effet": "attraction"
     },
     "profil": {
       "role": "combattant",
@@ -7981,7 +8283,8 @@
       "conseil": {
         "en": "Leaps from far away and knocks you up.",
         "fr": "Saute de loin et te projette."
-      }
+      },
+      "effet": "projection"
     },
     "profil": {
       "role": "tank",
@@ -8027,6 +8330,10 @@
       "conseil": {
         "en": "Untargetable, then reappears on you.",
         "fr": "Intouchable, puis réapparaît sur toi."
+      },
+      "raison": {
+        "en": "You can't hit him, then his mark explodes for huge damage.",
+        "fr": "Impossible à toucher, puis sa marque explose et fait très mal."
       }
     },
     "profil": {
@@ -8075,6 +8382,10 @@
       "conseil": {
         "en": "Escapes over walls.",
         "fr": "S'échappe par les murs."
+      },
+      "raison": {
+        "en": "She escapes if you go in too early.",
+        "fr": "Elle s'échappe si tu y vas trop tôt."
       }
     },
     "profil": {
@@ -8124,7 +8435,8 @@
       "conseil": {
         "en": "Knocks you back.",
         "fr": "Te repousse."
-      }
+      },
+      "effet": "poussee"
     },
     "profil": {
       "role": "mage",
@@ -8175,7 +8487,8 @@
       "conseil": {
         "en": "A double bomb stuns. His R revives.",
         "fr": "Double bombe qui stun. R ressuscite."
-      }
+      },
+      "effet": "stun"
     },
     "profil": {
       "role": "support",
@@ -8220,7 +8533,8 @@
       "conseil": {
         "en": "The bubble puts you to sleep.",
         "fr": "Bulle qui endort."
-      }
+      },
+      "effet": "sommeil"
     },
     "profil": {
       "role": "mage",
@@ -8274,7 +8588,8 @@
       "conseil": {
         "en": "Root, then knock-up.",
         "fr": "Root, puis projection."
-      }
+      },
+      "effet": "root"
     },
     "profil": {
       "role": "mage",
