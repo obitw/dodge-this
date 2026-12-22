@@ -30,7 +30,7 @@ Tout est dans [`data/champions.json`](data/champions.json), un objet par champio
 - `surnoms` : les noms acceptés dans la recherche ;
 - `postes` : ses postes habituels, le principal en premier ;
 - `degats`, `style` (`engage` ou `protection`), `focus` (0 à 5) : ce qu'il est quand il est **en face** ;
-- `menace` : son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`). `niveau` va de 0 à 4, `sorts` commence par la touche montrée en vidéo, `forme` vaut `ligne`, `zone`, `cible`, `saut` ou `autour`, et `action` remplace l'action automatique ;
+- `menace` : son sort à surveiller, avec des textes en anglais (`en`) et en français (`fr`). `niveau` va de 0 à 4, `sorts` commence par la touche montrée en vidéo, `forme` vaut `ligne`, `zone`, `cible`, `saut` ou `autour`, et `action` remplace l'action automatique. `effet` (ou `raison`, un texte libre) dit ce que le sort te fait ;
 - `profil` : ce qu'il est quand c'est **toi** qui le joues (rôle, portée, autos ou sorts, AD ou AP, sorts d'esquive, bottes habituelles).
 
 Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js).
