@@ -49,11 +49,14 @@ Tape ton champion et les 5 d'en face. Le site te montre les trois sorts les plus
 | 🎯 **Focus** | Qui viser, qui engager ou qui protéger, selon ton rôle |
 | 👢 **Bottes** | Celles de ton champion, sauf si l'équipe d'en face impose autre chose |
 | 📈 **Difficulté** | De « Très facile » à « Très difficile », avec ton adversaire de lane compté double |
+| 🕐 **Early, mid, late** | Quoi faire à chaque phase, qui y est plus fort que toi et qui l'est moins |
 | 🔗 **Lien à partager** | L'équipe d'en face déjà remplie, chacun met son champion |
 | 📱 **Installable** | Comme une app, depuis le menu du navigateur |
 
 > [!NOTE]
 > Le danger et la difficulté sont des estimations à partir des sorts, pas des taux de victoire.
+>
+> Early, mid et late partent des vrais taux de victoire d'[op.gg](https://op.gg) (Émeraude et plus) selon la durée de la partie : moins de 25 minutes, 25 à 35, plus de 35. Contre ton adversaire de lane, on y ajoute le taux du duel. Ça dit qui gagne le plus souvent la partie, pas qui gagne un 1 contre 1.
 
 ## Lancer en local
 
@@ -64,6 +67,7 @@ python3 -m http.server 8000   # puis ouvre http://localhost:8000
 node --test                   # les tests
 node scripts/check-videos.mjs # liste les vidéos manquantes (environ 1 minute)
 node scripts/check-data.mjs   # compare la base à la dernière version de Data Dragon
+node scripts/maj-duels.mjs    # relève les taux de victoire sur op.gg (environ 30 secondes)
 ```
 
 ## Corriger un champion
@@ -92,13 +96,13 @@ Tout est dans [`data/champions.json`](data/champions.json), un objet par champio
 
 </details>
 
-Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js).
+Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js), celles d'early, mid et late dans [`js/plan.js`](js/plan.js), et tous les textes dans [`js/i18n.js`](js/i18n.js).
 
 ## Après un patch
 
 Chaque lundi, GitHub Actions compare la base à Data Dragon et teste les vidéos. S'il y a un nouveau champion, un sort modifié, une recharge changée ou une vidéo manquante, une issue s'ouvre. Relis les champions cités, corrige la base, puis lance `node scripts/check-data.mjs --maj` pour noter les sorts comme relus.
 
-Les postes et les bottes habituelles ont été relevés sur [op.gg](https://op.gg) au patch 16.24 ; ils ne se mettent pas à jour tout seuls.
+Les postes et les bottes habituelles ont été relevés sur [op.gg](https://op.gg) au patch 16.24 ; ils ne se mettent pas à jour tout seuls. Les taux de victoire de [`data/duels.json`](data/duels.json) non plus : relance `node scripts/maj-duels.mjs` quelques jours après un patch, le temps qu'il y ait assez de parties.
 
 ## Licence
 

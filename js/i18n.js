@@ -44,6 +44,118 @@ const TEXTES = {
     carry: (nom) => `Your carry from ${nom}`,
     niveaux: ['Very easy', 'Easy', 'Medium', 'Hard', 'Very hard'],
     recharge: 'Cooldown',
+    phases: { early: 'Early', mid: 'Mid', late: 'Late' },
+    durees: { early: 'under 25 min', mid: '25 to 35 min', late: 'over 35 min' },
+    etats: { gagne: 'You have the edge', egal: 'Even', perd: 'They have the edge' },
+    plusForts: 'Stronger than you', moinsForts: 'Weaker than you', personne: 'Nobody',
+    plan: {
+      early: {
+        lane: {
+          gagne: {
+            sort: (n, s) => `Pressure ${n}: fight as soon as the ${s} is used.`,
+            ultime: (n) => `Pressure ${n} before level 6, while there is no R.`,
+            passif: (n) => `Pressure ${n} from the first waves: you win the trades.`,
+          },
+          egal: {
+            sort: (n, s) => `Trade with ${n} only once the ${s} is used.`,
+            ultime: (n) => `Look for your lead on ${n} before level 6, while there is no R.`,
+            passif: (n) => `Keep trades with ${n} short, and stay close to your minions.`,
+          },
+          perd: {
+            sort: (n, s) => `Farm near your tower: don't fight ${n} while the ${s} is up.`,
+            ultime: (n) => `Farm near your tower, and be extra careful once ${n} has R.`,
+            passif: (n) => `Farm near your tower: ${n} wins the trades.`,
+          },
+        },
+        support: {
+          gagne: {
+            sort: (n, s) => `Harass ${n} and step up with your carry once the ${s} is used.`,
+            ultime: (n) => `Harass ${n} and step up with your carry before level 6.`,
+            passif: (n) => `Harass ${n} and step up with your carry from the first waves.`,
+          },
+          egal: {
+            sort: (n, s) => `Against ${n}, step up with your carry only once the ${s} is used.`,
+            ultime: (n) => `Against ${n}, look for your fight before level 6.`,
+            passif: (n) => `Against ${n}, take short fights, together with your carry.`,
+          },
+          perd: {
+            sort: (n, s) => `Stay near your tower with your carry while ${n} has the ${s}.`,
+            ultime: (n) => `Stay near your tower with your carry, above all once ${n} has R.`,
+            passif: (n) => `Stay near your tower with your carry: ${n} wins the trades.`,
+          },
+        },
+        jungle: {
+          gagne: (n) => `Invade and take the first objectives: ${n} is weaker early.`,
+          egal: (n) => `Gank first. Only fight ${n} if a lane can come and help.`,
+          perd: (n) => `Farm and avoid ${n}: no duel in the river.`,
+        },
+        equipe: {
+          gagne: () => 'Play aggressive: the enemy team is weaker than you early.',
+          egal: () => 'Only take safe fights and wait for a mistake.',
+          perd: () => "Play safe and don't force anything: they are stronger early.",
+        },
+      },
+      mid: {
+        tireur: {
+          fort: () => 'Take the first tower, then go to the dragons with your team.',
+          faible: () => 'Farm the safe waves and only fight with your team.',
+        },
+        mage: {
+          fort: () => 'Get to the dragons first and hold the area with your spells.',
+          faible: () => 'Clear waves from afar and keep your spells to defend.',
+        },
+        assassin: {
+          fort: (n) => `Look for ${n} on the sides, away from the team.`,
+          faible: (n) => `Only attack isolated targets, starting with ${n}.`,
+        },
+        combattant: {
+          fort: () => 'Push a side lane, then join your team at the dragon.',
+          faible: () => 'Push a side lane and avoid 5v5 fights.',
+        },
+        jungle: {
+          fort: () => 'Force the dragons with your team and punish every mistake.',
+          faible: () => 'Take the free camps and only fight with your team.',
+        },
+        tank: {
+          fort: (n) => `Start the fights around the dragon, on ${n} first.`,
+          faible: () => 'Wait for your team before engaging, and ward the dragon.',
+        },
+        support: {
+          fort: () => 'Ward the dragon early, then fight there with your team.',
+          faible: () => 'Stay with your carry and never go warding alone.',
+        },
+      },
+      late: {
+        tireur: {
+          fort: () => 'Stay behind your tank and hit the closest target.',
+          faible: () => 'Try to end fast: group for Baron and never walk alone.',
+        },
+        mage: {
+          fort: (n) => `Wait for the first engage, then land your combo on ${n}.`,
+          faible: () => 'Defend the towers with your spells and wait for a mistake.',
+        },
+        assassin: {
+          fort: (n) => `Come from the side and kill ${n} before the fight.`,
+          faible: (n) => `Wait until the crowd control is used, then go for ${n}.`,
+        },
+        combattant: {
+          fort: () => 'Push a side lane until two enemies come to stop you.',
+          faible: () => 'Stay grouped and protect your carry instead of pushing.',
+        },
+        jungle: {
+          fort: (n) => `Dive ${n} as soon as your team engages.`,
+          faible: () => 'Stay in front of your carry and keep Smite for Baron.',
+        },
+        tank: {
+          fort: (n) => `Engage ${n} as soon as your team can follow.`,
+          faible: () => 'Stay in front of your carry and only engage near an objective.',
+        },
+        support: {
+          fort: () => 'Keep your spells for your carry, and vision on Baron.',
+          faible: () => 'Stay near your carry: one lost fight can end the game.',
+        },
+      },
+    },
     motifs: {
       autos: [(n) => `${n} relies on auto attacks.`],
       fragile: [
@@ -106,6 +218,118 @@ const TEXTES = {
     carry: (nom) => `Ton carry de ${nom}`,
     niveaux: ['Très facile', 'Facile', 'Moyenne', 'Difficile', 'Très difficile'],
     recharge: 'Recharge',
+    phases: { early: 'Early', mid: 'Mid', late: 'Late' },
+    durees: { early: 'moins de 25 min', mid: '25 à 35 min', late: 'plus de 35 min' },
+    etats: { gagne: 'Avantage à toi', egal: 'Équilibré', perd: 'Avantage à eux' },
+    plusForts: 'Plus forts que toi', moinsForts: 'Moins forts que toi', personne: 'Personne',
+    plan: {
+      early: {
+        lane: {
+          gagne: {
+            sort: (n, s) => `Mets la pression sur ${n} : bats-toi dès que son ${s} est parti.`,
+            ultime: (n) => `Mets la pression sur ${n} avant le niveau 6, tant que son R n'existe pas.`,
+            passif: (n) => `Mets la pression sur ${n} dès les premières vagues : tu gagnes les échanges.`,
+          },
+          egal: {
+            sort: (n, s) => `Échange avec ${n} seulement une fois que son ${s} est parti.`,
+            ultime: (n) => `Prends l'avantage sur ${n} avant le niveau 6, tant que son R n'existe pas.`,
+            passif: (n) => `Fais des échanges courts avec ${n}, près de tes sbires.`,
+          },
+          perd: {
+            sort: (n, s) => `Farme près de ta tour : pas de combat contre ${n} tant que son ${s} est prêt.`,
+            ultime: (n) => `Farme près de ta tour, et méfie-toi encore plus quand ${n} a son R.`,
+            passif: (n) => `Farme près de ta tour : ${n} gagne les échanges.`,
+          },
+        },
+        support: {
+          gagne: {
+            sort: (n, s) => `Harcèle ${n} et avance avec ton carry dès que son ${s} est parti.`,
+            ultime: (n) => `Harcèle ${n} et avance avec ton carry avant le niveau 6.`,
+            passif: (n) => `Harcèle ${n} et avance avec ton carry dès les premières vagues.`,
+          },
+          egal: {
+            sort: (n, s) => `Contre ${n}, avance avec ton carry seulement quand son ${s} est parti.`,
+            ultime: (n) => `Contre ${n}, cherche le combat avant le niveau 6.`,
+            passif: (n) => `Contre ${n}, fais des combats courts, avec ton carry.`,
+          },
+          perd: {
+            sort: (n, s) => `Reste près de ta tour avec ton carry tant que ${n} a son ${s}.`,
+            ultime: (n) => `Reste près de ta tour avec ton carry, surtout quand ${n} a son R.`,
+            passif: (n) => `Reste près de ta tour avec ton carry : ${n} gagne les échanges.`,
+          },
+        },
+        jungle: {
+          gagne: (n) => `Envahis et prends les premiers objectifs : ${n} est moins fort que toi tôt.`,
+          egal: (n) => `Gank d'abord. N'affronte ${n} que si une lane peut venir t'aider.`,
+          perd: (n) => `Farme et évite ${n} : pas de duel dans la rivière.`,
+        },
+        equipe: {
+          gagne: () => "Joue agressif : l'équipe d'en face est moins forte que toi tôt.",
+          egal: () => 'Ne prends que les combats sûrs et attends une erreur.',
+          perd: () => 'Joue prudemment et ne force rien : ils sont plus forts tôt.',
+        },
+      },
+      mid: {
+        tireur: {
+          fort: () => 'Prends la première tour, puis va aux dragons avec ton équipe.',
+          faible: () => "Farme les vagues sûres et ne te bats qu'avec ton équipe.",
+        },
+        mage: {
+          fort: () => 'Arrive en premier aux dragons et tiens la zone avec tes sorts.',
+          faible: () => 'Nettoie les vagues de loin et garde tes sorts pour défendre.',
+        },
+        assassin: {
+          fort: (n) => `Cherche ${n} sur les côtés, loin de son équipe.`,
+          faible: (n) => `N'attaque que les cibles isolées, ${n} en premier.`,
+        },
+        combattant: {
+          fort: () => 'Pousse une lane de côté, puis rejoins ton équipe au dragon.',
+          faible: () => 'Pousse une lane de côté et évite les combats à 5 contre 5.',
+        },
+        jungle: {
+          fort: () => 'Force les dragons avec ton équipe et punis chaque erreur.',
+          faible: () => "Prends les camps libres et ne te bats qu'avec ton équipe.",
+        },
+        tank: {
+          fort: (n) => `Lance les combats autour du dragon, sur ${n} en premier.`,
+          faible: () => "Attends ton équipe avant d'engager, et garde la vision du dragon.",
+        },
+        support: {
+          fort: () => 'Pose la vision au dragon en avance, puis bats-toi là avec ton équipe.',
+          faible: () => 'Reste avec ton carry et ne va jamais poser de vision en solo.',
+        },
+      },
+      late: {
+        tireur: {
+          fort: () => 'Reste derrière ton tank et tape la cible la plus proche.',
+          faible: () => 'Essaie de finir vite : groupe au Baron et ne marche jamais en solo.',
+        },
+        mage: {
+          fort: (n) => `Attends le premier engage, puis place ton combo sur ${n}.`,
+          faible: () => 'Défends les tours avec tes sorts et attends une erreur.',
+        },
+        assassin: {
+          fort: (n) => `Passe par le côté et tue ${n} avant le combat.`,
+          faible: (n) => `Attends que les contrôles soient partis, puis va sur ${n}.`,
+        },
+        combattant: {
+          fort: () => "Pousse une lane de côté jusqu'à attirer deux ennemis.",
+          faible: () => 'Reste en groupe et protège ton carry au lieu de pousser.',
+        },
+        jungle: {
+          fort: (n) => `Plonge sur ${n} dès que ton équipe engage.`,
+          faible: () => 'Reste devant ton carry et garde ton Châtiment pour le Baron.',
+        },
+        tank: {
+          fort: (n) => `Engage ${n} dès que ton équipe peut suivre.`,
+          faible: () => "Reste devant ton carry et n'engage que près d'un objectif.",
+        },
+        support: {
+          fort: () => 'Garde tes sorts pour ton carry et la vision sur le Baron.',
+          faible: () => 'Reste près de ton carry : un combat perdu peut finir la partie.',
+        },
+      },
+    },
     motifs: {
       autos: [(n) => `${n} dépend de ses autos.`],
       fragile: [
@@ -178,6 +402,9 @@ export function traducteur(langue) {
       const touche = motif.sort === 'P' ? t.passif.toLowerCase() : motif.sort;
       return `${effet} ${phrases[(motif.rang ?? 0) % phrases.length](nom(moi), touche)}`;
     },
+    /** Le conseil d'une phase : `cle` est un chemin dans `plan`, par exemple « mid.tank.fort ». */
+    conseil: ({ cle, cible, touche }) =>
+      cle.split('.').reduce((o, k) => o[k], t.plan)(cible && nom(cible), touche),
     /** « 19 → 9 s » : au premier niveau du sort, puis au dernier. */
     recharge: ({ recharge }) => (recharge
       ? `${recharge.map((s) => s.toLocaleString(fr ? 'fr' : 'en')).join(' → ')} s` : ''),

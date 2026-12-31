@@ -1,5 +1,6 @@
 import { creerRecherche } from './search.js';
 import { briefing, devinerLane } from './rules.js';
+import { planPour } from './plan.js';
 import {
   sourcesVideo, pageChampion, imageFond, imagePortrait, imageBottes,
 } from './videos.js';
@@ -18,7 +19,10 @@ const memoire = {
   ecrire(cle, v) { try { localStorage.setItem(`dodge-this:${cle}`, v); } catch { /* tant pis */ } },
 };
 
+// Sans les statistiques, le reste du briefing marche quand même.
+const demandeStats = fetch('data/duels.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
 const champions = await (await fetch('data/champions.json')).json();
+let stats = null;
 const recherche = creerRecherche(champions);
 const parId = (id) => champions.find((c) => c.id === id);
 
@@ -126,6 +130,29 @@ function afficherLane(lane) {
   }));
 }
 
+/** Early, mid et late : quoi faire, et qui y est plus fort ou moins fort que toi. */
+function afficherPlan(lane) {
+  const { t, nom } = i18n;
+  const plan = planPour(ennemis, moi, lane, stats);
+  $('plan').hidden = !plan;
+  const groupe = (titre, liste) => el('div', { className: 'qui' },
+    el('span', { textContent: titre }),
+    liste.length
+      ? el('div', {}, ...liste.map((c) => el('img', {
+        src: imagePortrait(c), alt: nom(c), title: nom(c), className: c === lane ? 'face' : '',
+      })))
+      : el('em', { textContent: t.personne }));
+  $('plan').replaceChildren(...(plan ?? []).map(({ phase, etat, conseil, plusForts, moinsForts }) => {
+    const bloc = el('section', { className: 'phase' },
+      el('h2', {}, t.phases[phase], el('small', { textContent: t.durees[phase] })),
+      el('strong', { textContent: t.etats[etat] }),
+      el('p', { textContent: i18n.conseil(conseil) }),
+      groupe(t.plusForts, plusForts), groupe(t.moinsForts, moinsForts));
+    bloc.dataset.etat = etat;
+    return bloc;
+  }));
+}
+
 function afficher() {
   const { t, nom } = i18n;
   const { trouves, inconnus } = recherche.analyser(champFoe.value);
@@ -151,6 +178,7 @@ function afficher() {
   $('sortie').hidden = !b;
   afficherCartes(b?.cartes ?? []);
   if (!b) return;
+  afficherPlan(exemple ? devinerLane(ennemis, moi) : lane);
   $('focus-titre').textContent = t.focus[b.focus.type];
   $('focus').textContent = b.focus.type === 'proteger' ? t.carry(nom(b.focus.cible)) : nom(b.focus.cible);
   $('bottes').textContent = i18n.bottes(b.bottes.nom);
@@ -283,5 +311,6 @@ champFoe.value = (partages.length ? partages : EXEMPLE.foe.map(parId)).map(i18n.
 appliquerLangue();
 afficherFond();
 afficher();
+demandeStats.then((s) => { stats = s; if (s) afficher(); });
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
