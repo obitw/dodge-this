@@ -46,6 +46,7 @@ Tape ton champion et les 5 d'en face. Le site te montre les trois sorts les plus
 | 🏃 **Quoi faire** | Une action en 2 à 4 mots : « Derrière tes sbires », « Garde ton Q » |
 | 💡 **Pourquoi** | Ce que le sort te fait, et ce que ton champion peut y faire |
 | ⏱️ **Recharge** | Combien de temps tu es tranquille une fois le sort parti |
+| 🧭 **Ton rôle** | Tu le choisis ; les ennemis sont répartis sur les cinq postes et tu peux corriger ton adversaire d'un clic |
 | 🎯 **Focus** | Qui viser, qui engager ou qui protéger, selon ton rôle |
 | 👢 **Bottes** | Celles de ton champion, sauf si l'équipe d'en face impose autre chose |
 | 📈 **Difficulté** | De « Très facile » à « Très difficile », avec ton adversaire de lane compté double |
@@ -96,7 +97,7 @@ Tout est dans [`data/champions.json`](data/champions.json), un objet par champio
 
 </details>
 
-Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js), celles d'early, mid et late dans [`js/plan.js`](js/plan.js), et tous les textes dans [`js/i18n.js`](js/i18n.js).
+Modifie, lance `node --test`, puis ouvre une pull request. Les règles sont dans [`js/rules.js`](js/rules.js), celles d'early, mid et late dans [`js/plan.js`](js/plan.js), la répartition des postes dans [`js/postes.js`](js/postes.js), et tous les textes dans [`js/i18n.js`](js/i18n.js).
 
 ## Après un patch
 

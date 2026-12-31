@@ -33,7 +33,9 @@ const BOTTES_FR = {
 const TEXTES = {
   en: {
     moi: 'My champion', foe: 'Enemy team', bottes: 'Boots', difficulte: 'Difficulty',
-    lane: 'Your lane opponent:', laneAide: '(click to change)', copier: 'Copy link', copie: 'Copied!',
+    role: 'Your role:', lane: 'Your opponent:', laneAide: '(click to change)',
+    postes: { top: 'Top', jungle: 'Jungle', mid: 'Mid', adc: 'ADC', support: 'Support' },
+    rare: (nom, poste) => `${nom} is rarely played ${poste}: these stats come from the usual role.`, copier: 'Copy link', copie: 'Copied!',
     langue: 'Français', passif: 'Passive', voir: 'See the spell',
     choisir: 'Pick yours',
     aideMoi: 'Pick your champion to get tips made for you.',
@@ -207,7 +209,9 @@ const TEXTES = {
   },
   fr: {
     moi: 'Mon champion', foe: 'En face', bottes: 'Bottes', difficulte: 'Difficulté',
-    lane: 'Ton adversaire de lane :', laneAide: '(clique pour changer)', copier: 'Copier le lien', copie: 'Copié !',
+    role: 'Ton rôle :', lane: 'Ton adversaire :', laneAide: '(clique pour changer)',
+    postes: { top: 'Top', jungle: 'Jungle', mid: 'Mid', adc: 'ADC', support: 'Support' },
+    rare: (nom, poste) => `${nom} se joue rarement ${poste} : ses stats viennent de son poste habituel.`, copier: 'Copier le lien', copie: 'Copié !',
     langue: 'English', passif: 'Passif', voir: 'Voir le sort',
     choisir: 'Choisis le tien',
     aideMoi: 'Choisis ton champion pour des conseils adaptés.',

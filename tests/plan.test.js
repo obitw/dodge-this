@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { avantage, duel, planPour } from '../js/plan.js';
-import { devinerLane } from '../js/rules.js';
+import { POSTES } from '../js/postes.js';
 import { traducteur, LANGUES } from '../js/i18n.js';
 
 const lire = (nom) => JSON.parse(readFileSync(new URL(`../data/${nom}`, import.meta.url)));
@@ -40,8 +40,8 @@ test('un duel se lit dans les deux sens', () => {
   assert.ok(Math.abs(aller + duel(stats, c('Garen'), c('Darius'), 'top') - 100) < 1e-9);
   assert.equal(duel(stats, c('Yuumi'), c('Garen'), 'top'), undefined);
   for (const phase of ['early', 'mid', 'late']) {
-    const x = avantage(stats, c('Darius'), c('Garen'), phase, c('Garen'));
-    assert.ok(Math.abs(x + avantage(stats, c('Garen'), c('Darius'), phase, c('Darius'))) < 1e-9, phase);
+    const x = avantage(stats, c('Darius'), c('Garen'), phase, { poste: 'top', lane: c('Garen') });
+    assert.ok(Math.abs(x + avantage(stats, c('Garen'), c('Darius'), phase, { poste: 'top', lane: c('Darius') })) < 1e-9, phase);
   }
 });
 
@@ -55,7 +55,7 @@ const FAUSSES = {
   duels: { top: { Darius: { Kayle: 50 } } },
 };
 test('un champion tardif perd tôt et gagne tard', () => {
-  const plan = planPour(equipe('Darius', 'Ahri'), c('Kayle'), c('Darius'), FAUSSES);
+  const plan = planPour(equipe('Darius', 'Ahri'), c('Kayle'), { poste: 'top', lane: c('Darius') }, FAUSSES);
   assert.deepEqual(plan.map((p) => [p.phase, p.etat]), [['early', 'perd'], ['mid', 'gagne'], ['late', 'gagne']]);
   assert.deepEqual(ids(plan[0].plusForts), ['Darius', 'Ahri']); // le plus fort en premier
   assert.deepEqual(ids(plan[0].moinsForts), []);
@@ -65,23 +65,24 @@ test('un champion tardif perd tôt et gagne tard', () => {
 
 test("le taux du duel compte contre l'adversaire de lane, pas contre les autres", () => {
   const dur = { ...FAUSSES, duels: { top: { Darius: { Kayle: 60 } } } };
-  const note = (s, lane) => avantage(s, c('Kayle'), c('Darius'), 'late', lane);
+  const note = (s, lane) => avantage(s, c('Kayle'), c('Darius'), 'late', { poste: 'top', lane });
   assert.ok(Math.abs(note(FAUSSES, c('Darius')) - note(dur, c('Darius')) - 10) < 1e-9);
   assert.equal(note(FAUSSES), note(dur));
 });
 
 test('sans champion, sans ennemi ou sans statistiques : pas de plan', () => {
-  assert.equal(planPour(equipe('Darius'), undefined, undefined, stats), null);
-  assert.equal(planPour([], c('Jinx'), undefined, stats), null);
-  assert.equal(planPour(equipe('Darius'), c('Jinx'), undefined, null), null);
+  assert.equal(planPour(equipe('Darius'), undefined, {}, stats), null);
+  assert.equal(planPour([], c('Jinx'), { poste: 'adc' }, stats), null);
+  assert.equal(planPour(equipe('Darius'), c('Jinx'), { poste: 'adc' }, null), null);
 });
 
-test('chaque duel de lane donne un conseil court dans les deux langues', () => {
+test('chaque duel, à chaque poste, donne un conseil court dans les deux langues', () => {
   const traducteurs = LANGUES.map(traducteur);
   for (const moi of champions) {
     for (const ennemi of champions) {
-      for (const lane of [ennemi, undefined]) {
-        for (const { conseil, etat } of planPour([ennemi], moi, lane, stats)) {
+      const jeux = POSTES.map((poste) => ({ poste, lane: ennemi })).concat({ poste: moi.postes[0] });
+      for (const jeu of jeux) {
+        for (const { conseil, etat } of planPour([ennemi], moi, jeu, stats)) {
           for (const { langue, conseil: ecrire, t } of traducteurs) {
             const phrase = ecrire(conseil);
             assert.ok(t.etats[etat]);
@@ -100,9 +101,13 @@ test('tous les textes du plan existent dans les deux langues', () => {
   assert.deepEqual(chemins(traducteur('fr').t.plan), chemins(traducteur('en').t.plan));
 });
 
-test("l'adversaire deviné donne un conseil sur lui", () => {
+test('les conseils suivent le poste choisi', () => {
   const e = equipe('Garen', 'LeeSin', 'Ahri', 'Lucian', 'Karma');
-  const [early] = planPour(e, c('MasterYi'), devinerLane(e, c('MasterYi')), stats);
-  assert.match(early.conseil.cle, /^early\.jungle\./);
-  assert.equal(early.conseil.cible.id, 'LeeSin');
+  const cles = (moi, poste, lane) =>
+    planPour(e, c(moi), { poste, lane: c(lane) }, stats).map((p) => p.conseil.cle.split('.').slice(0, 2).join('.'));
+  assert.deepEqual(cles('MasterYi', 'jungle', 'LeeSin'), ['early.jungle', 'mid.assassin', 'late.assassin']);
+  assert.deepEqual(cles('Lux', 'mid', 'Ahri'), ['early.lane', 'mid.mage', 'late.mage']);
+  assert.deepEqual(cles('Lux', 'support', 'Karma'), ['early.support', 'mid.support', 'late.support']);
+  assert.deepEqual(cles('Karma', 'mid', 'Ahri'), ['early.lane', 'mid.mage', 'late.mage']);
+  assert.deepEqual(cles('Kindred', 'jungle', 'LeeSin'), ['early.jungle', 'mid.jungle', 'late.tireur']);
 });

@@ -13,9 +13,8 @@ const moyenne = (l) => l.reduce((a, b) => a + b, 0) / l.length;
 const tauxMoyen = (courbe) => courbe.reduce((s, x, i) => s + x * POIDS[i], 0);
 const auMoment = (courbe, phase) => moyenne(PHASES[phase].map((i) => courbe[i]));
 
-/** Le poste où les deux champions se croisent, sinon le poste habituel du premier. */
-const posteCommun = (moi, ennemi) =>
-  moi.postes.find((p) => ennemi?.postes.includes(p)) ?? moi.postes[0];
+/** A-t-on des statistiques pour ce champion à ce poste ? Sinon on prend son poste habituel. */
+export const posteConnu = (stats, champion, poste) => Boolean(stats.courbes[champion.id]?.[poste]);
 
 function courbeDe(stats, champion, poste) {
   const c = stats.courbes[champion.id];
@@ -35,11 +34,11 @@ export function duel(stats, a, b, poste) {
  * Avantage de `moi` sur `ennemi` pendant une phase, en points (0 : équilibré).
  * Adversaire de lane : le vrai taux du duel, décalé selon le moment où chacun est fort.
  * Les autres : on compare seulement leurs taux dans les parties de cette durée.
+ * `jeu` : { poste, lane, postes }, ton poste, ton adversaire et le poste de chaque ennemi.
  */
-export function avantage(stats, moi, ennemi, phase, lane) {
-  const poste = posteCommun(moi, lane);
+export function avantage(stats, moi, ennemi, phase, { poste, lane, postes }) {
   const a = courbeDe(stats, moi, poste);
-  const b = courbeDe(stats, ennemi, ennemi === lane ? poste : ennemi.postes[0]);
+  const b = courbeDe(stats, ennemi, ennemi === lane ? poste : postes?.get(ennemi));
   if (!a || !b) return undefined;
   const ecart = auMoment(a, phase) - auMoment(b, phase);
   const taux = ennemi === lane ? duel(stats, moi, ennemi, poste) : undefined;
@@ -49,9 +48,14 @@ export function avantage(stats, moi, ennemi, phase, lane) {
 
 const verdict = (x) => (x >= SEUIL ? 'gagne' : x <= -SEUIL ? 'perd' : 'egal');
 
-/** Un combattant de la jungle n'a pas de lane à pousser : il a ses propres conseils. */
-const roleDe = (moi, poste) =>
-  (poste === 'jungle' && moi.profil.role === 'combattant' ? 'jungle' : moi.profil.role);
+/** Les conseils à suivre : ceux du champion, adaptés au poste joué. */
+function roleDe({ profil: { role, attaque } }, poste, phase) {
+  if (poste === 'support') return role === 'tank' ? 'tank' : 'support';
+  // Dans la jungle, pas de lane à pousser ni de première tour à prendre.
+  if (poste === 'jungle' && (role === 'combattant' || (role === 'tireur' && phase === 'mid'))) return 'jungle';
+  if (role === 'support' && poste !== 'jungle') return attaque === 'autos' ? 'tireur' : 'mage';
+  return role;
+}
 
 function conseilEarly(moi, lane, poste, etat) {
   if (!lane) return { cle: `early.equipe.${etat}` };
@@ -66,13 +70,13 @@ function conseilEarly(moi, lane, poste, etat) {
  * Les trois phases : qui a l'avantage, quoi faire, qui est plus fort ou moins fort que toi.
  * `null` s'il manque ton champion, les ennemis ou les statistiques.
  */
-export function planPour(ennemis, moi, lane, stats) {
+export function planPour(ennemis, moi, jeu, stats) {
   if (!moi || !ennemis.length || !stats) return null;
-  const poste = posteCommun(moi, lane);
-  const cible = focusPour(ennemis, moi).cible;
+  const { poste, lane } = jeu;
+  const { cible } = focusPour(ennemis, moi, poste);
   return Object.keys(PHASES).map((phase) => {
     const notes = ennemis
-      .map((champion) => ({ champion, points: avantage(stats, moi, champion, phase, lane) }))
+      .map((champion) => ({ champion, points: avantage(stats, moi, champion, phase, jeu) }))
       .filter((n) => n.points !== undefined)
       .sort((a, b) => a.points - b.points);
     const face = phase === 'early' && notes.find((n) => n.champion === lane);
@@ -85,7 +89,7 @@ export function planPour(ennemis, moi, lane, stats) {
       moinsForts: notes.filter((n) => verdict(n.points) === 'gagne').map((n) => n.champion).reverse(),
       conseil: phase === 'early'
         ? conseilEarly(moi, lane, poste, etat)
-        : { cle: `${phase}.${roleDe(moi, poste)}.${points >= 0 ? 'fort' : 'faible'}`, cible },
+        : { cle: `${phase}.${roleDe(moi, poste, phase)}.${points >= 0 ? 'fort' : 'faible'}`, cible },
     };
   });
 }

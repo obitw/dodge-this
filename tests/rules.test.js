@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour, devinerLane, motifPour } from '../js/rules.js';
+import { briefing, actionPour, danger, bottesPour, focusPour, difficultePour, motifPour } from '../js/rules.js';
 
 const champions = JSON.parse(readFileSync(new URL('../data/champions.json', import.meta.url)));
 const c = (id) => champions.find((x) => x.id === id) ?? assert.fail(id);
@@ -123,10 +123,12 @@ test('les cinq niveaux existent, sans qu\'un seul domine', () => {
   compte.forEach((x, i) => assert.ok(x / n > 0.03 && x / n < 0.45, `niveau ${i + 1} : ${x / n}`));
 });
 
-test("l'adversaire de lane est deviné par le poste et pèse plus lourd", () => {
-  assert.equal(devinerLane(EN_FACE, c('Garen')).id, 'Jax');
-  assert.equal(devinerLane(EN_FACE, c('Ahri')).id, 'Zed');
-  assert.equal(devinerLane(equipe('Jinx', 'Leona'), c('MasterYi')), undefined); // pas de jungler en face
+test('un support joué en carry vise au lieu de protéger', () => {
+  assert.equal(focusPour(EN_FACE, c('Karma'), 'support').type, 'proteger');
+  assert.equal(focusPour(EN_FACE, c('Karma'), 'mid').type, 'viser');
+});
+
+test("l'adversaire direct pèse plus lourd", () => {
   const e = equipe('Leona', 'Yuumi', 'Sivir', 'Ezreal', 'Vi');
   assert.ok(difficultePour(e, c('Jinx'), c('Vi')).score > difficultePour(e, c('Jinx'), c('Yuumi')).score);
   assert.ok(danger(c('Vi'), c('Jinx'), c('Vi')) > danger(c('Vi'), c('Jinx')));

@@ -64,13 +64,6 @@ export function classerMenaces(ennemis, moi, lane) {
   );
 }
 
-/** Adversaire direct probable : celui qui joue d'habitude au même poste. */
-export function devinerLane(ennemis, moi) {
-  if (!moi) return undefined;
-  const [poste] = moi.postes;
-  return ennemis.find((c) => c.postes[0] === poste) ?? ennemis.find((c) => c.postes.includes(poste));
-}
-
 /** Une esquive marche-t-elle contre ce sort ? */
 export function esquiveMarche(esquive, menace) {
   switch (esquive.type) {
@@ -145,16 +138,18 @@ export function motifPour(ennemi, moi) {
 const meilleur = (liste, note) =>
   liste.reduce((a, b) => (note(b) > note(a) ? b : a));
 
-/** Qui viser, engager ou de qui protéger son carry, selon le rôle joué. */
-export function focusPour(ennemis, moi) {
+/** Qui viser, engager ou de qui protéger son carry, selon le champion et le poste joués. */
+export function focusPour(ennemis, moi, poste) {
   const p = profilDe(moi);
-  if (p.role === 'support' && !engage(moi)) {
+  // Une Karma mid ou une Senna adc est le carry : elle ne protège personne.
+  const carry = p.role === 'support' && ['top', 'mid', 'adc'].includes(poste);
+  if (p.role === 'support' && !engage(moi) && !carry) {
     const assassins = ennemis.filter((c) => c.profil.role === 'assassin');
     const tireur = { profil: { ...PAR_DEFAUT, role: 'tireur', portee: 'distance', attaque: 'autos' } };
     const cible = classerMenaces(assassins.length ? assassins : ennemis, tireur)[0];
     return { type: 'proteger', cible };
   }
-  if (p.role === 'tank' || p.role === 'support') {
+  if (p.role === 'tank' || (p.role === 'support' && !carry)) {
     const mobile = (c) =>
       c.profil.esquives.some((e) => ['dash', 'intouchable', 'bouclier'].includes(e.type));
     const cible = meilleur(ennemis,
@@ -212,9 +207,9 @@ export function difficultePour(ennemis, moi, lane) {
 
 /**
  * Tout le briefing. `moi` peut être absent : on prend alors un profil neutre.
- * `lane` peut être un ennemi, ou absent.
+ * `lane` peut être un ennemi, ou absent ; `poste` est celui du joueur.
  */
-export function briefing(ennemis, moi, lane) {
+export function briefing(ennemis, moi, lane, poste) {
   if (!ennemis.length) return null;
   const menaces = classerMenaces(ennemis, moi, lane).map((champion) => ({
     champion,
@@ -231,7 +226,7 @@ export function briefing(ennemis, moi, lane) {
   return {
     menaces,
     cartes,
-    focus: focusPour(ennemis, moi),
+    focus: focusPour(ennemis, moi, poste),
     bottes: bottesPour(ennemis, moi),
     difficulte: moi ? difficultePour(ennemis, moi, lane) : null,
   };

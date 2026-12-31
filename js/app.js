@@ -1,6 +1,7 @@
 import { creerRecherche } from './search.js';
-import { briefing, devinerLane } from './rules.js';
-import { planPour } from './plan.js';
+import { briefing } from './rules.js';
+import { planPour, posteConnu } from './plan.js';
+import { POSTES, repartir, adversaire, posteDe } from './postes.js';
 import {
   sourcesVideo, pageChampion, imageFond, imagePortrait, imageBottes,
 } from './videos.js';
@@ -29,7 +30,9 @@ const parId = (id) => champions.find((c) => c.id === id);
 let moi = parId(memoire.lire('champion'));
 let i18n = traducteur(memoire.lire('langue'));
 let ennemis = [];
-let laneChoisie; // undefined : on devine ; null : aucune ; sinon un champion
+let laneChoisie; // undefined : d'après les postes ; null : aucun ; sinon un champion
+let rolePrefere = memoire.lire('role'); // gardé d'une partie à l'autre
+let roleForce; // choisi pour ce champion, même s'il n'y joue pas d'habitude
 let exemple = true;
 let moiExemple = false; // vrai tant que « Mon champion » est celui de l'exemple
 
@@ -109,37 +112,62 @@ function afficherFond() {
   $('fond').style.backgroundImage = moi ? `url("${imageFond(moi)}")` : '';
 }
 
-const laneActuelle = () => (laneChoisie === undefined ? devinerLane(ennemis, moi) : laneChoisie) ?? undefined;
+/** Mon poste, celui de chaque ennemi et mon adversaire direct. */
+function situation() {
+  const poste = moi && (roleForce ?? posteDe(moi, rolePrefere));
+  const postes = repartir(ennemis, stats, laneChoisie && { champion: laneChoisie, poste });
+  const lane = laneChoisie === undefined && poste ? adversaire(postes, poste) : laneChoisie;
+  return { poste, postes, lane: lane ?? undefined };
+}
 
-/** Les ennemis reconnus : un clic désigne l'adversaire de lane, un autre l'enlève. */
-function afficherLane(lane) {
+function afficherRole(poste) {
+  $('role').hidden = !moi || moiExemple;
+  $('role-choix').replaceChildren(...POSTES.map((p, i) => {
+    const bouton = el('button', { type: 'button', textContent: i18n.t.postes[p] });
+    bouton.setAttribute('aria-pressed', p === poste);
+    bouton.addEventListener('click', () => {
+      roleForce = p;
+      rolePrefere = p;
+      memoire.ecrire('role', p);
+      laneChoisie = undefined;
+      afficherMaintenant();
+      $('role-choix').children[i].focus();
+    });
+    return bouton;
+  }));
+}
+
+/** Les ennemis dans l'ordre des postes : un clic désigne l'adversaire direct, un autre l'enlève. */
+function afficherLane({ lane, postes }) {
   $('lane').hidden = exemple || !moi || !ennemis.length;
-  $('lane-choix').replaceChildren(...ennemis.map((c) => {
+  const ordre = [...ennemis].sort((a, b) => POSTES.indexOf(postes.get(a)) - POSTES.indexOf(postes.get(b)));
+  $('lane-choix').replaceChildren(...ordre.map((c) => {
     const nom = i18n.nom(c);
-    const bouton = el('button', { type: 'button', title: nom },
-      el('img', { src: imagePortrait(c), alt: '' }), el('span', { textContent: nom }));
-    bouton.setAttribute('aria-label', nom);
+    const role = i18n.t.postes[postes.get(c)];
+    const bouton = el('button', { type: 'button', title: `${nom}, ${role}` },
+      el('img', { src: imagePortrait(c), alt: '' }), el('span', { textContent: nom }), el('small', { textContent: role }));
+    bouton.setAttribute('aria-label', `${nom}, ${role}`);
     bouton.setAttribute('aria-pressed', c === lane);
     bouton.addEventListener('click', () => {
-      const place = ennemis.indexOf(c);
       laneChoisie = c === lane ? null : c;
       afficher();
-      $('lane-choix').children[place]?.focus();
+      // Les ennemis ont pu changer de place : on suit celui qui vient d'être cliqué.
+      [...$('lane-choix').children].find((b) => b.title.startsWith(`${nom},`))?.focus();
     });
     return bouton;
   }));
 }
 
 /** Early, mid et late : quoi faire, et qui y est plus fort ou moins fort que toi. */
-function afficherPlan(lane) {
+function afficherPlan(jeu) {
   const { t, nom } = i18n;
-  const plan = planPour(ennemis, moi, lane, stats);
+  const plan = planPour(ennemis, moi, jeu, stats);
   $('plan').hidden = !plan;
   const groupe = (titre, liste) => el('div', { className: 'qui' },
     el('span', { textContent: titre }),
     liste.length
       ? el('div', {}, ...liste.map((c) => el('img', {
-        src: imagePortrait(c), alt: nom(c), title: nom(c), className: c === lane ? 'face' : '',
+        src: imagePortrait(c), alt: nom(c), title: nom(c), className: c === jeu.lane ? 'face' : '',
       })))
       : el('em', { textContent: t.personne }));
   $('plan').replaceChildren(...(plan ?? []).map(({ phase, etat, conseil, plusForts, moinsForts }) => {
@@ -158,15 +186,20 @@ function afficher() {
   const { trouves, inconnus } = recherche.analyser(champFoe.value);
   ennemis = trouves;
   if (laneChoisie && !ennemis.includes(laneChoisie)) laneChoisie = undefined;
-  const lane = exemple ? undefined : laneActuelle();
+  const jeu = situation();
+  const lane = exemple ? undefined : jeu.lane;
 
   const aides = [];
   if (!moi) aides.push(t.aideMoi);
   if (exemple) aides.push(t.aideExemple);
   else if (inconnus.length) aides.push(t.inconnus(inconnus.join(', ')));
   else if (trouves.length && trouves.length < 5) aides.push(t.compte(trouves.length));
+  if (!exemple && trouves.length && moi && stats && !posteConnu(stats, moi, jeu.poste)) {
+    aides.push(t.rare(nom(moi), t.postes[jeu.poste]));
+  }
   $('msg').textContent = aides.join(' ');
-  afficherLane(lane);
+  afficherRole(jeu.poste);
+  afficherLane(jeu);
 
   // Le lien garde l'équipe d'en face, pas mon champion : chacun met le sien.
   $('copier').hidden = exemple || !trouves.length;
@@ -174,11 +207,11 @@ function afficher() {
   url.search = exemple || !trouves.length ? '' : `?vs=${trouves.map((c) => c.id).join(',')}`;
   if (url.href !== location.href) history.replaceState(null, '', url);
 
-  const b = briefing(trouves, moi, lane);
+  const b = briefing(trouves, moi, lane, jeu.poste);
   $('sortie').hidden = !b;
   afficherCartes(b?.cartes ?? []);
   if (!b) return;
-  afficherPlan(exemple ? devinerLane(ennemis, moi) : lane);
+  afficherPlan(jeu);
   $('focus-titre').textContent = t.focus[b.focus.type];
   $('focus').textContent = b.focus.type === 'proteger' ? t.carry(nom(b.focus.cible)) : nom(b.focus.cible);
   $('bottes').textContent = i18n.bottes(b.bottes.nom);
@@ -247,7 +280,10 @@ function cacherSuggestions() {
 }
 
 function choisirMoi(champion) {
-  if (champion !== moi) laneChoisie = undefined;
+  if (champion !== moi) {
+    laneChoisie = undefined;
+    roleForce = undefined;
+  }
   moi = champion;
   moiExemple = false;
   champMoi.value = i18n.nom(champion);
